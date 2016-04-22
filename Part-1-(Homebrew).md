@@ -1,36 +1,37 @@
-The Homebrew Launcher has many different entrypoints, or methods of launching. The most common is browserhax, which launches the Homebrew Launcher using nothing more than the included browser. This can then be used to install menuhax, which lets you hold a button while the console is booting up to launch the Homebrew Launcher before the rest of the system starts.
+O Homebrew Launcher tem vários pontos de entrada diferentes, ou métodos de arranque. O mais comum é o browserhax, que arranca o Homebrew Launcher utilizando apenas o navegador incluído. Este pode então ser usado para instalar o menuhax, que permite carregar num botão enquanto a consola arranca para lançar o Homebrew Launcher antes de iniciar o resto do sistema.
 
-If you are between versions 9.0.0 and 9.8.0, you should follow this guide, but you can skip changing the date and time in the beginning.
+Se se encontra entre as versões 9.0.0 e 9.8.0, deve seguir este guia, mas saltar os passos de alterar a data e a hora no início.
 
-If you are between versions 9.9.0 and 10.5.0, you should follow this guide as written.
+Se se encontra entre as versões 9.9.0 e 10.5.0, deve seguir este guia tal como se encontra.
 
-If you are between versions 10.6.0 and 10.7.0, you can find instructions for using ninjhax (requires Cubic Ninja) [here](http://smealum.github.io/ninjhax2/), or instructions for using oot3dhax (requires Ocarina of Time 3D and either a powersaves or another 3DS which has the HomeBrew Launcher) [here](https://github.com/yellows8/oot3dhax). Browserhax and menuhax were patched with 10.6.0 and will no longer work.
+Se se encontra entre as versões 10.6.0 e 10.7.0, pode encontrar instruções para utilizar o ninjhax (requer uma cópia de Cubic Ninja) [aqui](http://smealum.github.io/ninjhax2/), ou instruções para utilizar o oot3dhax (requer uma cópia de Ocarina of Time 3D e powersaves ou uma 3DS que tenha o Homebrew Launcher) [aqui](https://github.com/yellows8/oot3dhax). O browserhax e o menuhax foram corrigidos na versão 10.6.0 e já não funcionam.
 
-If you are below version 9.0.0, you can find instructions for updating to 9.2.0-20 [here](https://github.com/Plailect/Guide/wiki/9.2.0-Update). Browserhax does not support versions below 9.0.0.
+Se se encontra numa versão inferior à 9.0.0, pode encontrar instruções para atualizar para a 9.2.0-20 [aqui](https://github.com/HenryLeonheart/Guia_PT-PT/wiki/Atualiza%C3%A7%C3%A3o-9.2.0). O browserhax não é compatível com versões inferiores à 9.0.0.
 
-If you are using a game for hacks, you will need to enter HomeBrew Launcher using it instead of browserhax or menuhax while on 10.6.0/10.7.0. After completing the initial 9.2.0 downgrade, you no longer need the game to complete the rest of the guide.
+Se utiliza um jogo como método de entrada, necessita de entrar no Homebrew Launcher através dele em vez do browserhax ou menuhax enquanto estiver na versão 10.6.0/10.7.0. Após completer o downgrade inicial para a versão 9.2.0, já não necessita do jogo para completer o resto do guia.
 
-#### What you need
 
-+ The Homebrew [Starter Kit](http://smealum.github.io/ninjhax2/starter.zip)
-+ An internet connection setup on your 3DS
+#### O que é necessário
 
-#### Instructions
++ O Homebrew  [Starter Kit](http://smealum.github.io/ninjhax2/starter.zip)
++ Uma ligação à internet configurada na 3DS
 
-1. Copy the contents of the `starter` folder in `starter.zip` to the root of your SD card
-2. Open the theme menu, change your theme to any other theme, then switch back. This will initialize the theme data and is required
-3. Launch the Settings application
-4. Change the date to `January 1, 2000`
-5. Change the time to `00:00`
-6. Launch the browser, then open the browser settings as fast as possible
-7. Scroll to the bottom and Initialize Savedata (it also may be called Clear All Save Data) as fast as possible
-8. Navigate to `http://yls8.mtheall.com/3dsbrowserhax_auto.php` on your 3DS (if you get a slider, zoom all the way in on it, then tap the very right edge of it; this can take quite a few tries)
-9. Your console should load the homebrew menu
-10. Open the menuhax_manager application
-11. Press A to install, it may show some errors but that's fine as long as it shows "Success" towards the end
-12. Go back to the main menuhax_manager menu, then select "Configure/check haxx trigger..."
-13. Press A to continue, then select "Type1"
-14. Hold down on the D-Pad, then tap the touch screen; this is the recommended button to use for launching menuhax in this guide because it does not interfere with any other functions of tools we will be using
-15. Go back to the main menuhax_manager menu, then press B, followed by Start to exit back into the Homebrew Launcher
-16. Use the Start button to reboot
-17. You can now hold D-Pad down while the system is booting to launch the homebrew menu
+#### Instruções
+
+1. Copie os conteúdos da pasta `starter` em `starter.zip` para a raíz do cartão SD.
+2. Abra o menu de temas, altere o tema para um diferente e depois altere para o original. Isto é necessário para inicializar os dados de temas.
+3. Lance a aplicação Definições
+4. Altere a data para `1 de Janeiro de 2000`
+5. Altere a hora para  `00:00`
+6. Inicie o navegador web e depois abra as definições do navegador o mais depressa possível
+7. Desça para baixo e carregue em Inicializar Dados (também poders se chamar Lipar Todos os dados) o amis rápido possível
+8. Navegue para `http://yls8.mtheall.com/3dsbrowserhax_auto.php` na sua 3DS (se aparecer um cursor de deslocamento, aumente o zoom até ao máximo e toque no extremo direito do mesmo; tal pode requerer algumas tentativas)
+9. A sua consola deverá carregar o homebrew menu
+10. Abra a aplicação menuhax_manager 
+11. Carregue no botão A para instalar, pode apresentar alguns erros, mas não há problema desde que apresente “Success” no fim
+12. Volte ao menu menuhax_manager e selecione "Configure/check haxx trigger..."
+13. Carregue no botão A para continuar e selecione "Type1"
+14. Carregue no botão inferior do D-Pad e depois toque no ecrã touch; este é o botão recommendado para lançar o menuhax neste guia porque não interfere com quaisquer outras funções de ferramentas que vamos utilizar
+15. Regresse ao menu principal do menuhax_manager, pressione B seguido de Start para voltar ao Homebrew Launcher
+16. Utilize o botão Start para reiniciar
+17. Pode agora carregar no botão inferior do D-Pad enquanto o Sistema arranca para lançar o menu homebrew
