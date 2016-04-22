@@ -4,7 +4,7 @@
 **[Get Started](https://github.com/Plailect/Guide/wiki/Get-Started)**
 
 
-[OTP Info](https://github.com/Plailect/Guide/wiki/OTP-Info)    
+[Informações sobre o OTP](https://github.com/HenryLeonheart/Guia_PT-PT/wiki/Informa%C3%A7%C3%B5es-sobre-o-OTP)    
 [Tamanho da NAND](https://github.com/HenryLeonheart/Guia_PT-PT/wiki/Tamanho-da-NAND)    
 [Informações das Consolas](https://github.com/HenryLeonheart/Guia_PT-PT/wiki/Informa%C3%A7%C3%B5es-das-Consolas)    
 
