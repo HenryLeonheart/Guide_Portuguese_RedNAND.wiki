@@ -1,6 +1,6 @@
 [Página Principal](https://github.com/HenryLeonheart/Guia_PT-PT/wiki/)    
 [Perguntas Frequentes](https://github.com/HenryLeonheart/Guia_PT-PT/wiki/Perguntas-Frequentes)    
-*Falta Traduzir* [Resolução de Problemas](https://github.com/HenryLeonheart/Guide_Portuguese/wiki/Resolu%C3%A7%C3%A3o-de-Problemas)    
+[Resolução de Problemas](https://github.com/HenryLeonheart/Guide_Portuguese/wiki/Resolu%C3%A7%C3%A3o-de-Problemas)    
 **[Início](https://github.com/HenryLeonheart/Guia_PT-PT/wiki/In%C3%ADcio)**
 
 
