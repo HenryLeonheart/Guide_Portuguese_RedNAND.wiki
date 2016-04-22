@@ -9,7 +9,7 @@
 [Informações das Consolas](https://github.com/HenryLeonheart/Guia_PT-PT/wiki/Informa%C3%A7%C3%B5es-das-Consolas)    
 
 
-[Part 1 - Homebrew](https://github.com/Plailect/Guide/wiki/Part-1-(Homebrew))    
+[Parte 1 - Homebrew](https://github.com/HenryLeonheart/Guia_PT-PT/wiki/Parte-1-%28Homebrew%29)    
 [Part 2 - Downgrading](https://github.com/Plailect/Guide/wiki/Part-2-(Downgrading))    
 [Part 3 - RedNAND](https://github.com/Plailect/Guide/wiki/Part-3-(RedNAND))    
 [Part 4 - Getting the OTP](https://github.com/Plailect/Guide/wiki/Part-4-(Getting-the-OTP))    
