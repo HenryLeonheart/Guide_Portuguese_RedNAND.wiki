@@ -1,14 +1,14 @@
-This part of the guide will take you through the process of downgrading to 9.2.0 (the latest version which gives us full control of the system) using PlaiSysUpdater.
+Esta parte do guia irá guiá-lo através de todo o processo de downgrade para 9.2.0 (a versão mais recente que dá controlo total do sistema) usando o PlaiSysUpdater.
 
-This version of PlaiSysUpdater (which is compatible with >9.2.0 systems) uses an unstable exploit, and because of this it may take many tries just to load the button prompts.
+Esta versão do PlaiSysUpdater (que é compatível com sistemas posteriores ao 9.2.0) usa um exploit instável e por causa disso, pode levar algumas tentativas até aparecer os botões de escolha.
 
-If PlaiSysUpdater crashes at any point during the downgrade (which can happen occasionally), you can power off the system by holding the power button. You will be left with what's called a "partial downgrade" or "partial", which is recoverable.
+Se o PlaiSysUpdater deixar de responder em algum ponto durante o downgrade ou deixar de funcionar (que pode acontecer ocasionalmente), deve desligar a 3DS usando o botão de energia. Irá ficar com o que se chama de um "downgrade parcial" ou "parcial" que é recuperável.
 
-Although a partially downgraded system may show 9.2.0 as the system version, you are not done. You must restart from the beginning and downgrade a second time to install any files that were not installed. Browserhax will work for partial downgrades as long as you are using the recommended version of PlaiSysUpdater.
+Apesar de que um sistema que foi downgraded pode mostrar no sistema 9.2.0, não está feito. Deve reiniciar do início e fazer um downgrade uma segunda vez para instalar os ficheiros que estão em falta. O Browserhax vai funcionar em downgrades parciais desde que esteja a utilizar a versão recomendada do PlaiSysUpdater.
 
-**You MUST downgrade with the correct pack for your console/region or you will BRICK.**
+**DEVE fazer downgrade com o pack correto para a sua consola/região ou vai brickar.**
 
-#### What you need
+#### O que é necessário
 
 * The Homebrew Launcher and an installed entrypoint (such as menuhax)
 * The latest release of [PlaiSysUpdater](https://github.com/Plailect/PlaiSysUpdater/releases/)
