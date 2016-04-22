@@ -1,7 +1,7 @@
 + <a name="faq_latestfw" />**Q:** *Estou no firmware mais recente, a minha consola pode ser hackeada?*    
   **A:** Normalmente a resposta seria não mas por enquanto, a versão mais recente neste momento (10.7.0) pode ser hackeada desde que tenham o jogo compatível.
 
-+ <a name="faq_updatecfw" />**Q:** *Como é que atualizo o CakesFW / AuReiNand?*    
++ <a name="faq_updatecfw" />**Q:** *Como é que atualizo o AuReiNand?*    
   **A:** Normalmente só é necessário copiar a versão mais recente para o cartão SD e substituir os ficheiros antigos pelos novos, no entanto as novas versões podem ter mudanças na maneira de instalar, portanto tomem atenção.
 
 + <a name="faq_rednand" />**Q:** *Qual é a diferença entre RedNAND e EmuNAND?*    
@@ -54,7 +54,7 @@
   **A:** Se começaste o guia com um NNID já vinculado e seguires todos os passos, vais continuar com o teu NNID.
 
 + <a name="faq_systransfer" />**Q:** *E Transferências de sistemas?*    
-  **A:** Assim que terminares o guia, podes fazer uma trasnferência de sistema para uma consola com ou sem A9LH como se fosse uma consola regular; Os saves vão se manter mesmo para jogos perdidos.
+  **A:** Assim que terminares o guia, podes fazer uma transferência de sistema para uma consola com ou sem A9LH como se fosse uma consola regular; Os saves vão se manter mesmo para jogos perdidos.
 
 + <a name="faq_nopc" />**Q:** *Posso fazer isto sem um computador? (e.g. Um telemóvel Android)?*    
   **A:** Poderás completar até à parte 3 do guia (colocar a EmuNAND a funcionar). No entanto a partir da parte 4 neste momento, é necessário um computador para injetar o FBI no programa de Saúde & Segurança.
