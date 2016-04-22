@@ -32,16 +32,16 @@ Repita os passos para voltar a ter o erro que teve.
 
 ####"Validation Stage 1: FAILED" and "Validation Stage 2: FAILED"  
 
-1. Check `otphelper.log` to see which titles the TMD hash mismatches on
-2. Download the latest release of [GodMode9](https://github.com/d0k3/GodMode9/releases)
-3. Copy the `GodMode9` folder from the `GodMode9` zip to the `/3ds/` folder on the root of your SD card
-4. Get into the Homebrew Launcher on SysNAND through the entrypoint of your choice
-5. Open GodMode9 **(Be VERY careful with this tool, it can brick you if you delete something important with it)**
-6. Select (on bottom screen) `emuNAND CTRNAND`
-7. Select `title`
-8. Select the folder which has the same 8 characters as the beginning of the title that mismatched *(for example, if you mismatched after `Checking title 0004013000003202...` then you would select the `00040130` folder)*
-9. Select the folder which has the same 8 characters as the end of the title that mismatched *(for example, if you mismatched after `Checking title 0004013000003202...` then you would select the `00003202` folder)*
-10. Select `content`
+1. Verifique `otphelper.log` para ver quais são os títulos onde a hash TMD são diferentes
+2. Descarregue a versão mais recente de [GodMode9](https://github.com/d0k3/GodMode9/releases)
+3. Copie a pasta `GodMode9` do zip `GodMode9` para a pasta `/3ds/` na raíz do cartão SD
+4. Entre no Homebrew Launcher na SysNAND através do ponto de entrada da sua escolha
+5. Abra o GodMode9 **(Tenha MUITO cuidado com esta ferramenta, pode brická-lo se apagar algo importante com ela)**
+6. Selecione (no ecrã de baixo) `emuNAND CTRNAND`
+7. Selecione `title`
+8. Selecione a pasta que tem os 8 caracteres no que aparecem no início do título que tinha a hash diferente *(por exemplo, se o erro ocorreu após `Checking title 0004013000003202...` então deves escolher a pasta `00040130`)*
+9. Selecione a pasta que tem os 8 caracteres no que aparecem no fim do título que tinha a hash diferente *(fpor exemplo, se o erro ocorreu após `Checking title 0004013000003202...` então deves escolher a pasta `00003202`)*
+10. Selecione `content`
 
 The latest release of OTPHelper rarely shows false positives, but if you want to you can check manually just to be sure. To do this, copy the folder of the `.tmd` files to your SD card (Y button copies and pastes) and manually compare to see if at least one of the `.tmd` files in each folder match a Sha256Sum to [this list](https://gist.github.com/Plailect/a6789c6a87a2eee575da).
 
