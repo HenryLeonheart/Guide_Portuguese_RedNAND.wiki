@@ -1,3 +1,4 @@
++ Plailect por ter escrito este guia em inglês originalmente
 + AHP_Person pelo code.bin original
 + Normmatt pelo load.bin original
 + yellows8 por responder às minhas perguntas
