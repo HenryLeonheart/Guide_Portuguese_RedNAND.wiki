@@ -18,7 +18,7 @@ As regiões da China, Coreia e Taiwan vieram com a versão 4.X que é depois do 
 
 Uma grande parte deste guia é demorosa devido a dumps da NAND e downgrades, portanto o processo pode demorar várias horas devido ao processador lento da 3DS.
 
-As regiões C,K e T podem temporariamente mudar para U,E ou J mas isso é fora do âmbito deste guia.
+As regiões C,K e T podem temporariamente mudar para U, E ou J mas isso é fora do âmbito deste guia.
 
 Este guia foi escrito pelo Plailect onde o processo foi refinado e o software desenvolvido pela gente fantástica do [#Cakey no Freenode](https://webchat.freenode.net/?channels=%23Cakey). Ver a página de créditos para os créditos completos, este guia não existiria sem eles. 
 
