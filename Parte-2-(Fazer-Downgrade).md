@@ -1,10 +1,10 @@
 Esta parte do guia irá guiá-lo através de todo o processo de downgrade para 9.2.0 (a versão mais recente que dá controlo total do sistema) usando o PlaiSysUpdater.
 
-Esta versão do PlaiSysUpdater (que é compatível com sistemas posteriores ao 9.2.0) usa um exploit instável e por causa disso, pode levar algumas tentativas até aparecer os botões de escolha.
+Esta versão do PlaiSysUpdater (que é compatível com sistemas posteriores ao 9.2.0) usa um exploit instável e por causa disso, pode levar algumas tentativas até aparecerem os botões de escolha.
 
 Se o PlaiSysUpdater deixar de responder em algum ponto durante o downgrade ou deixar de funcionar (que pode acontecer ocasionalmente), deve desligar a 3DS usando o botão de energia. Irá ficar com o que se chama de um "downgrade parcial" ou "parcial" que é recuperável.
 
-Apesar de que um sistema que foi downgraded pode mostrar no sistema 9.2.0, não está feito. Deve reiniciar do início e fazer um downgrade uma segunda vez para instalar os ficheiros que estão em falta. O Browserhax vai funcionar em downgrades parciais desde que esteja a utilizar a versão recomendada do PlaiSysUpdater.
+Apesar de um sistema que foi downgraded poder mostrar no sistema 9.2.0, não está feito. Deve reiniciar do início e fazer um downgrade uma segunda vez para instalar os ficheiros que estão em falta. O Browserhax vai funcionar em downgrades parciais desde que esteja a utilizar a versão recomendada do PlaiSysUpdater.
 
 **DEVE fazer downgrade com o pack correto para a sua consola/região ou vai brickar.**
 
