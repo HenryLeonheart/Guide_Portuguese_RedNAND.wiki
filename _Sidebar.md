@@ -15,7 +15,7 @@
 [Part 4 - Getting the OTP](https://github.com/Plailect/Guide/wiki/Part-4-(Getting-the-OTP))    
 [Part 5 - arm9loaderhax](https://github.com/Plailect/Guide/wiki/Part-5-(arm9loaderhax))     
 
-[9.2.0 Update](https://github.com/Plailect/Guide/wiki/9.2.0-Update)    
+[Atualização 9.2.0](https://github.com/HenryLeonheart/Guia_PT-PT/wiki/Atualização-9.2.0)    
 [Region Changing](https://github.com/Plailect/Guide/wiki/Region-Changing)      
 
 [Donativos](https://github.com/HenryLeonheart/Guia_PT-PT/wiki/Donativos)    
