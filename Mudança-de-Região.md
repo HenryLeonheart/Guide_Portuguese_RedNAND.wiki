@@ -1,33 +1,34 @@
-This is add-on section for region changing your arm9loaderhax CFW SysNAND. This is done by installing the CIAs for and injecting the SecureInfo_A file from the region you want to switch to. This assumes that you already have a way to in CFW SysNAND; if you do not you should follow [this](https://github.com/Plailect/Guide/wiki/Part-5-%28arm9loaderhax-%26-Cakes%29#installing-fbi-into-sysnand) first.
+Esta é uma secção complementar do guia para mudar de região numa SysNAND com arm9loaderhax. Isto pode ser feito com a instalação de CIAs para injetar o ficheiro SecureInfo_A da região pretendida. Esta secção assume que já tenham CFW SysNAND; Se não tiverem, sigam  [esta](https://github.com/HenryLeonheart/Guia_PT-PT/wiki/Part-5-%28arm9loaderhax-&-AuReiNAND%29) secção primeiro.
 
-**You MUST have already completed Part 5 and installed arm9loaderhax or you will BRICK.**
+**É NECESSÁRIO ter completado a parte 5 e instalado o Arm9loaderhax ou vais BRICKAR.**
 
-**You SHOULD have confirmed functional NAND backups of your arm9loaderhax 3DS (such as `sysNAND-A9LHAX.bin`) in case something goes wrong.**
+**É ACONSELHÁVEL ter backups funcionais da NAND (como por exemplo `sysNAND-A9LHAX.bin`) no caso de algo errado acontecer.**
 
-Region changing does not support the eShop through this method, and it will be updated when I am aware of one that does.
+A e-shop não funciona desta maneira para quem mudar de região. Quando um método que permita que a e-shop funcione apareça, esta secção irá ser atualizada.
 
-Note that region changing is experimental and can break several things.
+Note que a mudança de regiões é experimental e pode fazer com que vários coisas deixem de funcionar.
 
-Region changing is almost completely unnecessary since AuReiNand now supports Region Free game installs.
+Mudar de região é quase desnecessário dado que o AuReiNand agora permite instalações livres de regiões.
 
-#### What you need
+
+#### O que é necessário
 
 * [SecureInfo_A.zip](https://mega.nz/#!4wdwlZpY!yPFb8D7lAFR-dz7yVYg0HeFfak1kge7KB0BvoWe0CHw) ([mirror](https://drive.google.com/file/d/0BzPfvjeuhqoDMlNVa3VJT2N1UFk/view?usp=sharing))
-* The latest release of [sysUpdater](https://github.com/profi200/sysUpdater/releases)
-* The latest release of [downgrade_check](https://github.com/svanheulen/downgrade_check/releases)
-* The 9.2.0 firmware pack zip file for your device and the region you want to switch to:    
-**Note that the New 3DS 9.2.0 packs are not the same as the ones in Part 2**
- +    [New 3DS 9.2.0 (Region Change) - EUR](https://mega.nz/#!Rg8XlZaR!-q7Xe_GHyt2MEWrLzKc3rxY2fE47QMFk-VN_3PE5i4w) ([Mirror](https://drive.google.com/file/d/0BzPfvjeuhqoDSDdEY1d1Zkg3eDg/view?usp=sharing))    
- +    [New 3DS 9.2.0 (Region Change) - JAP](https://mega.nz/#!x0c3CKBA!zJCScD9i_pVyu3s35N8ap4nLLC6M0GmDyz_VdNunGms) ([Mirror](https://drive.google.com/file/d/0BzPfvjeuhqoDTHlWNmlKaFRBM2s/view?usp=sharing))    
- +    [New 3DS 9.2.0 (Region Change) - USA](https://mega.nz/#!1oc0XASa!kAeUYyKEKFwdnE31c2hNHjvavSkE5HThDNLpMqXHH4o) ([Mirror](https://drive.google.com/file/d/0BzPfvjeuhqoDUURZUmc2d0VSVW8/view?usp=sharing))    
+* Versão mais recente do [sysUpdater](https://github.com/profi200/sysUpdater/releases)
+* Versão mais recente do [downgrade_check](https://github.com/svanheulen/downgrade_check/releases)
+* O Ficheiro do pack de firmware 9.2.0 zipado que quer mudar para:    
+**Note que os packs da New 3DS 9.2.0 não são os mesmos do pack da Part 2**
+ +    [New 3DS 9.2.0 (Mudança de Região) - EUR](https://mega.nz/#!Rg8XlZaR!-q7Xe_GHyt2MEWrLzKc3rxY2fE47QMFk-VN_3PE5i4w) ([Mirror](https://drive.google.com/file/d/0BzPfvjeuhqoDSDdEY1d1Zkg3eDg/view?usp=sharing))    
+ +    [New 3DS 9.2.0 (Mudança de Região) - JAP](https://mega.nz/#!x0c3CKBA!zJCScD9i_pVyu3s35N8ap4nLLC6M0GmDyz_VdNunGms) ([Mirror](https://drive.google.com/file/d/0BzPfvjeuhqoDTHlWNmlKaFRBM2s/view?usp=sharing))    
+ +    [New 3DS 9.2.0 (Mudança de Região) - USA](https://mega.nz/#!1oc0XASa!kAeUYyKEKFwdnE31c2hNHjvavSkE5HThDNLpMqXHH4o) ([Mirror](https://drive.google.com/file/d/0BzPfvjeuhqoDUURZUmc2d0VSVW8/view?usp=sharing))    
  ~
- +    [Old 3DS or 2DS 9.2.0 - EUR](https://mega.nz/#!xh0wCRYQ!AaxVlej5jG4YPthojiI403alEtYfrkqq4FfdTy10EcU
+ +    [Old 3DS ou 2DS 9.2.0 - EUR](https://mega.nz/#!xh0wCRYQ!AaxVlej5jG4YPthojiI403alEtYfrkqq4FfdTy10EcU
 ) ([Mirror](https://drive.google.com/file/d/0BzPfvjeuhqoDT0oxaGxPSmJ5Rlk/view?usp=sharing))    
- +    [Old 3DS or 2DS 9.2.0 - JAP](https://mega.nz/#!dxMUgTDL!sWvpVP4yWL_H66sOMG9VCJh3xMGG0_GgaX22gTpRE24
+ +    [Old 3DS ou 2DS 9.2.0 - JAP](https://mega.nz/#!dxMUgTDL!sWvpVP4yWL_H66sOMG9VCJh3xMGG0_GgaX22gTpRE24
 ) ([Mirror](https://drive.google.com/file/d/0BzPfvjeuhqoDNnNrXzh4UlFPNzQ/view?usp=sharing))    
- +    [Old 3DS or 2DS 9.2.0 - USA](https://mega.nz/#!VsMTFDIR!-TfpWoCcCNEky-EfWHFDb1Cf6Ob0VJL0oF01J2YD2Cs) ([Mirror](https://drive.google.com/file/d/0BzPfvjeuhqoDRVY4YWVsMjVqTkU/view?usp=sharing))    
+ +    [Old 3DS ou 2DS 9.2.0 - USA](https://mega.nz/#!VsMTFDIR!-TfpWoCcCNEky-EfWHFDb1Cf6Ob0VJL0oF01J2YD2Cs) ([Mirror](https://drive.google.com/file/d/0BzPfvjeuhqoDRVY4YWVsMjVqTkU/view?usp=sharing))    
 
-#### Instructions
+#### Instruções
 
 1. Copy and merge the `3ds` folder from the downgrade_check zip to the root of your SD card
 1. Copy `sysUpdater.cia` from the sysUpdater zip to the root of your SD card
