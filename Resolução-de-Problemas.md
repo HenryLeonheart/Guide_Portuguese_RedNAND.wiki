@@ -1,33 +1,34 @@
-If you are unable to boot your 3DS, please look for the section relevant to you, and follow the instructions. Once a solution works for you, you can proceed on with the main guide.
+Se não consegue ligar a 3DS, por favor veja a secção releavante ao seu problema e siga as instruções apresentadas. Se a solução apresentado funcionar, continue a seguir o guia principal.
 
-(The section is fairly long, try using Ctrl+F to search for your issue.)
+(Esta secção é um pouco extensa, tente usar o Ctrl+F e procure pelo seu problema.)
 
-**If you still cannot solve your issue and need to reach out for help, please upload all relevant .log files from the root of your SD card to [Up1](https://up1.ca/), then come for help prepared with a detailed description of your problem and what you've tried.**
+**Se mesmo assim não consegue resolver o seu problema e precisa de alguém que o ajude, por favor faça upload de todos os ficheiros .log da raíz do seu cartão SD para [Up1](https://up1.ca/) e peça ajuda com toda a informação detalhada que possuir acerca do seu problema e o que tentou.**
 
-## <a name="ts_bs_rednand" />Black screen on RedNAND boot
 
-1. Restore a backup to RedNAND. *(You should have one of these)*
+## <a name="ts_bs_rednand" />Ecrã preto quando inicia a RedNAND
 
-## <a name="ts_otphelper_verify_fail" />OTPHelper fails to verify my NAND
+1. Restaure um backup na sua RedNAND. *(Deve ter um destes)*
 
-Do the steps for the error you are getting.
+## <a name="ts_otphelper_verify_fail" />O OTPHelper falha a verificação da minha NAND
+
+Repita os passos para voltar a ter o erro que teve.
 
 ####"FIRM0 hash mismatch!"
 
-1. **STOP; DO NOT TOUCH ANYTHING; A REBOOT RIGHT NOW COULD BRICK YOU IF AN INCORRECT FIRM WAS INSTALLED TO SYSNAND**
-3. Download the 2.1.0 [firm.bin](https://mega.nz/#!R0NHBBhZ!R8EjGr9aL5iL_OFoGmDpXxtoIk4bLlFxE68ioo4zLEQ) ([mirror](https://drive.google.com/file/d/0BzPfvjeuhqoDVm55N1dhNmsyZjQ/view?usp=sharing))
-2. On your 3DS, press B until you see the main menu
-3. **Carefully** press the **SELECT** button to eject your SD card
-4. **WITHOUT TURNING OFF YOUR 3DS,** take your SD card out and put it in your computer
-5. Copy `firm.bin` to the root of your SD card
-6. Reinsert your SD card into your 3DS
-7. Press **B** until you see the main menu
-8. Select "FIRM Dump & Inject..."
-9. Select "EmuNAND FIRM0 Inject" from `firm.bin`
-11. Select "EmuNAND FIRM1 Inject" from `firm.bin`
-12. Press B until you see the main menu
-13. Perform "One Click Setup"
-14. If this still fails, restore SysNAND from `SysNAND_original.bin`, restore RedNAND from `emuNAND_formatted.bin` and retry from Part 4 - Section II - Step 9.
+1. **PARE; NÃO TOQUE EM NADA; UMA REINICIALIZAÇÃO NESTE MOMENTO PODERÁ BRICKAR A SUA CONSOLA SE UM FIRM INCORRETO FOR INSTALADO NA SYSNAND**
+3. Descarregue o [firm.bin](https://mega.nz/#!R0NHBBhZ!R8EjGr9aL5iL_OFoGmDpXxtoIk4bLlFxE68ioo4zLEQ) ([mirror](https://drive.google.com/file/d/0BzPfvjeuhqoDVm55N1dhNmsyZjQ/view?usp=sharing)) firm
+2. Na sua 3DS, pressione B até ver o menu principal
+3. **Gentilmente** pressione o botão **SELECT** e ejete o cartão SD
+4. **SEM DESLIGAR A SUA 3DS,** tire o cartão SD e coloque no computador
+5. Copie `firm.bin` para a raíz do cartão SD
+6. Reinsira o cartão SD na sua 3DS
+7. Pressione **B** até ver o menu principal
+8. Selecione "FIRM Dump & Inject..."
+9. Selecione "EmuNAND FIRM0 Inject" de `firm.bin`
+11. Selecione "EmuNAND FIRM1 Inject" de `firm.bin`
+12. Pressione B até ver o menu principal
+13. Execute o "One Click Setup"
+14. Se mesmo assim falhar, restaure a SysNAND do `SysNAND_original.bin`, restaure a RedNAND de `emuNAND_formatted.bin` e recomece a partir da Parte 4 - Secção II - Passo 9.
 
 ####"Validation Stage 1: FAILED" and "Validation Stage 2: FAILED"  
 
