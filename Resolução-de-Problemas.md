@@ -78,49 +78,48 @@ O Plailect errou numa versão mais antiga do guia e alguns utilizadores fizeram 
 
 ## <a name="ts_otp_helper" />O OTPHelper/Decrypt9 não restaura / não encontra o meu backup da NAND
 
-1. Make sure you do not have any folder named "Decrypt9" on **the root** of your SD card
-1. Try redownloading and recopying the OTPHelper files
-3. Try checking your SD card file system with something like `fsck.vfat <sd partition path>` (on *nix) or `CHKDSK <sd drive letter> /F` (on Windows)
-2. Try backing up your SD card files, then formatting it and copying them back
-5. Try a different SD card
+1. Certifique-se que não tem uma pasta chamada "Decrypt9" na **raíz** do seu cartão SD
+2. Tente descarregar novamente e copiar os ficheiros do OTPHelper
+3. Tente verificar o sistema de ficheiros do seu cartão SD por algo como `fsck.vfat <caminho da partição SD>` (no *nix) ou `CHKDSK <letra do cartão SD> /F` (no Windows)
+4. Tente fazer backup dos ficheiros do cartão SD e depois formatar o cartão, copiando os ficheiros de volta no final
+5. Tente outro cartão SD
 
 ## <a name="ts_sys_down" />Ecrã preto na SysNAND após fazer downgrade
 
-1. Try booting with your SD card out, and then reinserting it after booting.
-   1. Power off your 3DS by holding down the power button.
-   2. Take out the SD card.
-   3. Power on the 3DS.
-   4. When the home menu appears, reinsert your SD card.
-2. If you have a hardmod and a NAND backup, flash the backup back to SysNAND.
-3. Try booting into recovery mode and updating your system.    
-   *This probably will not work for an Old 3DS downgraded to 2.1.0*    
-   **This will BRICK a New 3DS downgraded to 2.1.0**
-   1. Power off your 3DS by holding down the power button.
-   2. Hold L+R+A+Up.
-   3. Power on the 3DS.
-   4. If you enter safe mode, update your 3DS *only if you have an entrypoint for the latest FW version and it is possible to downgrade from it* and attempt the downgrade again.
-4. Your 3DS may be bricked. For real time support, contact me or any other channel operator at [#3dshacks on Rizon IRC](https://qchat.rizon.net/?channels=3dshacks&uio=d4).
+1. Tente ligar  3DS sem o cartão SD e depois reinseri-lo após a consola ligar.
+   1. Desligue a consola carregando no botão de energia.
+   2. Retire o cartão SD.
+   3. Ligue a 3DS.
+   4. Quando o menu inicial aparecer, reinsira o cartão SD.
+
+2. Se tiver um hardmod ou um backup da NAND, faça flash de um backup novamente na sysNAND.
+
+3. Tente iniciar o modo de recuperação e atualizar o sistema.
+   *Isto provavelmente não vai funcionar com uma Old 3DS que teve um downgrade para 2.1.0*    
+   **Isto VAI brickar uma New 3DS que teve um downgrade para 2.1.0**
+   1. Desligue a consola carregando no botão de energia.
+   2. Carregue no L+R+A+Up.
+   3. Ligue a 3DS.
+   4. Se entrar no modo seguro, atualize a 3DS *apenas se tiver um ponto de entrada para a versão mais recente do firmware e que seja possível downgrade nessa versão* e tente fazer downgrade novamente.
+
+4. A sua 3DS pode estar brickada. Para suporte em tempo real, contacte o Plailect ou outro operador do canal  [#3dshacks no Rizon IRC](https://qchat.rizon.net/?channels=3dshacks&uio=d4).
 
 ## <a name="ts_sys_a9lh" />Ecrã preto na SysNAND quando inicia após instalar o Arm9LoaderHax
 
-1. Ensure you have a working payload.
-   1. Check for the existence of `arm9loaderhax.bin` in the root of your SD card.
-   2. If you are following the AuReiNand guide, check that
-      1. `/aurei/firmware.bin` exist; and
-      2. `/aurei/firmware.bin` is the correct one for your console.
-   3. If you are following the CakesFW guide, check that
-      1. `/arm9bootloader.bin` exists;
-      2. `/Cakes/firmware.bin` and `/Cakes/firmkey.bin` exist and are the correct ones for your console; and
-      3. `/boot_config.ini` exists.
-2. Test booting Decrypt9
-   1. On CakesFW, hold X on boot
-   2. On AuReiNand, hold Start on boot
-2. Try [this test payload](https://mega.nz/#!YxMiGDhB!VZLv2XPSqFFzEhf4kGMXAdQtSpIGvnp2vu2W1j4o7cc/) ([mirror](https://drive.google.com/file/d/0BzPfvjeuhqoDanVaR3FTUTFqNFU/view?usp=sharing)).
-   1. Rename `/arm9loaderhax.bin`, if it exists, to something else.
-   2. Place the `arm9loaderhax.bin` from the archive linked above in your SD root.
-   3. Insert your SD card into your 3DS and power on.
-   4. Press A. Your 3DS should power off; this means arm9loaderhax is working and something else is broken; your device is **not** bricked.
-3. Your 3DS may be bricked. For real time support, contact me or any other channel operator at [#3dshacks on Rizon IRC](https://qchat.rizon.net/?channels=3dshacks&uio=d4).
+1. Verifique que tem um payload funcional.
+   1. Verifique se existe um `arm9loaderhax.bin` na raíz do cartão SD.
+      1. Verifique se `/aurei/firmware.bin` existe;
+      2. Verifique se `/aurei/firmware.bin` é o correto para a sua consola.
+
+2. Teste abrir o Decrypt9
+   1. Carregue no Start quando ligar a consola
+2. Tente [este](https://mega.nz/#!YxMiGDhB!VZLv2XPSqFFzEhf4kGMXAdQtSpIGvnp2vu2W1j4o7cc/) ([mirror](https://drive.google.com/file/d/0BzPfvjeuhqoDanVaR3FTUTFqNFU/view?usp=sharing))payload de teste.
+   1. Renomeie `/arm9loaderhax.bin`, se existir para outra coisa.
+   2. Coloque o `arm9loaderhax.bin` do arquivo acima na raíz do cartão SD.
+   3. Insira o cartão SD na 3DS e ligue-a.
+   4. Pressione A. A sua 3DS deve desligar; Isto significa que o Arm9LoaderHax está a funcionar e outra coisa é que não está funcional; A sua consola **não** está brickada.
+
+3. A sua 3DS poderá estar brickada. Para suporte em tempo real, contacte o Plailect ou outro operador do canal  [#3dshacks no Rizon IRC](https://qchat.rizon.net/?channels=3dshacks&uio=d4).
 
 ## <a name="ts_sys_blue" />Ecrã azul quando a 3DS liga (erro de bootrom)
 
