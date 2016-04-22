@@ -1,4 +1,4 @@
-Se apreciaram este guia, o Plailect aceita donativos através do seguinte:
+Se gostaram este guia, o Plailect aceita donativos através do seguinte:
 
 
 Paypal: devonmaloney@hotmail.com    
