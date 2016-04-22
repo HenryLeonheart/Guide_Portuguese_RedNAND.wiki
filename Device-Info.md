@@ -1,6 +1,6 @@
-This page is to help new users differentiate between the different 3DS devices.
+Esta página serve para ajudar novos utilizadores a distinguirem as diferentes consolas 3DS.
 
-The colors may vary, but note the button placement and features of each device carefully.
+As cores podem variar mas tomem nota da colocação dos botões e caracterísitcas de cada consola com cuidado.
 
 ##New 3DS
 
