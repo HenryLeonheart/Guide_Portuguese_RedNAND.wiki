@@ -4,7 +4,7 @@
 
 Este guia foi feito de maneira a ajudar um utilizador que tenha um 3DS sem qualquer modificação até um firmware personalizado através do Arm9LoaderHax (que permite quase total controlo sobre a consola para coisas como instalar software homebrew/temas feitos por utilizadores/etc no menu principal).
 
-**Tem havido alguma confusão entre utilizadores sobre que consolas têm e os seus nomes. Vejam **ESTA** esta página para imagens de cada tipo de 3DS.**
+**Tem havido alguma confusão entre utilizadores sobre que consolas têm e os seus nomes. Vejam [esta](https://github.com/HenryLeonheart/Guia_PT-PT/wiki/Informa%C3%A7%C3%B5es-das-Consolas) esta página para imagens de cada tipo de 3DS.**
 
 Este guia vai funcionar nas New 3DS, Old 3DS e 3DS das regiões Europeias, Japonesas ou Americanas no firmware 10.7.0 ou inferior.
 
