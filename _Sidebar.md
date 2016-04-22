@@ -6,7 +6,7 @@
 
 [OTP Info](https://github.com/Plailect/Guide/wiki/OTP-Info)    
 [NAND Size](https://github.com/Plailect/Guide/wiki/NAND-Size)    
-[Device Info](https://github.com/Plailect/Guide/wiki/Device-Info)    
+[Informações das Consolas](https://github.com/HenryLeonheart/Guia_PT-PT/wiki/Informa%C3%A7%C3%B5es-das-Consolas)    
 
 
 [Part 1 - Homebrew](https://github.com/Plailect/Guide/wiki/Part-1-(Homebrew))    
