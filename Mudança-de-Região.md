@@ -30,15 +30,15 @@ Mudar de região é quase desnecessário dado que o AuReiNand agora permite inst
 
 #### Instruções
 
-1. Copy and merge the `3ds` folder from the downgrade_check zip to the root of your SD card
-1. Copy `sysUpdater.cia` from the sysUpdater zip to the root of your SD card
-2. Copy `SecureInfo_A` from the folder of the region you want to switch to from `SecureInfo_A.zip` to the root of your SD card
-2. Delete any existing `updates` folder from your SD card if there is one
-3. Copy the `updates` folder from the 9.2.0 firmware zip to the root of your SD card
-4. Eject your SD card and put it back in your 3DS
-5. Use FBI to install `sysUpdater.cia`
-6. Get back to the home menu then open sysUpdater
-7. Press Y to downgrade to the region you want to switch to
+1. Copiar and merge the `3ds` folder from the downgrade_check zip to the root of your SD card
+1. Copiar `sysUpdater.cia` from the sysUpdater zip to the root of your SD card
+2. Copiar `SecureInfo_A` from the folder of the region you want to switch to from `SecureInfo_A.zip` to the root of your SD card
+2. Apagar any existing `updates` folder from your SD card if there is one
+3. Copiar the `updates` folder from the 9.2.0 firmware zip to the root of your SD card
+4. Ejetar your SD card and put it back in your 3DS
+5. Usar FBI to install `sysUpdater.cia`
+6. VoltarGet back to the home menu then open sysUpdater
+7. Pressionar Y to downgrade to the region you want to switch to
 11. If you get an error before installation, power off your 3DS by holding the power button and try again (this can take many tries)
 13. If you freeze on the "Rebooting in 10 seconds" line for longer than 10 seconds, it is safe to power off your 3DS by holding the power button
 5. Boot into arm9loaderhax Decrypt9 by holding X on CakesFW or L+R on AuReiNand on boot (you will boot to a black screen otherwise)
