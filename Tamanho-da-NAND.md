@@ -1,8 +1,8 @@
-A valid NAND backup should be one of the following sizes.    
+Um backup válido da NAND deve ter os seguintes tamanhos.   
 
-**Your backup should match one of the sizes on this page; if it does not, you should delete it and make a new one!**
+**O teu backup deve ter um dos seguintes tamanhos nesta página; Se não tiver, deves apagá-lo e fazer um novo backup!**
 
-The brand name refers to the manufacturer of the NAND chip in your device, **not** your SD card. 
+O nome da marca refere-se ao fabricante do chip NAND da tua consola, **não** do teu cartão SD.
 
 **https://github.com/Plailect/Guide/wiki/FAQ#faq_rednand**
 
