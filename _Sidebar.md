@@ -1,7 +1,7 @@
 [Página Principal](https://github.com/HenryLeonheart/Guia_PT-PT/wiki/)    
 [Perguntas Frequentes](https://github.com/HenryLeonheart/Guia_PT-PT/wiki/Perguntas-Frequentes)    
-*Falta Traduzir* [Troubleshooting](https://github.com/Plailect/Guide/wiki/Troubleshooting)    
-*Falta Traduzir* **[Get Started](https://github.com/Plailect/Guide/wiki/Get-Started)**
+*Falta Traduzir* [Troubleshooting](https://github.com/HenryLeonheart/Guia_PT-PT/wiki/Troubleshooting)    
+*Falta Traduzir* **[Get Started](https://github.com/HenryLeonheart/Guia_PT-PT/wiki/Get-Started)**
 
 
 [Informações sobre o OTP](https://github.com/HenryLeonheart/Guia_PT-PT/wiki/Informa%C3%A7%C3%B5es-sobre-o-OTP)    
@@ -10,10 +10,10 @@
 
 
 [Parte 1 - Homebrew](https://github.com/HenryLeonheart/Guia_PT-PT/wiki/Parte-1-%28Homebrew%29)    
-*Falta Traduzir* [Part 2 - Downgrading](https://github.com/Plailect/Guide/wiki/Part-2-(Downgrading))    
-*Falta Traduzir* [Part 3 - RedNAND](https://github.com/Plailect/Guide/wiki/Part-3-(RedNAND))    
-*Falta Traduzir* [Part 4 - Getting the OTP](https://github.com/Plailect/Guide/wiki/Part-4-(Getting-the-OTP))    
-*Falta Traduzir* [Part 5 - arm9loaderhax](https://github.com/Plailect/Guide/wiki/Part-5-(arm9loaderhax))     
+*Falta Traduzir* [Part 2 - Downgrading](https://github.com/HenryLeonheart/Guia_PT-PT/wiki/Part-2-%28Downgrading%29)    
+*Falta Traduzir* [Part 3 - RedNAND](https://github.com/HenryLeonheart/Guia_PT-PT/wiki/Part-3-%28RedNAND%29)    
+*Falta Traduzir* [Part 4 - Getting the OTP](https://github.com/HenryLeonheart/Guia_PT-PT/wiki/Part-4-%28Getting-the-OTP%29)    
+*Falta Traduzir* [Part 5 - arm9loaderhax](https://github.com/HenryLeonheart/Guia_PT-PT/wiki/Part-5-%28arm9loaderhax%29)     
 
 [Atualização 9.2.0](https://github.com/HenryLeonheart/Guia_PT-PT/wiki/Atualização-9.2.0)    
 [Mudança de Região](https://github.com/HenryLeonheart/Guia_PT-PT/wiki/Mudan%C3%A7a-de-Regi%C3%A3o)      
