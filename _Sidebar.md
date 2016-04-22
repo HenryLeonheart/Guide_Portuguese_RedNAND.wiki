@@ -5,7 +5,7 @@
 
 
 [OTP Info](https://github.com/Plailect/Guide/wiki/OTP-Info)    
-[NAND Size](https://github.com/Plailect/Guide/wiki/NAND-Size)    
+[Tamanho da NAND](https://github.com/HenryLeonheart/Guia_PT-PT/wiki/Tamanho-da-NAND)    
 [Informações das Consolas](https://github.com/HenryLeonheart/Guia_PT-PT/wiki/Informa%C3%A7%C3%B5es-das-Consolas)    
 
 
