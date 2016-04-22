@@ -16,7 +16,7 @@
 [Part 5 - arm9loaderhax](https://github.com/Plailect/Guide/wiki/Part-5-(arm9loaderhax))     
 
 [Atualização 9.2.0](https://github.com/HenryLeonheart/Guia_PT-PT/wiki/Atualização-9.2.0)    
-[Region Changing](https://github.com/Plailect/Guide/wiki/Region-Changing)      
+[Mudança de Região](https://github.com/HenryLeonheart/Guia_PT-PT/wiki/Mudan%C3%A7a-de-Regi%C3%A3o)      
 
 [Donativos](https://github.com/HenryLeonheart/Guia_PT-PT/wiki/Donativos)    
 [Créditos](https://github.com/HenryLeonheart/Guide/wiki/Cr%C3%A9ditos)    
