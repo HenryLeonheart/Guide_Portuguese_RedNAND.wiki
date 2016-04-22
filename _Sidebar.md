@@ -19,4 +19,4 @@
 [Region Changing](https://github.com/Plailect/Guide/wiki/Region-Changing)      
 
 [Donations](https://github.com/Plailect/Guide/wiki/Donations)    
-[Credits](https://github.com/Plailect/Guide/wiki/Credits)    
+[Créditos](https://github.com/HenryLeonheart/Guide/wiki/Cr%C3%A9ditos)    
