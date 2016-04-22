@@ -1,5 +1,5 @@
 [Página Principal](https://github.com/HenryLeonheart/Guia_PT-PT/wiki/)    
-[FAQ](https://github.com/Plailect/Guide/wiki/FAQ)    
+[Perguntas Frequentes](https://github.com/HenryLeonheart/Guia_PT-PT/wiki/Perguntas-Frequentes)    
 [Troubleshooting](https://github.com/Plailect/Guide/wiki/Troubleshooting)    
 **[Get Started](https://github.com/Plailect/Guide/wiki/Get-Started)**
 
