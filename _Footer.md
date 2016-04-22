@@ -1,2 +1,2 @@
-For support, contact me or ask for help at [#3dshacks on Rizon IRC](https://gate.omicron.pw/).    
-If you appreciate this guide, I accept [donations](https://github.com/Plailect/Guide/wiki/Donations) through both Bitcoin and PayPal.
+Para suporte, contactar-me or pedir ajudar do [#3dshacks no Rizon IRC](https://gate.omicron.pw/).    
+Se gostaram deste guia, eu aceito donativos [Donativos](https://github.com/HenryLeonheart/Guia_PT-PT/wiki/Donativos) através de Bitcoin ou PayPal.
