@@ -18,5 +18,5 @@
 [9.2.0 Update](https://github.com/Plailect/Guide/wiki/9.2.0-Update)    
 [Region Changing](https://github.com/Plailect/Guide/wiki/Region-Changing)      
 
-[Donations](https://github.com/Plailect/Guide/wiki/Donations)    
+[Donativos](https://github.com/HenryLeonheart/Guia_PT-PT/wiki/Donativos)    
 [Créditos](https://github.com/HenryLeonheart/Guide/wiki/Cr%C3%A9ditos)    
