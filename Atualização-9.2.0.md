@@ -34,31 +34,31 @@ Note que os termos EmuNAND e RedNAND referem-se a ligeiramente diferentes maneir
 #### Instruções
 
 1. Se já estiver instalado o Menuhax anteriormente, deve removê-lo. Basta mudar de tema para um outro qualquer
-2. Copiar `slot0x25keyX.bin` para a raíz do cartão SD
-2. Copiar `rxTools.dat` da pasta zipada rxTools para a raíz do cartão SD
-3. Copiar `Launcher.dat` da pasta zipada Decrypt9WIP para a raíz do cartão SD
-5. Apagar qualquer pasta `updates` do cartão SD se existir alguma
-6. Copiar a `updates` do zip com o firmware 9.2.0 para a raíz do cartão SD
-7. Copiar sysUpdater.cia from the sysUpdater zip para a raíz do cartão SD
-8. Ejetar o cartão SD e voltar a colocá-lo na 3DS 
-9. Abrir o browser e ir à página `http://www.reboot.ms/3ds/load.html?Launcher.dat`
+2. Copie `slot0x25keyX.bin` para a raíz do cartão SD
+2. Copie `rxTools.dat` da pasta zipada rxTools para a raíz do cartão SD
+3. Copie `Launcher.dat` da pasta zipada Decrypt9WIP para a raíz do cartão SD
+5. Apague qualquer pasta `updates` do cartão SD se existir alguma
+6. Copie a `updates` do zip com o firmware 9.2.0 para a raíz do cartão SD
+7. Copie sysUpdater.cia from the sysUpdater zip para a raíz do cartão SD
+8. Ejete o cartão SD e volte a colocá-lo na 3DS 
+9. Abra o browser e ir à página `http://www.reboot.ms/3ds/load.html?Launcher.dat`
 10. Se o exploit for bem sucedido, a consola irá reiniciar para o Decrypt9
-11. Ir à opção SysNAND File Options, selecionar Dump Health & Safety option para fazer dump do ficheiro `hs.app`
-12. Pressione Select para ejetar o cartão SD e voltar a inserir no computador
-13. Extrair o Universal Inject Generater, copiar tanto o `hs.app` do cartão SD e o `FBI.cia` do zip do FBI para a pasta `input`
-14. Duplo clique em `go.bat`
-15. Copiar `FBI_inject_with_banner.app` para a raíz do cartão SD e reinserir o cartão SD na 3DS
-16. Pressione B no Decrypt9, ir a SysNAND File Options e selecionar a opção Inject Health & Safety
+11. Vá à opção SysNAND File Options e selecione Dump Health & Safety option para fazer dump do ficheiro `hs.app`
+12. Pressione Select para ejetar o cartão SD e volte a inserir no computador
+13. Extraia o Universal Inject Generater e copie tanto o `hs.app` do cartão SD e o `FBI.cia` do zip do FBI para a pasta `input`
+14. Faça duplo clique em `go.bat`
+15. Copie `FBI_inject_with_banner.app` para a raíz do cartão SD e reinsira o cartão SD na 3DS
+16. Pressione B no Decrypt9 e vá à SysNAND File Options, selecione a opção Inject Health & Safety
 17. Pressione para baixo e selecione `FBI_inject_with_banner.app`, depois pressione A para injetar
 18. Volte a RedNAND file options no menu do Decrypt9 *(Se existir)*
 19. Faça Backup da RedNAND para `emuNAND.bin` *(Se existir)*
 19. Vá ao menu SysNAND file options no menu principal
 29. Faça Backup da SysNAND para `sysNAND.bin`
 30. Pressione Select no menu principal para ejetar o cartão SD
-31. Colocar o cartão SD no computador, renomear `sysNAND.bin` e `emuNAND.bin` *(Se existir)* para `sysNAND-OLD.bin` e `emuNAND-OLD.bin` *(Se existir)*
-32. Copiar `sysNAND-OLD.bin` e `emuNAND-OLD.bin` *(Se exitir)* para um local seguro no computador no caso de querer voltar atrás para esta versão
-33. Apagar `sysNAND-OLD.bin` e `emuNAND-OLD.bin` *(Se existir)* do cartão SD
-34. Reinserir o cartão SD na 3DS, pressione Start para reiniciar a 3DS
+31. Coloque o cartão SD no computador e renomeie `sysNAND.bin` e `emuNAND.bin` *(Se existir)* para `sysNAND-OLD.bin` e `emuNAND-OLD.bin` *(Se existir)*
+32. Copie `sysNAND-OLD.bin` e `emuNAND-OLD.bin` *(Se exitir)* para um local seguro no computador no caso de querer voltar atrás para esta versão
+33. Apague `sysNAND-OLD.bin` e `emuNAND-OLD.bin` *(Se existir)* do cartão SD
+34. Reinsira o cartão SD na 3DS e pressione Start para reiniciar a 3DS
 35. Abra o browser e vá a `http://www.reboot.ms/3ds/load.html?rxTools.dat`
 36. Se o exploit for bem sucedido, irá ter iniciado o rxTools e irá pedir para pressionar o botão R, que deve fazer
 37. Deixe instalar os ficheiros que precisa
@@ -66,7 +66,7 @@ Note que os termos EmuNAND e RedNAND referem-se a ligeiramente diferentes maneir
 39. A sua 3DS irá reiniciar para o menu principal
 40. Inicie a aplicação de Saúde & Segurança (que agora é o FBI)
 41. Procure `sysUpdater.cia` e pressione A para instalar
-42. Se tiver um erro de base de dados, é porque a 3DS nunca foi à e-shop anteriormente. Para resolver isto, retire o cartão SD da consola e coloque no computador, abra a pasta Nintendo 3DS. A partir daqui, vá à primeira pasta com um ID, depois à segunda pasta com um ID. Os IDs vão ter nomes aparetemente aleatórios. Agora vá à pasta`dbs` e crie dois ficheiros vazios chamados `title.db` e `import.db`. Insira o cartão SD na 3DS e vá a Definições > 3DS > Software. O sistema irá dizer que a base de dados tem de ser reconstruida. Permita que reconstrua e refaça os passos 9 até ao 17.
+42. Se tiver um erro de base de dados, é porque a 3DS nunca foi à e-shop anteriormente. Para resolver isto, retire o cartão SD da consola e coloque no computador, abra a pasta Nintendo 3DS. A partir daqui, vá à primeira pasta com um ID, depois à segunda pasta com um ID. Os IDs vão ter nomes aparentemente aleatórios. Agora vá à pasta`dbs` e crie dois ficheiros vazios chamados `title.db` e `import.db`. Insira o cartão SD na 3DS e vá a Definições > 3DS > Software. O sistema irá dizer que a base de dados tem de ser reconstruída. Permita que seja reconstruída e refaça os passos 9 até ao 17.
 43. Pressione o botão Home e vá ao menu principal, abra o sysUpdater e pressione o botão A para instalar
 
 Pode seguir o resto do guia a partir [daqui](https://github.com/HenryLeonheart/Guia_PT-PT/wiki/Get-Started).
