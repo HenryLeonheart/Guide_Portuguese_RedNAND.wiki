@@ -43,30 +43,37 @@ Repita os passos para voltar a ter o erro que teve.
 9. Selecione a pasta que tem os 8 caracteres no que aparecem no fim do título que tinha a hash diferente *(fpor exemplo, se o erro ocorreu após `Checking title 0004013000003202...` então deves escolher a pasta `00003202`)*
 10. Selecione `content`
 
-The latest release of OTPHelper rarely shows false positives, but if you want to you can check manually just to be sure. To do this, copy the folder of the `.tmd` files to your SD card (Y button copies and pastes) and manually compare to see if at least one of the `.tmd` files in each folder match a Sha256Sum to [this list](https://gist.github.com/Plailect/a6789c6a87a2eee575da).
+A versão mais recente do OTPHelper raramente mostra falsos positivos, mas se quiser verificar manualmente, tem essa opção. Para fazer isso, copie a pasta dos ficheiros `.tmd` para o seu cartão SD (o botão Y copia e cola) e compare manualmente para ver se pelo menos um dos ficheiros `.tmd` files em cada pasta corresponde ao Sha256Sum desta [lista](https://gist.github.com/Plailect/a6789c6a87a2eee575da).
 
-If, in each folder, **at least one** of the `.tmd` files matches a hash on the list, this was a a false positive and you can use the following steps. **If it is a New 3DS you should unbrick EmuNAND first.** Go to "NAND Backup & Restore" -> "Clone RedNAND to SysNAND" then use "NAND Validation Options" -> "Validate SysNAND Downgrade" and confirm your SysNAND only has the same error as EmuNAND. **If you get a NEW error after cloning RedNAND to SysNAND, restore SysNAND from `SysNAND_original.bin`, restore RedNAND from `emuNAND_formatted.bin` and retry from Part 4 - Section II - Step 9.** If you do not get a NEW error, continue with the guide, ignoring the error.
+Se em cada pasta, **pelo menos um** dos ficheiros `.tmd` corresponder a um hash na lista, isto foi um falso positivo e pode usar os seguintes passos:
 
-If, in any folder, **none** of the `.tmd` files match, then this was a legitimate downgrade error and you have been saved from a brick; you should restore RedNAND from `emuNAND_formatted.bin` and retry from Part 4 - Section II - Step 9
+1. **Se for uma New 3DS, deve fazer unbrick da EmuNAND primeiro.** 
+2. Vá a "NAND Backup & Restore" e depois selecione a opção "Clone RedNAND to SysNAND" 
+3. Selecione "NAND Validation Options" e depois a opção "Validate SysNAND Downgrade"
+4. Confirme se a sua SysNAND tem o mesmo erro que a EmuNAND
+5. **Se tiver um NOVO erro após clonar a RedNAND para a SysNAND, restaure a SysNAND a partir de `SysNAND_original.bin`, restaure a RedNAND a partir de `emuNAND_formatted.bin` e volte a fazer a Parte 4 - Secção II - Passo 9**
+6. **Se não tiver um NOVO erro, continue o guia, ignorando o erro**
 
-Check all of the titles that mismatch with this same method.
+Se em qualquer pasta, **nenhum** dos ficheiros `.tmd` tiver correspondência, então isto foi um erro legítimo de downgrade e foi salvo de ter um brick; Deve restaurar a RedNAND a partir de `emuNAND_formatted.bin` e tentar novamente a partir da Parte 4 - Secção II - Passo 9
+
+Verifique todos os títulos que não tiverem correspondência com o mesmo método.
 
 ####"Validation Stage 1: SUCCESS" and "Validation Stage 2: FAILED"
 
-This will happen due to having a fragmented NAND (caused by various things such as rxTools' shitty FBI injection or some Gateway software). OTPHelper cannot check the files of a fragmented NAND, but if you got "Validation Stage 1: SUCCESS" then "Validation Stage 2: FAILED" will rarely be an anything but a false positive.
+Isto acontece devido a uma NAND fragmentada (causada por várias coisas como a injeção do FBI feita pelo RxTools ou algum software da Gateway). O OTPHelper não pode verificar os ficheiros de uma NAND fragmentada, mas se teve um  "Validation Stage 1: SUCCESS", então "Validation Stage 2: FAILED" raramente irá ser outra coisa que não um falso positivo.
 
-You can either flash to SysNAND at your own risk, or attempt to defragment your NAND by using Decrypt9 to dump your CTRNAND partition, then mounting it on your computer using something like [OSFMount](http://www.osforensics.com/tools/mount-disk-images.html) and defragging that mounted CTRNAND using something like [Defraggler](https://www.piriform.com/defraggler/download/standard).
+Pode flashar a SysNAND por sua conta e risco, ou tentar desfragmentar a NAND usando o Decrypt9 para fazer dump da partição CTRNAND, depois monte-a no PC usando algo como o [OSFMount](http://www.osforensics.com/tools/mount-disk-images.html) e desfragmente a CTRNAND montada usando algo como o [Defraggler](https://www.piriform.com/defraggler/download/standard).
 
 ## <a name="ts_bs_ctrnand" />Ecrã preto quando a SysNAND inicia após injetar a CTRNAND
 
-I screwed up in an old version of the guide and had users backup before updating rather than the other way around, so your CFW expects a 10.2+ NAND and gets a 9.2 one instead.
+O Plailect errou numa versão mais antiga do guia e alguns utilizadores fizeram backup antes de atualizar e não ao contrário, o que leva a que o CFW esteja à espera de uma NAND 10.2+ e tem uma 9.2.
 
 #####AuReiNand
 
-1. Download [patched_firmware_sys.bin](https://up1.ca/#BBTyUYm47YF3hBwBYhKGsA)
-2. Delete `patched_firmware_sys.bin` from the `/aurei/` folder on the root of your SD card if it exists
-3. Copy the `patched_firmware_sys.bin` you downloaded to the `/aurei/` folder on the root of your SD card
-4. Do the rest of Part 5, after updating RedNAND to the latest version delete `patched_firmware_sys.bin` from the `/aurei/` folder on the root of your SD card to have it generate a new one
+1. Descarregue o [patched_firmware_sys.bin](https://up1.ca/#BBTyUYm47YF3hBwBYhKGsA)
+2. Apague o `patched_firmware_sys.bin` da pasta `/aurei/` na raíz do cartão SD se existir
+3. Copie o `patched_firmware_sys.bin` que descarregou para a pasta `/aurei/` que está na raíz do cartão SD
+4. Continue o resto da Parte 5, após atualizar a RedNAND para a versão mais recente, apague o  `patched_firmware_sys.bin` da pasta `/aurei/` na raíz do seu cartão SD para gerar um novo ficheiro
 
 
 ## <a name="ts_otp_helper" />O OTPHelper/Decrypt9 não restaura / não encontra o meu backup da NAND
