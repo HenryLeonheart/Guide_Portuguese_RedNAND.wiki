@@ -1,7 +1,7 @@
 [Página Principal](https://github.com/HenryLeonheart/Guia_PT-PT/wiki/)    
 [Perguntas Frequentes](https://github.com/HenryLeonheart/Guia_PT-PT/wiki/Perguntas-Frequentes)    
 *Falta Traduzir* [Troubleshooting](https://github.com/HenryLeonheart/Guia_PT-PT/wiki/Troubleshooting)    
-*Falta Traduzir* **[Get Started](https://github.com/HenryLeonheart/Guia_PT-PT/wiki/Get-Started)**
+**[Início](https://github.com/HenryLeonheart/Guia_PT-PT/wiki/In%C3%ADcio)**
 
 
 [Informações sobre o OTP](https://github.com/HenryLeonheart/Guia_PT-PT/wiki/Informa%C3%A7%C3%B5es-sobre-o-OTP)    
