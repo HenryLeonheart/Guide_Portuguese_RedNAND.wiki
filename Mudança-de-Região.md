@@ -30,29 +30,28 @@ Mudar de região é quase desnecessário dado que o AuReiNand agora permite inst
 
 #### Instruções
 
-1. Copiar and merge the `3ds` folder from the downgrade_check zip to the root of your SD card
-1. Copiar `sysUpdater.cia` from the sysUpdater zip to the root of your SD card
-2. Copiar `SecureInfo_A` from the folder of the region you want to switch to from `SecureInfo_A.zip` to the root of your SD card
-2. Apagar any existing `updates` folder from your SD card if there is one
-3. Copiar the `updates` folder from the 9.2.0 firmware zip to the root of your SD card
-4. Ejetar your SD card and put it back in your 3DS
-5. Usar FBI to install `sysUpdater.cia`
-6. VoltarGet back to the home menu then open sysUpdater
-7. Pressionar Y to downgrade to the region you want to switch to
-11. If you get an error before installation, power off your 3DS by holding the power button and try again (this can take many tries)
-13. If you freeze on the "Rebooting in 10 seconds" line for longer than 10 seconds, it is safe to power off your 3DS by holding the power button
-5. Boot into arm9loaderhax Decrypt9 by holding X on CakesFW or L+R on AuReiNand on boot (you will boot to a black screen otherwise)
-6. Go to "SysNAND Options" then "File Dump..."
-7. "Dump SecureInfo_A" to `sysSecureInfo_A` so you have a backup of your original SecureInfo_A
-8. Go back to "SysNAND Options" then "File Inject..."
-9. "Inject SecureInfo_A" from `SecureInfo_A` 
-7. Press Select on the main menu to eject your SD card
-8. Put your SD card in your computer, then rename `sysSecureInfo_A` to `SecureInfo_A-BACKUP`
-copy over `SecureInfo_A-BACKUP` to a safe folder on your computer in case you need it in the future
-9. Delete `SecureInfo_A-BACKUP` from the root of your SD card
-10. Reinsert your SD card into your 3DS, then press Start to reboot
-12. Get into the HomeBrew Launcher and launch Downgrade Check
-13. Press A to check titles
-14. Any extra titles can be removed with FBI as they are leftover from the old region (this is optional)
-14. Any missing titles can be downloaded as CIAs with [3DNUS](https://github.com/zoltx23/3DNUS/releases) and installed with FBI
-11. Update your region changed CFW SysNAND to the latest version
+1. Copie e combinar a pasta `3ds` do zip downgrade_check na raíz do cartão SD
+1. Copie `sysUpdater.cia` do zip sysUpdater para a raíz do cartão SD
+2. Copie `SecureInfo_A` da pasta da região que quer mudar dentro do zip `SecureInfo_A.zip` para a raíz do cartão SD
+2. Apague qualquer pasta`updates` existente do cartão SD se existir uma
+3. Copie a pasta `updates` do zip com o firmware 9.2.0 para a raíz do cartão SD
+4. Ejete o cartão SD e volte a colocá-lo na 3DS
+5. Use o FBI para instalar o `sysUpdater.cia`
+6. Volte ao menu principal e abra o sysUpdater
+7. Pressione o botão Y para fazer downgrade para a região que quer mudar
+8. Se tiver algum erro antes da instalação, desligue a 3DS pressionando o botão de energia e tente outra vez (pode demorar algumas vezes)
+9. Se parar na linha "Rebooting in 10 seconds" por mais de 10 segundos, pode desligar a 3DS no botão de energia em segurança
+10. Inicie o Decrypt9 através do Arm9LoaderHax pressionando L+R ou Select no AuReiNand quando ligar a consola (irá iniciar a consola e aparecerá um ecrã preto de outra forma)
+11. Vá a "SysNAND Options" e depois "File Dump..."
+12. "Dump SecureInfo_A" para `sysSecureInfo_A` de modo a que tenha um backup do seu SecureInfo_A original
+13. Volte para "SysNAND Options" e depois "File Inject..."
+14. "Inject SecureInfo_A" de `SecureInfo_A` 
+15. Pressione Select no menu principal para ejetar o cartão SD
+16. Coloque o cartão SD no computador, e renomeie `sysSecureInfo_A` para `SecureInfo_A-BACKUP`, copie `SecureInfo_A-BACKUP` para um local seguro no seu computador no caso de precisar no futuro
+17. Apague `SecureInfo_A-BACKUP` da raíz do cartão SD
+18. Reinsira o cartão SD na sua 3DS e pressione Start para reiniciar
+19. Abra o HomeBrew Launcher e abra depois o Downgrade Check
+20. Pressione A para verificar os títulos
+21. Quaisquer títulos extras podem ser removidos com o FBI dado serem restos de uma região antiga (isto é opcional)
+22. Quaisquer títulos que estejam em falta podem ser descarregados como CIAs através do [3DNUS](https://github.com/zoltx23/3DNUS/releases) e instalados com o FBI
+23. Atualize a sua SysNAND para a versão mais recente.
