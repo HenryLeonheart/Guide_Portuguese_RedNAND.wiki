@@ -1,4 +1,4 @@
-[Página Principal](https://github.com/HenryLeonheart/Guia_PT-PT/wiki/)    
+[Página Principal](https://github.com/HenryLeonheart/Guia_PT-PT/wiki/P%C3%A1gina-Principal)    
 [FAQ](https://github.com/Plailect/Guide/wiki/FAQ)    
 [Troubleshooting](https://github.com/Plailect/Guide/wiki/Troubleshooting)    
 **[Get Started](https://github.com/Plailect/Guide/wiki/Get-Started)**
