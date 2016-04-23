@@ -13,7 +13,7 @@
 *Falta Traduzir* [Part 2 - Fazer Downgrade](https://github.com/HenryLeonheart/Guide_Portuguese/wiki/Parte-2-%28Fazer-Downgrade%29)    
 *Falta Traduzir* [Part 3 - RedNAND](https://github.com/HenryLeonheart/Guia_PT-PT/wiki/Part-3-%28RedNAND%29)    
 *Falta Traduzir* [Part 4 - Getting the OTP](https://github.com/HenryLeonheart/Guia_PT-PT/wiki/Part-4-%28Getting-the-OTP%29)    
-*Falta Traduzir* [Part 5 - arm9loaderhax](https://github.com/HenryLeonheart/Guia_PT-PT/wiki/Part-5-%28arm9loaderhax%29)     
+[Part 5 - arm9loaderhax](https://github.com/HenryLeonheart/Guia_PT-PT/wiki/Part-5-%28arm9loaderhax%29)     
 
 [Atualização 9.2.0](https://github.com/HenryLeonheart/Guia_PT-PT/wiki/Atualização-9.2.0)    
 [Mudança de Região](https://github.com/HenryLeonheart/Guia_PT-PT/wiki/Mudan%C3%A7a-de-Regi%C3%A3o)      
