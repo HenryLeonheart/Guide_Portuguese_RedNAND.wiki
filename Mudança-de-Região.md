@@ -1,4 +1,4 @@
-Esta é uma secção complementar do guia para mudar de região numa SysNAND com arm9loaderhax. Isto pode ser feito com a instalação de CIAs para injetar o ficheiro SecureInfo_A da região pretendida. Esta secção assume que já tenham CFW SysNAND; Se não tiverem, sigam  [esta](https://github.com/HenryLeonheart/Guia_PT-PT/wiki/Part-5-%28arm9loaderhax-&-AuReiNAND%29) secção primeiro.
+Esta é uma secção complementar do guia para mudar de região numa SysNAND com arm9loaderhax. Isto pode ser feito com a instalação de CIAs para injetar o ficheiro SecureInfo_A da região pretendida. Esta secção assume que já tenham CFW SysNAND; Se não tiverem, sigam  [esta](https://github.com/HenryLeonheart/Guide_Portuguese/wiki/Part-5-%28arm9loaderhax%29) secção primeiro.
 
 **É NECESSÁRIO ter completado a parte 5 e instalado o Arm9loaderhax ou vais BRICKAR.**
 
@@ -8,7 +8,7 @@ A e-shop não funciona desta maneira para quem mudar de região. Quando um méto
 
 Note que a mudança de regiões é experimental e pode fazer com que vários coisas deixem de funcionar.
 
-Mudar de região é quase desnecessário dado que o AuReiNand agora permite instalações livres de regiões.
+Mudar de região é quase desnecessário dado que o Luma3DS agora permite instalações livres de regiões.
 
 
 #### O que é necessário
@@ -41,7 +41,7 @@ Mudar de região é quase desnecessário dado que o AuReiNand agora permite inst
 7. Pressione o botão Y para fazer downgrade para a região que quer mudar
 8. Se tiver algum erro antes da instalação, desligue a 3DS pressionando o botão de energia e tente outra vez (pode demorar algumas vezes)
 9. Se parar na linha "Rebooting in 10 seconds" por mais de 10 segundos, pode desligar a 3DS no botão de energia em segurança
-10. Inicie o Decrypt9 através do Arm9LoaderHax pressionando L+R ou Select no AuReiNand quando ligar a consola (irá iniciar a consola e aparecerá um ecrã preto de outra forma)
+10. Inicie o Decrypt9 através do Arm9LoaderHax pressionando L+R ou Select no Luma3DS quando ligar a consola (irá iniciar a consola e aparecerá um ecrã preto de outra forma)
 11. Vá a "SysNAND Options" e depois "File Dump..."
 12. "Dump SecureInfo_A" para `sysSecureInfo_A` de modo a que tenha um backup do seu SecureInfo_A original
 13. Volte para "SysNAND Options" e depois "File Inject..."
