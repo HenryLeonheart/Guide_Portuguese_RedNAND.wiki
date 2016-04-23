@@ -10,10 +10,10 @@ Apesar de um sistema que foi downgraded poder mostrar no sistema 9.2.0, não est
 
 #### O que é necessário
 
-* The Homebrew Launcher and an installed entrypoint (such as menuhax)
-* The latest release of [PlaiSysUpdater](https://github.com/Plailect/PlaiSysUpdater/releases/)
-* The latest release of [EmuNAND9](https://github.com/d0k3/EmuNAND9/releases)
-* The 9.2.0 firmware pack zip file for your device and region:
+* O Homebrew Launcher e um ponto de entrada instalado (como o menuhax)
+* Versão mais recente do [PlaiSysUpdater](https://github.com/Plailect/PlaiSysUpdater/releases/)
+* Versão mais recente do [EmuNAND9](https://github.com/d0k3/EmuNAND9/releases)
+* O Ficheiro do pack de firmware 9.2.0 zipado para a sua consola ou região: 
  +    [New 3DS 9.2.0 - EUR](https://mega.nz/#!F4U32b4B!tPhl3G0HEmzg5Pd5zQ29ndf1icQqU_LBoogygSL13EY
 ) ([Mirror](https://drive.google.com/open?id=0BzPfvjeuhqoDOWpMTWdybzF3TUU))    
  +    [New 3DS 9.2.0 - JAP](https://mega.nz/#!VxcF3TIK!Bm5LgFxo5V4Nepe9ZlWnx7bichE1V7p7pR_HqwimU5M
@@ -27,33 +27,32 @@ Apesar de um sistema que foi downgraded poder mostrar no sistema 9.2.0, não est
 ) ([Mirror](https://drive.google.com/file/d/0BzPfvjeuhqoDNnNrXzh4UlFPNzQ/view?usp=sharing))    
  +    [Old 3DS or 2DS 9.2.0 - USA](https://mega.nz/#!VsMTFDIR!-TfpWoCcCNEky-EfWHFDb1Cf6Ob0VJL0oF01J2YD2Cs) ([Mirror](https://drive.google.com/file/d/0BzPfvjeuhqoDRVY4YWVsMjVqTkU/view?usp=sharing))
 
-#### Instructions
+#### Instruções
+**Se já estiver no firmware 9.2.0-20, avançe para o passo 18.**
 
-**If you are already on 9.2.0-20, skip to step 18.**
-
-1. Copy and merge the `3ds` folder from the PlaiSysUpdater zip to root of your SD card
-2. Copy and merge the `3ds` folder from the EmuNAND9 zip to root of your SD card
-2. Delete any existing `updates` folder from your SD card if there is one
-3. Copy the `updates` folder from the 9.2.0 firmware zip to the root of your SD card
-4. Eject your SD card and put it back in your 3DS
-5. Boot into the Homebrew Launcher (if you followed the previous part, you can do this by holding D-Pad down on boot)
-6. Open PlaiSysUpdater
-7. If you do not see the button prompts, power off your 3DS by holding the power button and try again (this can take many tries)
-8. If you see button prompts, proceed
-9. Press Y to downgrade to 9.2.0
-10. Wait; do not touch anything even if it appears to freeze
-10. If, after around 30 seconds, it is still frozen, it is safe to power off and try again
-11. If you get an error before installation, power off your 3DS by holding the power button and try again (this can take many tries)
-12. If you get an error in the middle of installation, follow the instructions in the beginning for partial downgrades
-13. If you freeze on the "Rebooting in 10 seconds" line for longer than 10 seconds, it is safe to power off your 3DS by holding the power button
-14. If you get a black screen after downgrading, [follow this troubleshooting guide](https://github.com/Plailect/Guide/wiki/Troubleshooting#ts_sys_down)
-14. When you have booted, change your theme to anything else, then change it back to remove the old menuhax version
-14. Reinstall menuhax using browserhax and the HomeBrew Launcher (you do not need to reconfigure, just press install in menuhax_manager)
-15. Check the system settings, you should be on 9.2.0
-16. Launch the Homebrew Launcher using the entrypoint of your choice (such as menuhax)
-17. Open EmuNAND9 **(This can sometimes take a few tries)**
-18. Go to EmuNAND Manager Options, then backup SysNAND to `sysNAND.bin`
-20. Press Select on the main menu to eject your SD card
-21. Put your SD card in your computer, then copy `sysNAND.bin` to a safe location; make backups in multiple locations; this backup will save you from a brick if anything goes wrong in the future **(Your backup should match one of the sizes on [this](https://github.com/Plailect/Guide/wiki/NAND-Size) page; if it does not, you should delete it and make a new one!)**
-22. You can delete `sysNAND.bin` from your SD card after copying it
-23. Reinsert your SD card into your 3DS, then press Start to reboot
+1. Copie e substitua a pasta `3ds` do zip do PlaiSysUpdater para a raíz do cartão SD
+2. Copie e substitua a pasta `3ds` do zip do EmuNAND9 para a raíz do cartão SD
+3. Apague qualquer pasta `updates` existente no cartão SD se houver alguma
+4. Copie a pasta`updates` do zip do firmware 9.2.0 para a raíz do cartão SD
+5. Ejete o cartão SD e coloque-o na 3DS
+6. Inicie o Homebrew Launcher (se seguiu a parte anterior, pode fazer isto com apenas o pressionar do D-Pad para baixo quando se liga a consola)
+7. Abra o PlaiSysUpdater
+8. Se não vir a opções de escolha com botões, desligue a consola no botão de energia e tente outra vez (Poderá ter de repetir várias vezes)
+9. Se vir as opções de que podem escolhidos com o botão correspondente, prossiga
+10. Pressione o botão  Y para fazer downgrade para 9.2.0
+11. Espere; Não toque em nada mesmo que pareça que está bloqueado
+12. Se mesmo depois de 30 segundo ainda estiver bloqueado, pode desligar a consola e tentar de novo
+13. Se tiver um erro antes da instalação, desligue a consola e tente outra vez (Poderá ter de repetir várias vezes)
+14. Se tiver um erro a meio da instalação, siga as instruções no ínicio para downgrades parciais
+15. Se bloquear na linha "Rebooting in 10 seconds" por mais de 10 segundos, pode desligar a 3DS em segurança
+16. Se tiver um ecrã preto depois de fazer downgrade, siga este [guia de resolução de problemas](https://github.com/HenryLeonheart/Guide_Portuguese/wiki/Resolu%C3%A7%C3%A3o-de-Problemas#ts_sys_down)
+17. Quando iniciar a consola, mude o tema para qualquer outra coisa, depois mude de volta para remover o menuhax
+18. Reinstale o menuhax usando o browserhax e o HomeBrew Launcher (não precisa de reconfigurar nada, basta pressionar para instalar no menuhax_manager)
+19. Veririque a sua versão nas Definições de sistema, deve estar no 9.2.0
+20. Inicie o Homebrew Launcher usando o ponto de entrada da sua escolha (como o menuhax)
+21. Abra o EmuNAND9 **(Isto pode ter de ser repetido algumas vezes)**
+22. Vá a EmuNAND Manager Options, e faça backup da SysNAND para `sysNAND.bin`
+23. Pressione Select no menu principal para ejetar o cartão SD
+24. Coloque o cartão SD no computador e copie `sysNAND.bin` para um local seguro; faça backups em várias localizações; este backup vai salvá-lo de um brick se algo correr mal no futuro **(O seu backup deve ter um tamanho igual ao que aparece [nesta](https://github.com/HenryLeonheart/Guide_Portuguese/wiki/Tamanho-da-NAND); se não for igual, apague o backup e faça um de novo!)**
+25. Pode apagar `sysNAND.bin` do cartão SD depois de copiada para o computador
+26. Reinsira o cartão SD na 3DS e pressione Start para reiniciar
