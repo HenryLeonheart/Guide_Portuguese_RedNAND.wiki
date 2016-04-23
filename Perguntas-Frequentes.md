@@ -1,7 +1,7 @@
 + <a name="faq_latestfw" />**Q:** *Estou no firmware mais recente, a minha consola pode ser hackeada?*    
   **A:** Normalmente a resposta seria não mas por enquanto, a versão mais recente neste momento (10.7.0) pode ser hackeada desde que tenham o jogo compatível.
 
-+ <a name="faq_updatecfw" />**Q:** *Como é que atualizo o AuReiNand?*    
++ <a name="faq_updatecfw" />**Q:** *Como é que atualizo o Luma3DS?*    
   **A:** Normalmente só é necessário copiar a versão mais recente para o cartão SD e substituir os ficheiros antigos pelos novos, no entanto as novas versões podem ter mudanças na maneira de instalar, portanto tomem atenção.
 
 + <a name="faq_rednand" />**Q:** *Qual é a diferença entre RedNAND e EmuNAND?*    
@@ -30,9 +30,9 @@
   **A:** Sim! Os Firmwares personalizados não só permitem usar o Homebrew Launcher como também permitem poderes jogar hackroms de jogos que encontres na net legalmente mesmo que hajam atualizações.
 
 + <a name="faq_regionfree" />**Q:** *Posso usar isto para jogar jogos de outras regiões?*    
-  **A:** O AuReiNand suporta patches de desbloqueio de regiões, o que permite aos utilizadores jogar jogos de outras regiões sem qualquer modificação ou passos extra.
+  **A:** O Luma3DS suporta patches de desbloqueio de regiões, o que permite aos utilizadores jogar jogos de outras regiões sem qualquer modificação ou passos extra.
 
-+ <a name="faq_arn2cakes" />**Q:** *Como posso mudar do antigo guia para SysNAND atualizada + CakesFW / AuReiNand?*    
++ <a name="faq_arn2cakes" />**Q:** *Como posso mudar do antigo guia para SysNAND atualizada + Luma3DS?*    
   **A:** Basta restaurar a tua SysNAND para um backup antes de instalares o A9LH e começar a partir da parte 5.
 
 + <a name="faq_updates" />**Q:** *É seguro atualizar a SysNAND com um CFW?*    
