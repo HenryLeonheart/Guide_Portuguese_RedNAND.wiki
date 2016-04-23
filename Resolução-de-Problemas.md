@@ -68,7 +68,7 @@ Pode flashar a SysNAND por sua conta e risco, ou tentar desfragmentar a NAND usa
 
 O Plailect errou numa versão mais antiga do guia e alguns utilizadores fizeram backup antes de atualizar e não ao contrário, o que leva a que o CFW esteja à espera de uma NAND 10.2+ e tem uma 9.2.
 
-#####AuReiNand
+#####Luma3DS
 
 1. Descarregue o [patched_firmware_sys.bin](https://up1.ca/#BBTyUYm47YF3hBwBYhKGsA)
 2. Apague o `patched_firmware_sys.bin` da pasta `/aurei/` na raíz do cartão SD se existir
