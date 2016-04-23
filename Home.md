@@ -10,7 +10,7 @@ Este guia vai funcionar nas New 3DS, Old 3DS e 3DS das regiões Europeias, Japon
 
 Este guia utiliza o Arm9LoaderHax, o mais recente método de ter um firmware personalizado que nos dá quase total controlo sobre a consola apenas milissegundos após o iniciar da mesma, que é semelhante ao efeito do BootMii para a Wii. Os benefícios deste são vários e como tal, é recomendado usar este guia sobre qualquer outro que dependa de software desatualizado (como o Menuhax ou RxTools). (Usamos o RxTools no guia para atualizar a consola de firmwares mais antigos para o 9.2.0 porque é o único que suporta esses firmwares.)
 
-Este guia vai acompanhar-vos em todos os passos de obter um ponto de entrada para o _Homebrew Launcher_, fazer downgrade para o firmware 9.2.0 de maneira a re-ativar _exploits_ que foram bloqueados, fazer downgrade para a versão 2.1.0 para obter o OTP que é específico a cada consola, restaurar o firmware 9.2.0 e finalmente instalar o Arm9LoaderHax + AuReiNand para ter homebrew permanente na SysNAND e um firmware personalizado verdadeiro.
+Este guia vai acompanhar-vos em todos os passos de obter um ponto de entrada para o _Homebrew Launcher_, fazer downgrade para o firmware 9.2.0 de maneira a re-ativar _exploits_ que foram bloqueados, fazer downgrade para a versão 2.1.0 para obter o OTP que é específico a cada consola, restaurar o firmware 9.2.0 e finalmente instalar o Arm9LoaderHax + Luma3DS para ter homebrew permanente na SysNAND e um firmware personalizado verdadeiro.
 
 **Se tudo correr de acordo com o plano, não vão perder nenhum dado da consola e irão ficar com tudo como estava antes de terem iniciado o guia (NNID, saves, etc vão ser preservados).**
 
