@@ -79,49 +79,50 @@ Também vai ser configurado o Decrypt9 para ser executado no iniciar da consola 
       4. "Show current NAND in System Settings" (opcional)
       5. "Show GBA boot screen in patched AGB_FIRM" (opcional, pode causar problemas com alguns jogos GBA)
 2. Se tiver uma New 3DS, também pode usar a seguinte opção:
-      1. Toggle "New 3DS CPU" to "CLock+L2(x)" para melhorar o desempenho dos jogos
+      1. Mude a opção "New 3DS CPU" para "Clock+L2(x)" para melhorar o desempenho dos jogos
 3. Pressione Start para guardar e reiniciar
 
 ####Secção IV - Copiar os dados da RedNAND para a SysNAND
 
-1. Reboot, then open Decrypt9 from arm9loaderhax by holding Start on boot
-3. Go to "SysNAND Backup/Restore..."
-4. Select "NAND Restore (keep a9lh)"
-5. Confirm and restore from emuNAND_original.bin
+1. Reinicie e abra o Decrypt9 a paritr do arm9loaderhax pressionando Start quando a consola está a iniciar
+3. Vá a "SysNAND Backup/Restore..."
+4. Selecione "NAND Restore **(keep a9lh)**"
+5. Confirme e restaure o `emuNAND_original.bin`
 
 ####Secção V - Remover a RedNAND do cartão SD
 
-1. Press Select on the main menu to eject your SD card
-2. Delete emuNAND_original.bin from the root of your SD card
-3. Backup every file on your SD card to a folder on your computer, all files will be deleted in the next step (if you followed Part 3 of this guide, you can delete the SD card backup from that - this will replace it)
-4. Reinsert your SD card into your 3DS.
-5. Hold Y on boot to launch EmuNAND9
-6. Go to "SD Format Options", then "Format SD..."
-7. Select the "Format SD Without EmuNAND" option
-8. Press Select on the main menu to eject your SD card
-9. Put your SD card in your computer, then copy all your files back into it
+1. Pressione Select no menu principal para ejetar o cartão SD
+2. Apague `emuNAND_original.bin` da raíz do cartão SD
+3. **Faça backup de todos os ficheiros que estão no cartão SD para uma pasta no seu computador, todos os ficheiros irão ser apagados no próximo passo** (se seguiu a parte 3 deste guia, pode apagar o backup que já tinha feito e substituir por este)
+4. Reinsira o cartão SD na 3DS.
+5. Carregue no botão Y para executar o EmuNAND9
+6. Vá a "SD Format Options", e depois "Format SD..."
+7. Selecione a opção "Format SD Without EmuNAND"
+8. Pressione Select no menu principal para ejetar o cartão SD
+9. Volte a colocar os ficheiros no cartão SD que guardou préviamente
 
 ####Secção VI - Finalizar a configuração
 
-1. From EmuNAND Manager Options, make a backup of SysNAND to sysNAND.bin
-2. Press Select on the main menu to eject your SD card, then put it in your computer
-3. Rename sysNAND.bin to sysNAND-A9LHAX.bin and copy it to a safe location on your computer; this is a SysNAND backup containing arm9loaderhax (Your backup should match one of the sizes on this page; if it does not, you should delete it and make a new one!)
-4. Delete sysNAND-A9LHAX.bin from your SD card
-5. Reinsert your SD card into your 3DS then press Start to reboot
-6. Update your CFW SysNAND to the latest version using system settings
-7. Open Health and Safety (which is now FBI)
-8. Navigate to hblauncher_loader.cia and press A to install
-10. Launch the HomeBrew Launcher from the home menu icon at least once to download the payload
+1. Do menu EmuNAND Manager Options, faça um backup da SysNAND chamado `sysNAND.bin`
+2. Pressione Select no menu principal para ejetar o cartão SD e coloque-o no computador
+3. Renomeie `sysNAND.bin` para `sysNAND-A9LHAX.bin` e copie-o para um local seguro no seu computador; este é um backup que já inclui o Arm9LoaderHax **(O seu backup deve ter o tamanho exato que aparece [nesta](https://github.com/HenryLeonheart/Guide_Portuguese/wiki/Tamanho-da-NAND) página; se não for igual, apague o backup e faça um de novo!)**
+4. Apague `sysNAND-A9LHAX.bin` do seu cartão SD
+5. Reinsira o cartão SD na 3DS e pressione Start para reiniciar
+6. Atualize a sua SysNAND para a versão mais recente
+7. Abra a aplicação Saúde & Segurança (que agora é o FBI)
+8. Navegue até `hblauncher_loader.cia` e pressione A para instalar
+10. Execute o Homebrew Launcher a partir do ícone do menu principal pelo menos uma vez para descarregar o payload
 
-If everything has gone according to plan, arm9loaderhax will be installed to your device, your RedNAND will have been copied to your SysNAND, you will no longer need RedNAND, you will have a CIA installer, and you'll be able to launch the Homebrew Launcher from an icon on your home menu. Your device will now automatically launch into CFW SysNAND.
+Se tudo correu de acordo com o plano, o Arm9LoaderHax foi instalado na sua consola, a sua RedNAND foi copiada para a sua SysNAND, já não vai precisar da RedNAND, tem um instalador de CIAs e pode executar homebrews através do Homebrew Launcher que esta no seu menu principal. A sua consola agora entra automaticamente no CFW
 
-+ You will no longer be able to boot without the SD card in, that is normal.
-+ You will now boot a Custom Firmware based SysNAND by default.
-+ You can now hold Select on boot to launch the Luma3DS configuration menu.
-+ You can now hold Start on boot to launch Decrypt9, a full featured NAND tool.
-+ You can now hold Y on boot to launch EmuNAND9, a full featured RedNAND and SD management tool.
-+ You can now hold X on boot to launch Uncart, a tool for converting a physical game cart to an installable file. (in the linked guide, replace Brahma with arm9loaderhax)
-+ You can remove any extra files from the root of the SD card that are not in the image. 
+
++ Já não poderá iniciar a consola sem o cartão SD. É normal.
++ Agora irá sempre iniciar a consola na SysNAND por defeito.
++ Pode carregar no Select quando liga a consola para iniciar o menu de configuração do Luma3DS.
++ Pode carregar no Select quando liga a consola para iniciar o Decrypt9, uma ferramenta completa da NAND.
++ Pode carregar no Select quando liga a consola para iniciar o EmuNAND9, uma ferramenta completa para gerir a RedNAND e o cartão SD.
++ Pode carregar no Select quando liga a consola para iniciar o Uncart, uma ferramenta para converter jogos físicos em ficheiros executáveis.
++ Pode remover os ficheiros extra da raíz do cartão SD que não estejam nesta imagem.
 
 ![SD Card](https://camo.githubusercontent.com/e6e8e2594d153faa5f1d085d31dbbf988faaf392/687474703a2f2f692e696d6775722e636f6d2f4f786a5843314f2e706e67)
 
