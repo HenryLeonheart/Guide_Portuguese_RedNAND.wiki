@@ -6,44 +6,38 @@ O Luma3DS tem mais funcionalidades que os outros CFW e é mais fácil de utiliza
 
 Atualmente o Luma3DS tem patches para jogar qualquer jogo de qualquer região, patches do AGB_FIRM e TWL_FIRM, o que permite instalar jogos de GBA e homebrew da DSi, entre outros.
 
-Se seguiu uma versão antiga deste guia que não inclui a SysNAND atualizada e quer mudar para SysNAND atualizada + Luma3DS, basta restaurar a SysNAND antes de ter instalado o Arm9LoaderHax (como por exemplo, o sysNAND_original.bin) e depois usar o Decrypt9, seguindo os passos da parte 5.
-
 
 # **Instalar o Luma3DS**
 
-The final step of this guide is to install arm9loaderhax and setup Luma3DS to run just milliseconds into the boot. This is accomplished by using SafeA9LHInstaller by AuroraWright.
+O passo final deste guia é instalar o Arm9LoaderHax e configurar o Luma3DS para executar milissegundos após o iniciar da consola. Isto é feito com o SafeA9LHInstaller da AuroraWright.
 
-This will install Delebile's Fork of arm9loaderhax.
+Isto vai instalar a versão do Arm9LoaderHax do [Delebile](https://github.com/delebile/arm9loaderhax)
 
-If you followed an old version of this guide that did not include Updated SysNAND and want to switch to Updated SysNAND + Luma3DS, just do this entire Part, but skip "Section II - Installing arm9loaderhax"
+Se seguiu uma versão antiga deste guia que não incluia SysNAND atualizada e quer mudar para esta configuração, siga o guia por completo exceto a "Secção II - Instalar o Arm9LoaderHax"
 
-If you currently have Updated SysNAND + Cakes and want to switch to Updated SysNAND + Luma3DS, just follow "Preparatory work."
+Se neste momento tem uma SysNAND atualizada com outro CFW que suporte A9LH e quer mudar para o Luma3DS, siga apenas "Trabalho Preparatório".
 
-If you used an old revision of this page (and already have Updated SysNAND + Luma3DS), you may only have the ability to launch Decrypt9, if you would like to switch to the new method, download the latest Luma3DS version and follow "Preparatory work."
+Este guia utiliza o modo "SysNAND atualizada", onde copia-se a RedNAND para a SysNAND (para manter os jogos instalados, etc.) e instala o Arm9LoaderHax para ter hax na SysNAND permanente e sem RedNAND.
 
-This guide uses "Updated SysNAND" mode, in which we copy our RedNAND to SysNAND (to keep games and such) and install arm9loaderhax to have permanent SysNAND hax with no RedNAND required at all.
+Também vai ser configurado o Decrypt9 para ser executado no iniciar da consola caso seja necessário, o que nos dá a funcionalidade de poder restaurar a consola sempre que algo correr mal ou brickar.
 
-We will also setup the ability to launch Decrypt9 from arm9loaderhax, giving us the ability to unbrick our SysNAND from situations that would normally brick us by restoring from backup.
 
-For information on updating Luma3DS, read this.
-What you need
+#### O que é necessário
 
-    data_input.zip (mirror)
-    payload_input.zip (mirror)
-    slot0x05KeyY.bin (mirror)
-    slot0x11key96.bin (mirror)
-    slot0x25keyX.bin (mirror)
-    slot0x1BKeyX.bin (mirror)
-    The latest release of hblauncher_loader
-    The latest release of Luma3DS
-    The latest release of Decrypt9WIP
-    The latest release of EmuNAND9
-    The latest release of SafeA9LHInstaller
-    The latest release of Uncart for arm9loaderhax
-    New 3DS:
-        Luma3DS NTR firmware bin (mirror) zip file
-    Old 3DS:
-        Luma3DS NTR firmware bin (mirror) zip file
++ [data_input.zip](https://mega.nz/#!Qkth0BoI!pDgWMamN5cu6HZ91j238MNh7q5ROQKq-a6NLC7Q0dhU) ([mirror](https://drive.google.com/file/d/0BzPfvjeuhqoDZUVfWkJkYlM1UEU/view?usp=sharing))
++ [payload_input.zip](https://mega.nz/#!YhNRVZAB!Dyx315T174kdy9E3IyOfeXEek-L8262BJnozHHMcez4) ([mirror](https://drive.google.com/file/d/0BzPfvjeuhqoDRjh1eXZDRmhXWUk/view?usp=sharing))
++ [slot0x05KeyY.bin](https://mega.nz/#!E9VDBApA!QJandFwHWGSGM6SRRwlUodL63ynKrYY9rJp98YXy6Ss) ([mirror](https://drive.google.com/file/d/0BzPfvjeuhqoDekc3YVVjN3dUTWs/view?usp=sharing))
++ [slot0x11key96.bin](https://mega.nz/#!IgdFVJiK!TTdhiZ25uxoWlciIySVOynTcHCh8Oyp9JQMzu4opPy4) ([mirror](https://drive.google.com/file/d/0BzPfvjeuhqoDZzB5dUhtMjlfcnc/view?usp=sharing))
++ [slot0x25keyX.bin](https://mega.nz/#!BoFyzbzT!95N9tJXAi8BfPUzlbwuZC8r8S6Sq6oy-UfuAZz3LhHo) ([mirror](https://drive.google.com/file/d/0BzPfvjeuhqoDZ1VNUHpQd2owUlE/view?usp=sharing))
++ [slot0x1BKeyX.bin](https://mega.nz/#!opEjwCAL!6OryL37QQO_K_1UP6QG9hRnWvsWKiGSJjHXFcCCEaOI) ([mirror](https://drive.google.com/file/d/0BzPfvjeuhqoDY0RFYm0zdWFUWDQ/view?usp=sharing))
++ Versão mais recente do [hblauncher_loader](https://github.com/yellows8/hblauncher_loader/releases)
++ Versão mais recente do [Luma3DS](https://github.com/AuroraWright/Luma3DS/releases)
++ Versão mais recente do [Decrypt9WIP](https://github.com/d0k3/Decrypt9WIP/releases)
++ Versão mais recente do [EmuNAND9](https://github.com/d0k3/EmuNAND9/releases)
++ Versão mais recente do [SafeA9LHInstaller](https://github.com/AuroraWright/SafeA9LHInstaller/releases)
++ Versão mais recente do [Uncart para o arm9loaderhax](https://github.com/AuroraWright/uncart/releases) 
++ [Firmware.bin](https://mega.nz/#!p0tTDJIQ!aikEtlvB8cjq-aJG9jC6GKx4uvlwN6oI9X2m1OY_ylE) ([mirror](https://drive.google.com/file/d/0BzPfvjeuhqoDM016eHZBQV95anc/view?usp=sharing)) zipado para o NTR da New 3DS   
++ [Firmware.bin](https://mega.nz/#!04lmVQxD!7IMsl4ChzKhkEaPXhCvEPmbEq_PpD9i06EzrIjtVSIQ) ([mirror](https://drive.google.com/file/d/0BzPfvjeuhqoDVFhnaVNzMlR4SVk/view?usp=sharing)) zipado para o NTR da Old 3DS
 
 Instructions
 Section I - Preparatory work
