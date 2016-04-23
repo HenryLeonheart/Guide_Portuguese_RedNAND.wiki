@@ -133,5 +133,5 @@ You can now hold Y on boot to launch EmuNAND9, a full featured RedNAND and SD ma
 You can now hold X on boot to launch Uncart, a tool for converting a physical game cart to an installable file. (in the linked guide, replace Brahma with arm9loaderhax)
 You can remove any extra files from the root of the SD card that are not in the image. 
 
-![SD Card](http://i.imgur.com/EfVV0pM.png)
+![SD Card](https://camo.githubusercontent.com/e6e8e2594d153faa5f1d085d31dbbf988faaf392/687474703a2f2f692e696d6775722e636f6d2f4f786a5843314f2e706e67)
 
