@@ -1,18 +1,15 @@
-You cannot use another console's OTP or you will brick GUARANTEED.
+Não pode usar o OTP de outra consola ou vai brickar GARANTIDAMENTE.
 
-This guide will provide you with two options for using Custom Firmware on SysNAND via arm9loaderhax, Luma3DS and CakesFW.
+Este guia irá servir para instalar o atual CFW mais usado, neste caso o Luma3DS. Poderá instalar outros CFW se procurar no site Gbatemp. Não é aconselhável instalar o RxTools pois não tem Patches do FIRM que são necessários para poder atualizar a consola sem brická-la.
 
-Luma3DS is a more feature rich CFW in addition to being more noob friendly, and is recommended for beginners, while CakesFW is a more complex CFW that is recommended only for advanced users. Otherwise, they perform a similar function and you can use either according to personal preferences.
+O Luma3DS tem mais funcionalidades que os outros CFW e é mais fácil de utilizar que outros CFWs, portanto é recomendado a novatos.
 
-Currently, Luma3DS supports Region Free patches, which enable users to install games from any region without any extra modification or steps, and AGB_FIRM/TWL_FIRM patches, which enable users to use installed GBA games and DSi homebrew without manually patching files.
+Atualmente o Luma3DS tem patches para jogar qualquer jogo de qualquer região, patches do AGB_FIRM e TWL_FIRM, o que permite instalar jogos de GBA e homebrew da DSi, entre outros.
 
-If you followed an old version of this guide that did not include Updated SysNAND and want to switch to Updated SysNAND + Luma3DS/CakesFW, just restore your SysNAND from a pre-arm9loaderhax SysNAND backup (such as sysNAND_original.bin) using Decrypt9 and follow all of one of these Parts.
-
-If you currently have Updated SysNAND and want to switch to a different CFW, each link contains instructions for switching to it from the other.
+Se seguiu uma versão antiga deste guia que não inclui a SysNAND atualizada e quer mudar para SysNAND atualizada + Luma3DS, basta restaurar a SysNAND antes de ter instalado o Arm9LoaderHax (como por exemplo, o sysNAND_original.bin) e depois usar o Decrypt9, seguindo os passos da parte 5.
 
 
-____________________
-
+# **Instalar o Luma3DS**
 
 The final step of this guide is to install arm9loaderhax and setup Luma3DS to run just milliseconds into the boot. This is accomplished by using SafeA9LHInstaller by AuroraWright.
 
