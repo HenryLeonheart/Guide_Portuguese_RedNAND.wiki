@@ -22,7 +22,7 @@ Este guia utiliza o modo "SysNAND atualizada", onde copia-se a RedNAND para a Sy
 Também vai ser configurado o Decrypt9 para ser executado no iniciar da consola caso seja necessário, o que nos dá a funcionalidade de poder restaurar a consola sempre que algo correr mal ou brickar.
 
 
-#### O que é necessário
+### O que é necessário
 
 + [data_input.zip](https://mega.nz/#!Qkth0BoI!pDgWMamN5cu6HZ91j238MNh7q5ROQKq-a6NLC7Q0dhU) ([mirror](https://drive.google.com/file/d/0BzPfvjeuhqoDZUVfWkJkYlM1UEU/view?usp=sharing))
 + [payload_input.zip](https://mega.nz/#!YhNRVZAB!Dyx315T174kdy9E3IyOfeXEek-L8262BJnozHHMcez4) ([mirror](https://drive.google.com/file/d/0BzPfvjeuhqoDRjh1eXZDRmhXWUk/view?usp=sharing))
@@ -39,28 +39,29 @@ Também vai ser configurado o Decrypt9 para ser executado no iniciar da consola 
 + [Firmware.bin](https://mega.nz/#!p0tTDJIQ!aikEtlvB8cjq-aJG9jC6GKx4uvlwN6oI9X2m1OY_ylE) ([mirror](https://drive.google.com/file/d/0BzPfvjeuhqoDM016eHZBQV95anc/view?usp=sharing)) zipado para o NTR da New 3DS   
 + [Firmware.bin](https://mega.nz/#!04lmVQxD!7IMsl4ChzKhkEaPXhCvEPmbEq_PpD9i06EzrIjtVSIQ) ([mirror](https://drive.google.com/file/d/0BzPfvjeuhqoDVFhnaVNzMlR4SVk/view?usp=sharing)) zipado para o NTR da Old 3DS
 
-Instruções
-Secção I - Trabalho Preparatório
+###Instruções
 
-1. Delete the Decrypt9 folder from the root of your SD card if you have one
-2. Copy the a9lh folder from data_input.zip to the root of your SD Card
-3. Copy and merge the a9lh folder from payload_input.zip to the root of your SD Card
-4. Copy your console specific OTP.bin (the one you got in Part 4) to the /a9lh/ folder on the root of your SD card
-5. Copy and merge the 3ds folder from the SafeA9LHInstaller zip to the root of your SD card
-6. Copy SafeA9LHInstaller.dat from the SafeA9LHInstaller zip to the root of your SD card
-7. Copy hblauncher_loader.cia from the hblauncher_loader zip to the root of your SD card
-8. Copy arm9loaderhax.bin and the luma folder from the Luma3DS zip to the root of your SD card
-10. In the /luma/payloads folder, rename Decrypt9WIP.bin to def_Dec9.bin
-11. Copy and merge the 3DS folder from the EmuNAND9 zip to the root of your SD card
-12. Copy EmuNAND9.bin from the EmuNAND9 zip to the /luma/payloads/ folder on your SD card
-13. In the /luma/payloads folder, rename EmuNAND9.bin to y_EmuN9.bin
-14. Copy arm9loaderhax.bin from the Uncart zip to the /luma/payloads/ folder on your SD card
-15. In the /luma/payloads folder, rename arm9loaderhax.bin to x_Uncart.bin
-16. Copy slot0x05KeyY.bin, slot0x11key96.bin, slot0x1BKeyX.bin, and slot0x25keyX.bin to the root of your SD card
-17. Copy firmware.bin from the Luma3DS NTR Firmware zip to the /luma/ folder on your SD card
-18. Copy your emuNAND_original.bin backups from Section I to the root of your SD card
+####Secção I - Trabalho Preparatório
 
-Secção II - Instalar o Arm9LoaderHax
+1. Apague a pasta Decrypt9 da raíz do cartão SD se tiver uma
+2. Copie a pasta a9lh do data_input.zip para a raíz do cartão SD
+3. Copie e substitua a pasta a9lh do payload_input.zip para a raíz do cartão SD
+4. Copie o seu OTP.bin especifico(o que obteu na Parte 4) para a pasta /a9lh/ na a raíz do cartão SD
+5. Copie e substitua a pasta 3ds do zip do SafeA9LHInstaller para a raíz do cartão SD
+6. Copie o SafeA9LHInstaller.dat do zip do SafeA9LHInstaller para a raíz do cartão SD
+7. Copie o hblauncher_loader.cia do zip do hblauncher_loader para a raíz do cartão SD
+8. Copie o arm9loaderhax.bin e a pasta luma do zip do Luma3DS para a raíz do cartão SD
+10. Dentro da pasta /luma/payloads, renomeie o Decrypt9WIP.bin para def_Dec9.bin
+11. Copie e substitua a pasta 3DS do zip do EmuNAND9 para a raíz do cartão SD
+12. Copie o EmuNAND9.bin do zip do EmuNAND9 para a pasta /luma/payloads/ no cartão SD
+13. Dentro da pasta /luma/payloads, renomeie o EmuNAND9.bin para y_EmuN9.bin
+14. Copie o arm9loaderhax.bin do zip do Uncart para a pasta /luma/payloads/ no cartão SD
+15. Dentro da pasta /luma/payloads, renomeie o arm9loaderhax.bin para x_Uncart.bin
+16. Copie o slot0x05KeyY.bin, slot0x11key96.bin, slot0x1BKeyX.bin, e slot0x25keyX.bin para a raíz do cartão SD
+17. Copie o firmware.bin from do zip do Firmware NTR da sua consola para a pasta /luma/ na raíz do cartão SD 
+18. Copie o backup emuNAND_original.bin da Secção I para a raíz do cartão SD
+
+####Secção II - Instalar o Arm9LoaderHax
 
 1. Reinsert your SD card into your 3DS
 3. Launch SafeA9LHInstaller
@@ -69,7 +70,7 @@ Secção II - Instalar o Arm9LoaderHax
 6. The installer will now install arm9loaderhax on your device (this is very fast)
 7. Your 3DS should reboot into the Luma3DS menu. If you get a black screen, follow this troubleshooting guide.
 
-Secção III - Configurar o Luma3DS
+####Secção III - Configurar o Luma3DS
 
 1. Use the A button and the D-Pad to turn on the following:
       1. "Autoboot SysNAND"
@@ -81,14 +82,14 @@ Secção III - Configurar o Luma3DS
       1. Toggle "New 3DS CPU" to "CLock+L2(x)" for improved game performance
 3. Press Start to save and reboot
 
-Secção IV - Copiar os dados da RedNAND para a SysNAND
+####Secção IV - Copiar os dados da RedNAND para a SysNAND
 
 1. Reboot, then open Decrypt9 from arm9loaderhax by holding Start on boot
 3. Go to "SysNAND Backup/Restore..."
 4. Select "NAND Restore (keep a9lh)"
 5. Confirm and restore from emuNAND_original.bin
 
-Secção V - Remover a RedNAND do cartão SD
+####Secção V - Remover a RedNAND do cartão SD
 
 1. Press Select on the main menu to eject your SD card
 2. Delete emuNAND_original.bin from the root of your SD card
@@ -100,7 +101,7 @@ Secção V - Remover a RedNAND do cartão SD
 8. Press Select on the main menu to eject your SD card
 9. Put your SD card in your computer, then copy all your files back into it
 
-Secção VI - Finalizar a configuração
+####Secção VI - Finalizar a configuração
 
 1. From EmuNAND Manager Options, make a backup of SysNAND to sysNAND.bin
 2. Press Select on the main menu to eject your SD card, then put it in your computer
