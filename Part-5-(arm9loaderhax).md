@@ -63,24 +63,24 @@ Também vai ser configurado o Decrypt9 para ser executado no iniciar da consola 
 
 ####Secção II - Instalar o Arm9LoaderHax
 
-1. Reinsert your SD card into your 3DS
-3. Launch SafeA9LHInstaller
-4. "Exploiting arm9" should be nearly instant, if you get stuck restart and try again
-5. Select Full Install
-6. The installer will now install arm9loaderhax on your device (this is very fast)
-7. Your 3DS should reboot into the Luma3DS menu. If you get a black screen, follow this troubleshooting guide.
+1. Reinsira o cartão SD na sua 3DS
+3. Inicie o SafeA9LHInstaller
+4. "Exploiting arm9" deverá ser quase instantâneo, se ficar bloqueado, reinicie e tente outra vez
+5. Selecione Full Install
+6. O instalador irá agora instalar o Arm9LoaderHax na sua consola (isto é muito rápido)
+7. A sua consola deverá reiniciar e irá aparecer o menu de configuração do Luma3DS menu. Se tiver um ecrã preto, por favor siga o guia de resolução de problemas.
 
 ####Secção III - Configurar o Luma3DS
 
-1. Use the A button and the D-Pad to turn on the following:
+1. Carregue no botão A button e no botãoD-Pad para escolher as seguintes opções:
       1. "Autoboot SysNAND"
       2. "Use SysNAND FIRM as default (A9LH-only)"
       3. "Force A9LH detection"
       4. "Show current NAND in System Settings" (opcional)
-      5. "Show GBA boot screen in patched AGB_FIRM"
-2. If you are using a New 3DS, you should also enable the following:
-      1. Toggle "New 3DS CPU" to "CLock+L2(x)" for improved game performance
-3. Press Start to save and reboot
+      5. "Show GBA boot screen in patched AGB_FIRM" (opcional, pode causar problemas com alguns jogos GBA)
+2. Se tiver uma New 3DS, também pode usar a seguinte opção:
+      1. Toggle "New 3DS CPU" to "CLock+L2(x)" para melhorar o desempenho dos jogos
+3. Pressione Start para guardar e reiniciar
 
 ####Secção IV - Copiar os dados da RedNAND para a SysNAND
 
