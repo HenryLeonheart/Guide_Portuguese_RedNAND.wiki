@@ -22,4 +22,4 @@ Se a sua versão for entre 9.0.0 e 9.2.0, comece na "Parte 1 - Homebrew" e passe
 
 Se a sua versão estiver entre 9.3.0 e 10.7.0, comece na "Parte 1 - Homebrew" e siga todas as instruções.
 
-**Se seguiu uma versão antiga deste guia que não incluia a SysNAND atualizada e quer mudar para esta + AuReiNand, basta restaurar o backup que fez antes de instalar o Arm9LoaderHax *(como por exemplo `sysNAND_original.bin`)* usando o Decrypt9 e seguindo o guia a partir da parte 5.**
+**Se seguiu uma versão antiga deste guia que não incluia a SysNAND atualizada e quer mudar para esta + Luma3DS, basta restaurar o backup que fez antes de instalar o Arm9LoaderHax *(como por exemplo `sysNAND_original.bin`)* usando o Decrypt9 e seguindo o guia a partir da parte 5.**
