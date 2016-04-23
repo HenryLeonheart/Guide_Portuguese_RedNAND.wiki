@@ -43,23 +43,23 @@ Também vai ser configurado o Decrypt9 para ser executado no iniciar da consola 
 
 ####Secção I - Trabalho Preparatório
 
-1. Apague a pasta Decrypt9 da raíz do cartão SD se tiver uma
-2. Copie a pasta a9lh do data_input.zip para a raíz do cartão SD
-3. Copie e substitua a pasta a9lh do payload_input.zip para a raíz do cartão SD
-4. Copie o seu OTP.bin especifico(o que obteu na Parte 4) para a pasta /a9lh/ na a raíz do cartão SD
-5. Copie e substitua a pasta 3ds do zip do SafeA9LHInstaller para a raíz do cartão SD
-6. Copie o SafeA9LHInstaller.dat do zip do SafeA9LHInstaller para a raíz do cartão SD
-7. Copie o hblauncher_loader.cia do zip do hblauncher_loader para a raíz do cartão SD
-8. Copie o arm9loaderhax.bin e a pasta luma do zip do Luma3DS para a raíz do cartão SD
-10. Dentro da pasta /luma/payloads, renomeie o Decrypt9WIP.bin para def_Dec9.bin
-11. Copie e substitua a pasta 3DS do zip do EmuNAND9 para a raíz do cartão SD
-12. Copie o EmuNAND9.bin do zip do EmuNAND9 para a pasta /luma/payloads/ no cartão SD
-13. Dentro da pasta /luma/payloads, renomeie o EmuNAND9.bin para y_EmuN9.bin
-14. Copie o arm9loaderhax.bin do zip do Uncart para a pasta /luma/payloads/ no cartão SD
-15. Dentro da pasta /luma/payloads, renomeie o arm9loaderhax.bin para x_Uncart.bin
-16. Copie o slot0x05KeyY.bin, slot0x11key96.bin, slot0x1BKeyX.bin, e slot0x25keyX.bin para a raíz do cartão SD
-17. Copie o firmware.bin from do zip do Firmware NTR da sua consola para a pasta /luma/ na raíz do cartão SD 
-18. Copie o backup emuNAND_original.bin da Secção I para a raíz do cartão SD
+1. Apague a pasta `Decrypt9` da raíz do cartão SD se tiver uma
+2. Copie a pasta `a9lh` do `data_input.zip` para a raíz do cartão SD
+3. Copie e substitua a pasta `a9lh` do `payload_input.zip` para a raíz do cartão SD
+4. **Copie o seu `OTP.bin` especifico (o que obteu na Parte 4) para a pasta /a9lh/ na a raíz do cartão SD**
+5. Copie e substitua a pasta `3ds` do zip do SafeA9LHInstaller para a raíz do cartão SD
+6. Copie o `SafeA9LHInstaller.dat` do zip do SafeA9LHInstaller para a raíz do cartão SD
+7. Copie o `hblauncher_loader.cia` do zip do `hblauncher_loader` para a raíz do cartão SD
+8. Copie o `arm9loaderhax.bin` e a pasta `luma` do zip do Luma3DS para a raíz do cartão SD
+10. Dentro da pasta `/luma/payloads`, renomeie o `Decrypt9WIP.bi`n para `def_Dec9.bin`
+11. Copie e substitua a pasta `3DS` do zip do EmuNAND9 para a raíz do cartão SD
+12. Copie o `EmuNAND9.bin` do zip do EmuNAND9 para a pasta `/luma/payloads/` no cartão SD
+13. Dentro da pasta `/luma/payloads`, renomeie o `EmuNAND9.bin` para `y_EmuN9.bin`
+14. Copie o `arm9loaderhax.bin` do zip do Uncart para a pasta `/luma/payloads/` no cartão SD
+15. Dentro da pasta `/luma/payloads`, renomeie o `arm9loaderhax.bin` para `x_Uncart.bin`
+16. Copie o `slot0x05KeyY.bin`, `slot0x11key96.bin`, `slot0x1BKeyX.bin`, e `slot0x25keyX.bin` para a raíz do cartão SD
+17. Copie o `firmware.bin` from do zip do Firmware NTR da sua consola para a pasta `/luma/` na raíz do cartão SD 
+18. Copie o backup `emuNAND_original.bin` da Secção I para a raíz do cartão SD
 
 ####Secção II - Instalar o Arm9LoaderHax
 
