@@ -20,5 +20,5 @@
 [Custom Firmwares (CFW)](https://github.com/HenryLeonheart/Guide_Portuguese/wiki/Custom-Firmwares-%28CFW%29)
 
 [Glossário](https://github.com/HenryLeonheart/Guide_Portuguese/wiki/Gloss%C3%A1rio)
-[Donativos](https://github.com/HenryLeonheart/Guia_PT-PT/wiki/Donativos)    
-[Créditos](https://github.com/HenryLeonheart/Guide/wiki/Cr%C3%A9ditos)    
+[Donativos](https://github.com/HenryLeonheart/Guia_PT-PT/wiki/Donativos)
+[Créditos](https://github.com/HenryLeonheart/Guide/wiki/Cr%C3%A9ditos) 
