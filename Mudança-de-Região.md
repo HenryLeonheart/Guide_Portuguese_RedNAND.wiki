@@ -16,7 +16,7 @@ Mudar de região é quase desnecessário dado que o Luma3DS agora permite instal
 * [SecureInfo_A.zip](https://mega.nz/#!4wdwlZpY!yPFb8D7lAFR-dz7yVYg0HeFfak1kge7KB0BvoWe0CHw) ([mirror](https://drive.google.com/file/d/0BzPfvjeuhqoDMlNVa3VJT2N1UFk/view?usp=sharing))
 * Versão mais recente do [sysUpdater](https://github.com/profi200/sysUpdater/releases)
 * Versão mais recente do [downgrade_check](https://github.com/svanheulen/downgrade_check/releases)
-* O Pacote de ficheiros zipado 9.2.0 para a sua consola e região:  
+* Os ficheiros zipados da versão 9.2.0 para a sua consola e região:  
 **Note que os packs da New 3DS 9.2.0 não são os mesmos do pack da Part 2**
  +    [New 3DS 9.2.0 (Mudança de Região) - EUR](https://mega.nz/#!Rg8XlZaR!-q7Xe_GHyt2MEWrLzKc3rxY2fE47QMFk-VN_3PE5i4w) ([Mirror](https://drive.google.com/file/d/0BzPfvjeuhqoDSDdEY1d1Zkg3eDg/view?usp=sharing))    
  +    [New 3DS 9.2.0 (Mudança de Região) - JAP](https://mega.nz/#!x0c3CKBA!zJCScD9i_pVyu3s35N8ap4nLLC6M0GmDyz_VdNunGms) ([Mirror](https://drive.google.com/file/d/0BzPfvjeuhqoDTHlWNmlKaFRBM2s/view?usp=sharing))    
