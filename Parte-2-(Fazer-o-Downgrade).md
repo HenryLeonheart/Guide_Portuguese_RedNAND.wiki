@@ -13,7 +13,7 @@ Apesar de um sistema que foi downgraded poder mostrar no sistema 9.2.0, poderá 
 * O Homebrew Launcher e um ponto de entrada instalado (como o menuhax)
 * Versão mais recente do [PlaiSysUpdater](https://github.com/Plailect/PlaiSysUpdater/releases/)
 * Versão mais recente do [EmuNAND9](https://github.com/d0k3/EmuNAND9/releases)
-* O Pacote de ficheiros zipado 9.2.0 para a sua consola e região: 
+* Os ficheiros zipados da versão 9.2.0 para a sua consola e região: 
  +    [New 3DS 9.2.0 - EUR](https://mega.nz/#!F4U32b4B!tPhl3G0HEmzg5Pd5zQ29ndf1icQqU_LBoogygSL13EY
 ) ([Mirror](https://drive.google.com/open?id=0BzPfvjeuhqoDOWpMTWdybzF3TUU))    
  +    [New 3DS 9.2.0 - JAP](https://mega.nz/#!VxcF3TIK!Bm5LgFxo5V4Nepe9ZlWnx7bichE1V7p7pR_HqwimU5M
