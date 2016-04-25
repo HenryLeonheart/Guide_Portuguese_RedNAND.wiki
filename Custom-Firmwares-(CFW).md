@@ -1,4 +1,4 @@
-Nesta página serão listados os custom firmwares disponíveis de momento. Os CFWs a negrito são os recomendados devido a serem completos e terem suporte contínuo. Todos os outros estão apenas listados para o utlizador que quiser variar.
+Nesta página serão listados os custom firmwares disponíveis de momento. Os CFWs a negrito são os recomendados devido a serem completos e terem suporte contínuo. Todos os outros estão apenas listados para o utilizador que quiser variar.
 
 * **[Luma3DS](https://github.com/AuroraWright/Luma3DS/releases)**
 * **[CakesFW](https://github.com/mid-kid/CakesForeveryWan/releases)**
