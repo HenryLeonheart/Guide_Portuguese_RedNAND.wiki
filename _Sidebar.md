@@ -17,6 +17,7 @@
 
 [Atualização 9.2.0](https://github.com/HenryLeonheart/Guia_PT-PT/wiki/Atualização-9.2.0)    
 [Mudança de Região](https://github.com/HenryLeonheart/Guia_PT-PT/wiki/Mudan%C3%A7a-de-Regi%C3%A3o)      
+[Custom Firmwares (CFW)](https://github.com/HenryLeonheart/Guide_Portuguese/wiki/Custom-Firmwares-%28CFW%29)
 
 [Donativos](https://github.com/HenryLeonheart/Guia_PT-PT/wiki/Donativos)    
 [Créditos](https://github.com/HenryLeonheart/Guide/wiki/Cr%C3%A9ditos)    
