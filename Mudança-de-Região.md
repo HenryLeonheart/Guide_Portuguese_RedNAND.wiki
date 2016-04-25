@@ -1,6 +1,6 @@
 Esta é uma secção complementar do guia para mudar de região numa SysNAND com arm9loaderhax. Isto pode ser feito com a instalação de CIAs para injetar o ficheiro SecureInfo_A da região pretendida. Esta secção assume que já tenham CFW SysNAND; Se não tiverem, sigam  [esta](https://github.com/HenryLeonheart/Guide_Portuguese/wiki/Part-5-%28arm9loaderhax%29) secção primeiro.
 
-**É NECESSÁRIO ter completado a parte 5 e instalado o Arm9loaderhax ou vais BRICKAR.**
+**É NECESSÁRIO ter completado a parte 5 e instalado o Arm9loaderhax ou vai BRICKAR.**
 
 **É ACONSELHÁVEL ter backups funcionais da NAND (como por exemplo `sysNAND-A9LHAX.bin`) no caso de algo errado acontecer.**
 
@@ -16,7 +16,7 @@ Mudar de região é quase desnecessário dado que o Luma3DS agora permite instal
 * [SecureInfo_A.zip](https://mega.nz/#!4wdwlZpY!yPFb8D7lAFR-dz7yVYg0HeFfak1kge7KB0BvoWe0CHw) ([mirror](https://drive.google.com/file/d/0BzPfvjeuhqoDMlNVa3VJT2N1UFk/view?usp=sharing))
 * Versão mais recente do [sysUpdater](https://github.com/profi200/sysUpdater/releases)
 * Versão mais recente do [downgrade_check](https://github.com/svanheulen/downgrade_check/releases)
-* O Ficheiro do pack de firmware 9.2.0 zipado que quer mudar para:    
+* O Pacote de ficheiros zipado 9.2.0 para a sua consola e região:  
 **Note que os packs da New 3DS 9.2.0 não são os mesmos do pack da Part 2**
  +    [New 3DS 9.2.0 (Mudança de Região) - EUR](https://mega.nz/#!Rg8XlZaR!-q7Xe_GHyt2MEWrLzKc3rxY2fE47QMFk-VN_3PE5i4w) ([Mirror](https://drive.google.com/file/d/0BzPfvjeuhqoDSDdEY1d1Zkg3eDg/view?usp=sharing))    
  +    [New 3DS 9.2.0 (Mudança de Região) - JAP](https://mega.nz/#!x0c3CKBA!zJCScD9i_pVyu3s35N8ap4nLLC6M0GmDyz_VdNunGms) ([Mirror](https://drive.google.com/file/d/0BzPfvjeuhqoDTHlWNmlKaFRBM2s/view?usp=sharing))    
@@ -30,7 +30,7 @@ Mudar de região é quase desnecessário dado que o Luma3DS agora permite instal
 
 #### Instruções
 
-1. Copie e combinar a pasta `3ds` do zip downgrade_check na raíz do cartão SD
+1. Copie e combine a pasta `3ds` do zip downgrade_check na raíz do cartão SD
 1. Copie `sysUpdater.cia` do zip sysUpdater para a raíz do cartão SD
 2. Copie `SecureInfo_A` da pasta da região que quer mudar dentro do zip `SecureInfo_A.zip` para a raíz do cartão SD
 2. Apague qualquer pasta`updates` existente do cartão SD se existir uma
