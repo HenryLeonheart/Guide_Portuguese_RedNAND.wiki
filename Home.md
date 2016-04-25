@@ -2,7 +2,7 @@
 
 **Antes de iniciar o guia, deve conhecer os riscos de fazer hacking na 3DS: SEMPRE que modificar o sistema, existe sempre a possibilidade de um tornar a sua 3DS num pisa papéis (Brick) sem possível recuperação. São raras as vezes que acontecem mas são uma possibilidade na mesma por isso sigam TODAS as instruções TAL COMO ESTÃO APRESENTADAS.**
 
-Este guia foi feito de maneira a ajudar um utilizador que tenha um 3DS sem qualquer modificação até um firmware personalizado (CFW) através do Arm9LoaderHax (que permite quase total controlo sobre a consola para coisas como instalar software homebrew (feito pelos utilizadores)/ temas feitos por utilizadores/ etc no menu principal).
+Este guia foi feito de maneira a ajudar um utilizador que tenha uma 3DS sem qualquer modificação até um firmware personalizado (CFW) através do Arm9LoaderHax (que permite quase total controlo sobre a consola para coisas como instalar software homebrew (feito pelos utilizadores)/ temas feitos por utilizadores/ etc no menu principal).
 
 **Tem havido alguma confusão entre utilizadores sobre que consolas têm e os seus nomes. Vejam [esta](https://github.com/HenryLeonheart/Guia_PT-PT/wiki/Informa%C3%A7%C3%B5es-das-Consolas) página para ver imagens de cada tipo de 3DS.**
 
