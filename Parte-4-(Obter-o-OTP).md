@@ -92,21 +92,21 @@ Mais informações [aqui](https://github.com/HenryLeonheart/Guide_Portuguese/wik
 17. Reboot
 18. If you get a black screen, boot with the SD card remove then reinsert when you see the home menu. If this fails, [follow this troubleshooting guide](https://github.com/Plailect/Guide/wiki/Troubleshooting#ts_sys_down)
 
-##### Section III - Getting the OTP
+##### Secção III - Obter o OTP
 
-*(On 2DS at 2.1.0, the screen being stretched is normal)*
+*(Na 2DS quando no firmware 2.1.0, o ecrã fica esticado, o que é normal)*
 
-1. Go to `http://dukesrg.github.io/2xrsa.html?arm11.bin` on your 3DS
-2. OTPHelper will launch, then select the "Dump otp.bin (0x100)" option
-3. Press Select on the main menu to eject your SD card
-4. Put your SD card in your computer, then copy over `otp.bin` to a safe folder on your computer.		
-5. Ensure that `otp.bin` is 256 bytes
-6. Backup `otp.bin` to multiple locations (such as online file storage)
+1. Vá a `http://dukesrg.github.io/2xrsa.html?arm11.bin` na sua 3DS
+2. O OTPHelper irá iniciar, selecione a opção "Dump otp.bin (0x100)"
+3. Pressione Select no menu principal para ejetar o cartão SD
+4. Coloque o cartão SD no seu computador e copie `otp.bin` para um local seguro no seu computador
+5. Verifique que o `otp.bin` tem 256 bytes
+6. Faça backup do `otp.bin` em várias localizações (como por exemplo serviços de gestão de dados online)
 
-##### Section IV - Restoring the System
-1. Copy your `sysNAND_original.bin` backup from Section I to the root of your SD card
-2. Reinsert your SD card into your 3DS then press B to return to the main menu
-3. Go to "NAND Backup & Restore"
-4. Restore SysNAND from `sysNAND_original.bin`
-5. Cross your fingers
-6. Reboot!
+##### Secção IV - Restaurar o sistema
+1. Copie o backup `sysNAND_original.bin` da secção I para a raíz do cartão SD
+2. Reinsira o cartão na 3DS e pressione B para voltar ao menu principal
+3. Vá a "NAND Backup & Restore"
+4. Restaure a SysNAND a partir do backup `sysNAND_original.bin`
+5. Faça figas
+6. Reinicie!
