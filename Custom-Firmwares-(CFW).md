@@ -11,4 +11,4 @@ Também existe uma espécie de CFW para a 3DS mas funciona mais como uma camada 
 
 * [NTR CFW](https://github.com/44670/BootNTR/releases)
 
-Podem descarregar cheats para jogos da 3DS [neste](http://www.speedfly.cn/category/game/nintendo/3ds_cheat) site (Está em mandarim). Note que não dá para usar os cheats online.
+Pode descarregar cheats para jogos da 3DS [neste](http://www.speedfly.cn/category/game/nintendo/3ds_cheat) site (Está em mandarim). Note que não dá para usar os cheats online.
