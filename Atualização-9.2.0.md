@@ -18,7 +18,7 @@ Note que os termos EmuNAND e RedNAND referem-se a ligeiramente diferentes maneir
 * Versão mais recente do [sysUpdater](https://github.com/profi200/sysUpdater/releases/)
 * Versão mais recente do [FBI](https://github.com/Steveice10/FBI/releases/tag/1.4.17)
 * Versão mais recente do [Universal Inject Generator](https://github.com/d0k3/Universal-Inject-Generator/archive/master.zip)
-* O Pacote de ficheiros zipado 9.2.0 para a sua consola e região: 
+* Os ficheiros zipados da versão 9.2.0 para a sua consola e região: 
  +    [New 3DS 9.2.0 - EUR](https://mega.nz/#!F4U32b4B!tPhl3G0HEmzg5Pd5zQ29ndf1icQqU_LBoogygSL13EY) ([Mirror](https://drive.google.com/open?id=0BzPfvjeuhqoDOWpMTWdybzF3TUU))    
  +    [New 3DS 9.2.0 - JAP](https://mega.nz/#!VxcF3TIK!Bm5LgFxo5V4Nepe9ZlWnx7bichE1V7p7pR_HqwimU5M
 ) ([Mirror](https://drive.google.com/file/d/0BzPfvjeuhqoDU2plUWwxa2gtV0E/view?usp=sharing))    
