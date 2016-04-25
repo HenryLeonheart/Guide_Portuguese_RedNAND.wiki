@@ -72,11 +72,11 @@ Mais informações [aqui](https://github.com/HenryLeonheart/Guide_Portuguese/wik
 37. Navegue até `PlaiSysUpdater.cia` e pressione A para instalar
 
 ##### Secção II - Fazer o Downgrade
-1. Reboot into SysNAND, then get into the Homebrew Launcher through the entrypoint of your choice
-2. Open OTPHelper, then go to "NAND Backup and Restore", then select the "EmuNAND Backup" option
-3. Backup your RedNAND to `emuNAND_formatted.bin`
-4. Press Select on the main menu to eject your SD card
-5. Put your SD card in your computer, then copy over `emuNAND_formatted.bin` to a safe folder on your computer
+1. Reinicie a consola para a SysNAND e vá ao Homebrew Launcher através do ponto de entrada da sua escolha
+2. Abra o OTPHelper e vá at "NAND Backup and Restore", selecione a opção "EmuNAND Backup"
+3. Faça backup da sua RedNAND para o ficheiro `emuNAND_formatted.bin`
+4. Pressione Select no menu principal para ejetar o cartão SD
+5. Coloque o cartão SD no seu computador e copie `emuNAND_formatted.bin` para um local seguro no seu computador
 6. Delete any existing `updates` folder from your SD card root that may be left over from a previous downgrade or update
 7. Copy the `updates` folder from the 2.1.0 firmware zip to the root of your SD card
 8. Reinsert your SD card into your 3DS, press Start and right at the same time to reboot, then boot your 3DS into RedNAND using any CFW
