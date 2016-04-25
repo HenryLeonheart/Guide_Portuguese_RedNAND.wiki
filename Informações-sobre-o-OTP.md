@@ -1,6 +1,6 @@
 **[Hiperligação](https://github.com/HenryLeonheart/Guia_PT-PT/wiki/Get-Started) para todos os que foram redirecionados do antigo guia sobre o OTP.**
 
-O OTP é uma região de um byte 0x100 de dados aparentemente aleatórios no endereço 0x10012000. É presumido que as chaves únicas da consola são geradas nesta região, no entanto não nos é conhecido como é que são geradas. A região é possivelmente onde os dados específicos da consola são guardados que depois são decriptados pelo bootrom mas não se sabe como é que isso acontece até alguém fazer um dump da bootrom totalmente protegida. É desconhecido atualmente se alguém já fez um dump da bootrom.
+O OTP é uma região de um byte 0x100 de dados aparentemente aleatórios no endereço 0x10012000. É presumido que as chaves únicas da consola são geradas nesta região, no entanto não nos é conhecido como é que são geradas. A região é possivelmente onde os dados específicos da consola são guardados que depois são decriptados pelo bootrom mas não se sabe como é que isso acontece até alguém fazer uma extração da bootrom totalmente protegida. É desconhecido atualmente se alguém já extraiu a bootrom.
 
 Antes da versão 3.0.0-X, a região 0x10012000 (o OTP), era deixado desprotegido e podia ser descarregado por um algo com suficientes permissões (código de execução Arm9).
 
