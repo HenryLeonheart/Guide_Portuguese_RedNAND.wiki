@@ -1,26 +1,26 @@
 ### Leiam todas as páginas introdutórias antes de procederem.
 
-**Antes de iniciarem o guia, devem conhecer os riscos de fazer hacking da 3DS: SEMPRE que modificarem o sistema, existe sempre a possibilidade de um tornar a vossa 3DS num pisa papéis sem possível recuperação. São raros mas são uma possibilidade na mesma por isso sigam TODAS as instruções TAL COMO ESTÃO APRESENTADAS.**
+**Antes de iniciarem o guia, devem conhecer os riscos de fazer hacking na 3DS: SEMPRE que modificarem o sistema, existe sempre a possibilidade de um tornar a vossa 3DS num pisa papéis (Brick) sem possível recuperação. São raras as vezes que acontecem mas são uma possibilidade na mesma por isso sigam TODAS as instruções TAL COMO ESTÃO APRESENTADAS.**
 
-Este guia foi feito de maneira a ajudar um utilizador que tenha um 3DS sem qualquer modificação até um firmware personalizado através do Arm9LoaderHax (que permite quase total controlo sobre a consola para coisas como instalar software homebrew/temas feitos por utilizadores/etc no menu principal).
+Este guia foi feito de maneira a ajudar um utilizador que tenha um 3DS sem qualquer modificação até um firmware personalizado (CFW) através do Arm9LoaderHax (que permite quase total controlo sobre a consola para coisas como instalar software homebrew (feito pelos utilizadores)/ temas feitos por utilizadores/ etc no menu principal).
 
-**Tem havido alguma confusão entre utilizadores sobre que consolas têm e os seus nomes. Vejam [esta](https://github.com/HenryLeonheart/Guia_PT-PT/wiki/Informa%C3%A7%C3%B5es-das-Consolas) esta página para imagens de cada tipo de 3DS.**
+**Tem havido alguma confusão entre utilizadores sobre que consolas têm e os seus nomes. Vejam [esta](https://github.com/HenryLeonheart/Guia_PT-PT/wiki/Informa%C3%A7%C3%B5es-das-Consolas) página para ver imagens de cada tipo de 3DS.**
 
-Este guia vai funcionar nas New 3DS, Old 3DS e 3DS das regiões Europeias, Japonesas ou Americanas no firmware 10.7.0 ou inferior.
+Este guia vai funcionar nas New 3DS, Old 3DS e 2DS das regiões Europeias, Japonesas ou Americanas no firmware 10.7.0 ou inferior.
 
-Este guia utiliza o Arm9LoaderHax, o mais recente método de ter um firmware personalizado que nos dá quase total controlo sobre a consola apenas milissegundos após o iniciar da mesma, que é semelhante ao efeito do BootMii para a Wii. Os benefícios deste são vários e como tal, é recomendado usar este guia sobre qualquer outro que dependa de software desatualizado (como o Menuhax ou RxTools). (Usamos o RxTools no guia para atualizar a consola de firmwares mais antigos para o 9.2.0 porque é o único que suporta esses firmwares.)
+Este guia utiliza o Arm9LoaderHax, o mais recente método de ter um firmware personalizado que nos dá quase total controlo sobre a consola apenas milissegundos após o iniciar da mesma, que é semelhante ao efeito do BootMii para a Wii. Os benefícios deste são vários e como tal, é recomendado usar este guia sobre qualquer outro que dependa de software desatualizado (como o Menuhax ou RxTools). (Usamos o RxTools no guia para atualizar a consola de firmwares mais antigos para o 9.2.0 porque é o único que suporta esses firmwares).
 
-Este guia vai acompanhar-vos em todos os passos de obter um ponto de entrada para o _Homebrew Launcher_, fazer downgrade para o firmware 9.2.0 de maneira a re-ativar _exploits_ que foram bloqueados, fazer downgrade para a versão 2.1.0 para obter o OTP que é específico a cada consola, restaurar o firmware 9.2.0 e finalmente instalar o Arm9LoaderHax + Luma3DS para ter homebrew permanente na SysNAND e um firmware personalizado verdadeiro.
+Este guia vai acompanhar-vos em todos os passos para obter um ponto de entrada para o _Homebrew Launcher_, fazer downgrade para o firmware 9.2.0 de maneira a re-ativar _exploits_ que foram bloqueados, fazer downgrade para a versão 2.1.0 para obter o OTP que é específico a cada consola, restaurar o firmware 9.2.0 e finalmente instalar o Arm9LoaderHax + Luma3DS para ter homebrew permanente na SysNAND e um firmware personalizado verdadeiro.
 
 **Se tudo correr de acordo com o plano, não vão perder nenhum dado da consola e irão ficar com tudo como estava antes de terem iniciado o guia (NNID, saves, etc vão ser preservados).**
 
-As regiões da China, Coreia e Taiwan vieram com a versão 4.X que é depois do OTP ter sido fechado, pelo que não podem fazer um downgrade até à versão 2.1.0 para obter o OTP e por sua vez também não podem ter o Arm9LoaderHax. 
+As regiões da China, Coreia e Taiwan vieram com a versão 4.X (após o OTP ter sido selado pela consola) pelo que não podem fazer downgrade para a versão 2.1.0 de maneira a obter o OTP e por sua vez também não podem ter o Arm9LoaderHax. 
 
 Uma grande parte deste guia é demorosa devido a dumps da NAND e downgrades, portanto o processo pode demorar várias horas devido ao processador lento da 3DS.
 
-As regiões C,K e T podem temporariamente mudar para U, E ou J mas isso é fora do âmbito deste guia.
+As regiões C,K e T podem temporariamente mudar para U, E ou J mas isso é fora do âmbito deste guia e portanto não irá ser explicado. 
 
-Este guia foi escrito pelo Plailect onde o processo foi refinado e o software desenvolvido pela gente fantástica do [#Cakey no Freenode](https://webchat.freenode.net/?channels=%23Cakey). Ver a página de créditos para os créditos completos, este guia não existiria sem eles. 
+Este guia foi escrito pelo Plailect onde o processo foi refinado e o software desenvolvido pela gente fantástica do [#Cakey no Freenode](https://webchat.freenode.net/?channels=%23Cakey). Veja a página de créditos para os créditos completos, este guia não existiria sem eles. 
 
 |Sha256Sum                                                       |Ficheiro Zip            |
 | ---------------------------------------------------------------|----------------------- |
