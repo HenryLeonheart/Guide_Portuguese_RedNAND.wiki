@@ -13,7 +13,7 @@
 [Parte 2 - Fazer o Downgrade](https://github.com/HenryLeonheart/Guide_Portuguese/wiki/Parte-2-%28Fazer-o-Downgrade%29)    
 [Parte 3 - RedNAND](https://github.com/HenryLeonheart/Guide_Portuguese/wiki/Parte-3-%28RedNAND%29)    
 [Parte 4 - Obter o OTP](https://github.com/HenryLeonheart/Guide_Portuguese/wiki/Parte-4-%28Obter-o-OTP%29)    
-[Part 5 - Arm9LoaderHax (A9LH)](https://github.com/HenryLeonheart/Guia_PT-PT/wiki/Part-5-%28arm9loaderhax%29)     
+[Parte 5 - Arm9LoaderHax (A9LH)](https://github.com/HenryLeonheart/Guide_Portuguese/wiki/Parte-5-%28Arm9LoaderHax%29)     
 
 [Atualização 9.2.0](https://github.com/HenryLeonheart/Guia_PT-PT/wiki/Atualização-9.2.0)    
 [Mudança de Região](https://github.com/HenryLeonheart/Guia_PT-PT/wiki/Mudan%C3%A7a-de-Regi%C3%A3o)      
