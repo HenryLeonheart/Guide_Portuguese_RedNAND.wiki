@@ -77,20 +77,20 @@ Mais informações [aqui](https://github.com/HenryLeonheart/Guide_Portuguese/wik
 3. Faça backup da sua RedNAND para o ficheiro `emuNAND_formatted.bin`
 4. Pressione Select no menu principal para ejetar o cartão SD
 5. Coloque o cartão SD no seu computador e copie `emuNAND_formatted.bin` para um local seguro no seu computador
-6. Delete any existing `updates` folder from your SD card root that may be left over from a previous downgrade or update
-7. Copy the `updates` folder from the 2.1.0 firmware zip to the root of your SD card
-8. Reinsert your SD card into your 3DS, press Start and right at the same time to reboot, then boot your 3DS into RedNAND using any CFW
-9. Open PlaiSysUpdater **on RedNAND**
-10. Press X to downgrade RedNAND to 2.1.0
-11. If you encounter an error at any point during the downgrade, restore your RedNAND backup from `emuNAND_formatted.bin` using OTPHelper through the Homebrew Menu on SysNAND. Afterwards, you can retry the downgrade on RedNAND, restoring from backup whenever it fails until it goes through successfully. *This downgrade process can take many many tries in some situations, just keep trying until it works*     
-12. **RedNAND will be bricked by the downgrade on New 3DS (not on Old 3DS), but you will no longer be able to get into it on either since no current CFW can boot a 2.1.0 RedNAND (a black screen when you try to load RedNAND is normal)**
-13. Reboot into SysNAND, then get into the Homebrew Launcher through the entrypoint of your choice
-14. Open OTPHelper
-15. Select "One Click Setup" and confirm. This can take a while.         
-**(If this fails or gives you an error do NOT continue or you may BRICK; you should [follow this troubleshooting guide](https://github.com/Plailect/Guide/wiki/Troubleshooting#ts_otphelper_verify_fail))**
-16. Cross your fingers
-17. Reboot
-18. If you get a black screen, boot with the SD card remove then reinsert when you see the home menu. If this fails, [follow this troubleshooting guide](https://github.com/Plailect/Guide/wiki/Troubleshooting#ts_sys_down)
+6. Apague qualquer pasta `updates` do cartão SD se existir alguma
+7. Copie a pasta `updates` do ficheiro zipado do firmware 2.1.0 para a raíz do cartão SD
+8. Reinsira o cartão SD na 3DS, pressione Start e o botão direito ao mesmo tempo para reiniciar e inicie a RedNAND usando um CFW qualquer
+9. Abra o PlaiSysUpdater **na RedNAND**
+10. Pressione X para fazer downgrade da RedNAND para 2.1.0
+11. Se se deparar com um erro durante algum ponto do downgrade, restaura o backup da RedNAND `emuNAND_formatted.bin` usando o OTPHelper através do Homebrew Menu na SysNAND. Depois disso, pode tentar novamente fazer o downgrade na RedNAND, restaurando a partir do backup sempre que algo falhar até funcionar corretamente. *Este processo de downgrade pode levar várias tentativas até funcionar em algumas situações, continue a tentar até funcionar*     
+12. **A RedNAND irá ficar brickada pelo downgrade na New 3DS (não na Old 3DS), mas também não vai poder entrar nela de qualquer das maneiras pois nenhum CFW permite iniciar a RedNAND na versão 2.1.0 (um ecrã preto irá aparecer quando iniciar um CFW, o que é normal)**
+13. Reinicie para a SysNAND e va ao Homebrew Launcher através do ponto de entrada da sua escolha
+14. Abra o OTPHelper
+15. Selecione a opção "One Click Setup" e confirme. Isto pode demorar algum tempo. 
+**(Se isto falhar ou der um erro, NÃO continue ou poderá BRICKAR; deve seguir este guia de [resolução de problemas](https://github.com/HenryLeonheart/Guide_Portuguese/wiki/Resolu%C3%A7%C3%A3o-de-Problemas#ts_otphelper_verify_fail))**
+16. Faça figas!
+17. Reinicie
+18. Se tiver um ecrã preto, ligue a 3DS sem o cartão SD e reinsira quando vir o menu principal. Se isto falhar, siga este guia de [resolução de problemas](https://github.com/HenryLeonheart/Guide_Portuguese/wiki/Resolu%C3%A7%C3%A3o-de-Problemas#ts_sys_down)
 
 ##### Secção III - Obter o OTP
 
