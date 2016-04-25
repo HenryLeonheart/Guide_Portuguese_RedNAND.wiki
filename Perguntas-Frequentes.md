@@ -60,4 +60,4 @@
   **A:** Poderá completar até à parte 3 do guia (colocar a EmuNAND a funcionar). No entanto a partir da parte 4 neste momento, é necessário um computador para injetar o FBI no programa de Saúde & Segurança.
 
 + <a name="faq_problem" />**Q:** *Ajudem-me! Algo aconteceu e agora não consigo ligar a consola...*    
-  **A:** Por favor veja a página [[Resolução de Problemas|Troubleshooting]].
+  **A:** Por favor veja a página [Resolução de Problemas](https://github.com/HenryLeonheart/Guide_Portuguese/wiki/Resolu%C3%A7%C3%A3o-de-Problemas).
