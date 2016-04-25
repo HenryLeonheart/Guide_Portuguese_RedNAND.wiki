@@ -1,8 +1,8 @@
 Um backup válido da NAND deve ter os seguintes tamanhos.   
 
-**O teu backup deve ter um dos seguintes tamanhos nesta página; Se não tiver, deves apagá-lo e fazer um novo backup!**
+**O seu backup deve ter um dos seguintes tamanhos nesta página; Se não tiver, deve apagá-lo e fazer um novo backup!**
 
-O nome da marca refere-se ao fabricante do chip NAND da tua consola, **não** do teu cartão SD.
+O nome da marca refere-se ao fabricante do chip NAND da sua consola, **não** do seu cartão SD.
 
 **https://github.com/Plailect/Guide/wiki/FAQ#faq_rednand**
 
