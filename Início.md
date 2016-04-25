@@ -1,4 +1,4 @@
-**Antes de iniciar o guia, deve conhecer os riscos de fazer hacking na 3DS: SEMPRE que modificar o sistema, existe sempre a possibilidade de um tornar a sua 3DS num pisa papéis (Brick) sem possível recuperação. São raras as vezes que acontecem mas são uma possibilidade na mesma por isso sigam TODAS as instruções TAL COMO ESTÃO APRESENTADAS.**
+**Antes de iniciar o guia, deve conhecer os riscos de fazer hacking na 3DS: SEMPRE que modificar o sistema, existe sempre a possibilidade de tornar a sua 3DS num pisa papéis (Brick) sem possível recuperação. São raras as vezes que acontecem mas são uma possibilidade na mesma por isso, siga TODAS as instruções TAL COMO ESTÃO APRESENTADAS.**
 
 Cada parte deste guia foi feita de maneira a que possa ser usada independentemente das outras partes, portanto qualquer pessoa pode começar na parte que se aplique à sua situação. O resultado disto é que o software poderá ser listado mais do que uma vez em diferentes secções "O que é necessário?" Não é necessário descarregar o mesmo software várias vezes.
 
