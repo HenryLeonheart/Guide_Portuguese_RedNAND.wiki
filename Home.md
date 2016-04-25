@@ -16,7 +16,7 @@ Este guia vai acompanhar-vos em todos os passos para obter um ponto de entrada p
 
 As regiões da China, Coreia e Taiwan vieram com a versão 4.X (após o OTP ter sido selado pela consola) pelo que não podem fazer downgrade para a versão 2.1.0 de maneira a obter o OTP e por sua vez também não podem ter o Arm9LoaderHax. 
 
-Uma grande parte deste guia é demorosa devido a dumps da NAND e downgrades, portanto o processo pode demorar várias horas devido ao processador lento da 3DS.
+Uma grande parte deste guia é demorosa devido a extrações da NAND e downgrades, portanto o processo pode demorar várias horas devido ao processador lento da 3DS.
 
 As regiões C,K e T podem temporariamente mudar para U, E ou J mas isso é fora do âmbito deste guia e portanto não irá ser explicado. 
 
