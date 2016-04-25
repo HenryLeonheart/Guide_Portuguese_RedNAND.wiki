@@ -46,13 +46,13 @@ Apesar de um sistema que foi downgraded poder mostrar no sistema 9.2.0, poderá 
 14. Se tiver um erro a meio da instalação, siga as instruções no ínicio para downgrades parciais
 15. Se bloquear na linha "Rebooting in 10 seconds" por mais de 10 segundos, pode desligar a 3DS em segurança
 16. Se tiver um ecrã preto depois de fazer downgrade, siga este [guia de resolução de problemas](https://github.com/HenryLeonheart/Guide_Portuguese/wiki/Resolu%C3%A7%C3%A3o-de-Problemas#ts_sys_down)
-17. Quando iniciar a consola, mude o tema para qualquer outra coisa, depois mude de volta para remover o menuhax
+17. Quando iniciar a consola, mude o tema para qualquer outro tema, depois mude de volta para remover o menuhax
 18. Reinstale o menuhax usando o browserhax e o HomeBrew Launcher (não precisa de reconfigurar nada, basta pressionar para instalar no menuhax_manager)
-19. Veririque a sua versão nas Definições de sistema, deve estar no 9.2.0
+19. Verifique a sua versão nas Definições de sistema, deve estar no 9.2.0
 20. Inicie o Homebrew Launcher usando o ponto de entrada da sua escolha (como o menuhax)
 21. Abra o EmuNAND9 **(Isto pode ter de ser repetido algumas vezes)**
 22. Vá a EmuNAND Manager Options, e faça backup da SysNAND para `sysNAND.bin`
 23. Pressione Select no menu principal para ejetar o cartão SD
-24. Coloque o cartão SD no computador e copie `sysNAND.bin` para um local seguro; faça backups em várias localizações; este backup vai salvá-lo de um brick se algo correr mal no futuro **(O seu backup deve ter um tamanho igual ao que aparece [nesta](https://github.com/HenryLeonheart/Guide_Portuguese/wiki/Tamanho-da-NAND); se não for igual, apague o backup e faça um de novo!)**
-25. Pode apagar `sysNAND.bin` do cartão SD depois de copiada para o computador
+24. Coloque o cartão SD no computador e copie `sysNAND.bin` para um local seguro; faça backups em várias localizações; este backup vai salvá-lo de um brick se algo correr mal no futuro **(O seu backup deve ter um tamanho igual ao que aparece [nesta](https://github.com/HenryLeonheart/Guide_Portuguese/wiki/Tamanho-da-NAND) página; se não for igual, apague o backup e faça um de novo!)**
+25. Pode apagar `sysNAND.bin` do cartão SD depois de copiado para o computador
 26. Reinsira o cartão SD na 3DS e pressione Start para reiniciar
