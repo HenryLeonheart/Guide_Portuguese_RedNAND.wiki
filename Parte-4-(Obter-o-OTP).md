@@ -12,7 +12,7 @@ Mais informações [aqui](https://github.com/HenryLeonheart/Guide_Portuguese/wik
 
 **A sua RedNAND TEM ser da mesma região que a SysNAND ou irá BRICKAR Se alterou a região da sua RedNAND, TEM de criar uma RedNAND NOVA ou irá BRICKAR**
 
-*TEM de fazer o downgrade com o pack correto para a região da sua consola ou irá BRICKAR**
+**TEM de fazer o downgrade com o pack correto para a região da sua consola ou irá BRICKAR**
 
 
 #### O que é necessário
