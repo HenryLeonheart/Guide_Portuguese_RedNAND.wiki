@@ -2,7 +2,7 @@ A Maioria das aplicações CFW para a 3DS  e software são feitas para usar uma 
   
 Se está entre a versão 9.0.0 e 10.7.0, pode seguir [estas](https://github.com/Plailect/plailect.github.io/wiki/Get-Started) instruções.
 
-Se já tem um setup com RedNAND ou EmuNAND, este guia lida exclusivamente com a SysNAND e deve seguir todas as instruções que se apliquem na SysNAND. 
+Se já tem a consola configurada com uma RedNAND ou EmuNAND, este guia lida exclusivamente com a SysNAND e deve seguir todas as instruções que se apliquem à SysNAND. 
 
 Note que os termos EmuNAND e RedNAND referem-se a ligeiramente diferentes maneiras de implementação do [mesmo conceito](http://3dbrew.org/wiki/NAND_Redirection).
 
@@ -10,7 +10,7 @@ Note que os termos EmuNAND e RedNAND referem-se a ligeiramente diferentes maneir
 [contenha a versão](http://www.3dsdb.com/) 4.0.0 ou superior.**
 
 
-#### O que é preciso
+#### O que é necessário
 
 * [slot0x25keyX.bin](https://mega.nz/#!BoFyzbzT!95N9tJXAi8BfPUzlbwuZC8r8S6Sq6oy-UfuAZz3LhHo) ([Mirror](https://drive.google.com/file/d/0BzPfvjeuhqoDZ1VNUHpQd2owUlE/view?usp=sharing))
 * [rxTools 2.5.2](https://github.com/roxas75/rxTools/releases/download/2.5.2/release.rar) ([Mirror](http://rxtools.net/php/downloads.php?dl=rxTools%20v2.5.2))
@@ -18,18 +18,18 @@ Note que os termos EmuNAND e RedNAND referem-se a ligeiramente diferentes maneir
 * Versão mais recente do [sysUpdater](https://github.com/profi200/sysUpdater/releases/)
 * Versão mais recente do [FBI](https://github.com/Steveice10/FBI/releases/tag/1.4.17)
 * Versão mais recente do [Universal Inject Generator](https://github.com/d0k3/Universal-Inject-Generator/archive/master.zip)
-* O Ficheiro do pack de firmware 9.2.0 zipado para a sua consola ou região:
+* O Pacote de ficheiros zipado 9.2.0 para a sua consola e região: 
  +    [New 3DS 9.2.0 - EUR](https://mega.nz/#!F4U32b4B!tPhl3G0HEmzg5Pd5zQ29ndf1icQqU_LBoogygSL13EY) ([Mirror](https://drive.google.com/open?id=0BzPfvjeuhqoDOWpMTWdybzF3TUU))    
  +    [New 3DS 9.2.0 - JAP](https://mega.nz/#!VxcF3TIK!Bm5LgFxo5V4Nepe9ZlWnx7bichE1V7p7pR_HqwimU5M
 ) ([Mirror](https://drive.google.com/file/d/0BzPfvjeuhqoDU2plUWwxa2gtV0E/view?usp=sharing))    
  +    [New 3DS 9.2.0 - USA](https://mega.nz/#!gslWiIoK!SF7uFk9rzWTK6oitCDoeAdvphcCzhKWsnTAMXw7zwOU
 ) ([Mirror](https://drive.google.com/file/d/0BzPfvjeuhqoDbEV2aTRjb1oxekE/view?usp=sharing))    
  ~
- +    [Old 3DS or 2DS 9.2.0 - EUR](https://mega.nz/#!xh0wCRYQ!AaxVlej5jG4YPthojiI403alEtYfrkqq4FfdTy10EcU
+ +    [Old 3DS ou 2DS 9.2.0 - EUR](https://mega.nz/#!xh0wCRYQ!AaxVlej5jG4YPthojiI403alEtYfrkqq4FfdTy10EcU
 ) ([Mirror](https://drive.google.com/file/d/0BzPfvjeuhqoDT0oxaGxPSmJ5Rlk/view?usp=sharing))    
- +    [Old 3DS or 2DS 9.2.0 - JAP](https://mega.nz/#!dxMUgTDL!sWvpVP4yWL_H66sOMG9VCJh3xMGG0_GgaX22gTpRE24
+ +    [Old 3DS ou 2DS 9.2.0 - JAP](https://mega.nz/#!dxMUgTDL!sWvpVP4yWL_H66sOMG9VCJh3xMGG0_GgaX22gTpRE24
 ) ([Mirror](https://drive.google.com/file/d/0BzPfvjeuhqoDNnNrXzh4UlFPNzQ/view?usp=sharing))    
- +    [Old 3DS or 2DS 9.2.0 - USA](https://mega.nz/#!VsMTFDIR!-TfpWoCcCNEky-EfWHFDb1Cf6Ob0VJL0oF01J2YD2Cs) ([Mirror](https://drive.google.com/file/d/0BzPfvjeuhqoDRVY4YWVsMjVqTkU/view?usp=sharing))    
+ +    [Old 3DS ou 2DS 9.2.0 - USA](https://mega.nz/#!VsMTFDIR!-TfpWoCcCNEky-EfWHFDb1Cf6Ob0VJL0oF01J2YD2Cs) ([Mirror](https://drive.google.com/file/d/0BzPfvjeuhqoDRVY4YWVsMjVqTkU/view?usp=sharing))    
 
 #### Instruções
 
@@ -41,9 +41,9 @@ Note que os termos EmuNAND e RedNAND referem-se a ligeiramente diferentes maneir
 6. Copie a `updates` do zip com o firmware 9.2.0 para a raíz do cartão SD
 7. Copie sysUpdater.cia from the sysUpdater zip para a raíz do cartão SD
 8. Ejete o cartão SD e volte a colocá-lo na 3DS 
-9. Abra o browser e ir à página `http://www.reboot.ms/3ds/load.html?Launcher.dat`
+9. Abra o browser e vá à página `http://www.reboot.ms/3ds/load.html?Launcher.dat`
 10. Se o exploit for bem sucedido, a consola irá reiniciar para o Decrypt9
-11. Vá à opção SysNAND File Options e selecione Dump Health & Safety option para fazer dump do ficheiro `hs.app`
+11. Vá à opção SysNAND File Options e selecione Dump Health & Safety option para extrair o ficheiro `hs.app`
 12. Pressione Select para ejetar o cartão SD e volte a inserir no computador
 13. Extraia o Universal Inject Generater e copie tanto o `hs.app` do cartão SD e o `FBI.cia` do zip do FBI para a pasta `input`
 14. Faça duplo clique em `go.bat`
