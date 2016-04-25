@@ -24,7 +24,7 @@ Mais informações [aqui](https://github.com/HenryLeonheart/Guide_Portuguese/wik
 * Versão mais recente do [OTPHelper](https://github.com/d0k3/OTPHelper/releases/)
 * Versão mais recente do [FBI](https://github.com/Steveice10/FBI/releases)
 * Versão mais recente do [Universal Inject Generator](https://github.com/d0k3/Universal-Inject-Generator/archive/master.zip)
-* O Pacote de ficheiros zipado 2.1.0 para a sua consola e região:
+* Os ficheiros zipados da versão 2.1.0 para a sua consola e região para a sua consola e região:
  +    [New 3DS / Old 3DS ou 2DS 2.1.0 - EUR](https://mega.nz/#!MhcxXJKA!xcx62RvFiu7oKzCveqxUlDX1icv9UI-7BB1MoiWfn-Q) ([Mirror](https://drive.google.com/file/d/0BzPfvjeuhqoDajdOM1QyQlhjRUk/view?usp=sharing))    
  +    [New 3DS / Old 3DS ou 2DS 2.1.0 - JAP](https://mega.nz/#!Ix9Fnb6Q!33ujhZnFLL48aY6mE_jEXuMFtCB7cugdg1eRH1geK94) ([Mirror](https://drive.google.com/file/d/0BzPfvjeuhqoDYzBIckVEcW5IcW8/view?usp=sharing))   
  +    [New 3DS / Old 3DS ou 2DS 2.1.0 - USA](https://mega.nz/#!EpExwB6K!jfMSznN3_aT14N7LyM_BDBonBQz0mQTs0fx5pURoneU) ([Mirror](https://drive.google.com/file/d/0BzPfvjeuhqoDWWtBODVzQWxpZ3c/view?usp=sharing))    
