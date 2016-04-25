@@ -1,38 +1,39 @@
-**If you somehow get yourself stuck on 2.1.0, read all information on [this](https://github.com/Plailect/Guide/wiki/3DS-Stuck-(2.1.0-Without-Functional-Browser)) page before attempting anything. It could save you from a brick!**
+**Se por alguma razão ficar preso no 2.1.0, leia todas as informações [nesta](https://github.com/HenryLeonheart/Guide_Portuguese/wiki/3DS-Presa-%282.1.0-Sem-Browser-Funcional%29) página antes de tentar o quer que seja. Pode salvá-lo de bloquear a consola!**
 
-The OTP is a console unique region from which console specific keys seem to be derived, although it is unknown how.
+O OTP é uma região única da consola de onde aparentemente derivam chaves específicas da consola, apesar de não se saber como. 
 
-The OTP is a requirement to use arm9loaderhax, which gets you, among other things, 100% boot rate, RedNAND boot speed almost as fast as regular sysNAND (using something like CakesFW), and very early Arm9 access. In the future, this will allow for running things like Decrypt9 to unbrick yourself without a hardmod and other awesome tools.
+O OTP é necessário para usar o Arm9LoaderHax, que lhe permite, entre outras coisas, uma arranque completo 100% das vezes, velocidade de arranque da RedNAND quase tão rápida como uma sysNAND normal (ao utilizar algo como o Luma3DS) e um acesso ao Arm9 bastante antecipado. Também permite através do mesmo acesso ao Arm9, executar aplicações como o Decrypt9 para recuperar a consola de qualquer tipo de brick ou fazer modificações, Uncart para descarregar os conteúdos de cartuchos de jogos para um formato digital e até mesmo uma distribuição de Linux básica para a 3DS entre outras ferramentas!
 
-Since version 3.0, the OTP is locked out early in sysNAND boot. There is a New 3DS only exploit that works on 9.6, but it requires extra hardware. The solution we are using is to downgrade RedNAND (to ensure we don't partial downgrade) to 2.1, then flash RedNAND to sysNAND to get the OTP.
+Desde a versão 3.0 que o OTP é selado na fase inicial do arranque da sysNAND. Existe um exploit que funciona na versão 9.6 da New 3DS mas requer hardware extra. A solução que está a ser usada é fazer downgrade da RedNAND (para garantir que não há um downgrade parcial) para 2.1 e depois fazer flash da RedNAND na SysNAND para obter o OTP.
 
-If you have an existing EmuNAND, you can follow this part without switching to RedNAND by following all RedNAND steps as if they said EmuNAND.
+Se já tiver uma EmuNAND, pode seguir esta parte sem trocar para a RedNAND bastando seguir todos os passos relativos à RedNAND como se se referissem à sua EmuNAND.
 
-More info [here](https://github.com/Plailect/Guide/wiki/OTP-Info) and [here](https://3dbrew.org/wiki/OTP_Registers).
+Mais informações [aqui](https://github.com/HenryLeonheart/Guide_Portuguese/wiki/Informa%C3%A7%C3%B5es-sobre-o-OTP)  e [aqui](https://3dbrew.org/wiki/OTP_Registers).
 
-**Your RedNAND MUST be the same region as your SysNAND or you will BRICK. If you have changed your RedNAND region, you MUST create a NEW RedNAND or you will BRICK.**
+**A sua RedNAND TEM ser da mesma região que a SysNAND ou irá BRICKAR Se alterou a região da sua RedNAND, TEM de criar uma RedNAND NOVA ou irá BRICKAR**
 
-**You MUST downgrade with the correct pack for your console region or you will BRICK.**
+*TEM de fazer o downgrade com o pack correto para a região da sua consola ou irá BRICKAR**
 
-#### What you need
 
-* A working RedNAND and CFW (you should have gotten this with Part 3)
-* The latest release of [Decrypt9WIP](https://github.com/d0k3/Decrypt9WIP/releases)
-* The latest release of [PlaiSysUpdater](https://github.com/Plailect/PlaiSysUpdater/releases/)
-* The latest release of [TinyFormat](https://github.com/javimadgit/TinyFormat/releases)
-* The latest release of [OTPHelper](https://github.com/d0k3/OTPHelper/releases/)
-* The 1.4.17 release of [FBI](https://github.com/Steveice10/FBI/releases/tag/1.4.17)
-* The latest version of [Universal Inject Generator](https://github.com/d0k3/Universal-Inject-Generator/archive/master.zip)
-* The 2.1.0 firmware zip file for your device and region:
- +    [New 3DS / Old 3DS or 2DS 2.1.0 - EUR](https://mega.nz/#!MhcxXJKA!xcx62RvFiu7oKzCveqxUlDX1icv9UI-7BB1MoiWfn-Q) ([Mirror](https://drive.google.com/file/d/0BzPfvjeuhqoDajdOM1QyQlhjRUk/view?usp=sharing))    
- +    [New 3DS / Old 3DS or 2DS 2.1.0 - JAP](https://mega.nz/#!Ix9Fnb6Q!33ujhZnFLL48aY6mE_jEXuMFtCB7cugdg1eRH1geK94) ([Mirror](https://drive.google.com/file/d/0BzPfvjeuhqoDYzBIckVEcW5IcW8/view?usp=sharing))   
- +    [New 3DS / Old 3DS or 2DS 2.1.0 - USA](https://mega.nz/#!EpExwB6K!jfMSznN3_aT14N7LyM_BDBonBQz0mQTs0fx5pURoneU) ([Mirror](https://drive.google.com/file/d/0BzPfvjeuhqoDWWtBODVzQWxpZ3c/view?usp=sharing))    
+#### O que é necessário
 
-#### Instructions
+* Uma RedNAND funcional e um CFW (que deve ter obtido na parte 3)
+* Versão mais recente do [Decrypt9WIP](https://github.com/d0k3/Decrypt9WIP/releases)
+* Versão mais recente do [PlaiSysUpdater](https://github.com/Plailect/PlaiSysUpdater/releases/)
+* Versão mais recente do [TinyFormat](https://github.com/javimadgit/TinyFormat/releases)
+* Versão mais recente do [OTPHelper](https://github.com/d0k3/OTPHelper/releases/)
+* Versão mais recente do [FBI](https://github.com/Steveice10/FBI/releases)
+* Versão mais recente do [Universal Inject Generator](https://github.com/d0k3/Universal-Inject-Generator/archive/master.zip)
+* O Pacote de ficheiros zipado 2.1.0 para a sua consola e região:
+ +    [New 3DS / Old 3DS ou 2DS 2.1.0 - EUR](https://mega.nz/#!MhcxXJKA!xcx62RvFiu7oKzCveqxUlDX1icv9UI-7BB1MoiWfn-Q) ([Mirror](https://drive.google.com/file/d/0BzPfvjeuhqoDajdOM1QyQlhjRUk/view?usp=sharing))    
+ +    [New 3DS / Old 3DS ou 2DS 2.1.0 - JAP](https://mega.nz/#!Ix9Fnb6Q!33ujhZnFLL48aY6mE_jEXuMFtCB7cugdg1eRH1geK94) ([Mirror](https://drive.google.com/file/d/0BzPfvjeuhqoDYzBIckVEcW5IcW8/view?usp=sharing))   
+ +    [New 3DS / Old 3DS ou 2DS 2.1.0 - USA](https://mega.nz/#!EpExwB6K!jfMSznN3_aT14N7LyM_BDBonBQz0mQTs0fx5pURoneU) ([Mirror](https://drive.google.com/file/d/0BzPfvjeuhqoDWWtBODVzQWxpZ3c/view?usp=sharing))    
 
-##### Section I - Prep Work
+#### Instruções
 
-1. **Right now is a good time to use a [save manager](https://github.com/meladroit/svdt/releases) to backup any saves you care about (do steps 10 - 18 then install the [hblauncher_loader](https://github.com/yellows8/hblauncher_loader/releases) CIA)**
+##### Secção I - Trabalho Preparatório
+
+1. **Agora é uma boa altura para usar um [gestor de saves]([save manager](https://github.com/meladroit/svdt/releases)) para fazer backup de quaisquer saves importantes (siga os passos 10 - 18 e depois instale o CIA do [hblauncher_loader](https://github.com/yellows8/hblauncher_loader/releases))**
 1. Copy both the `OTPHelper` folder from the OTPHelper zip and the `Decrypt9WIP` folder from the Decrypt9 zip to the `/3ds/` folder on your SD card
 2. Copy `PlaiSysUpdater.cia` from the PlaiSysUpdater zip, `TinyFormat.cia` from the TinyFormat zip, and `arm11.bin` and `arm9.bin` from the OTPHelper zip to the root of your SD card
 3. Copy and merge the `3DS` folder from the FBI zip to the root of your SD card
