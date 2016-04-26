@@ -22,4 +22,4 @@
 + AuroraWright peloSafeA9LHInstaller
 + d0k3 pelo OTPHelper, Decrypt9WIP e EmuNAND9
 + todos do [#Cakey no Freenode](http://webchat.freenode.net/?channels=%23Cakey) por serem fantásticos
-+ Henryleonheart e Alex por terem traduzido este guia para PT-PT
++ Henryleonheart e asaver por terem traduzido este guia para PT-PT
