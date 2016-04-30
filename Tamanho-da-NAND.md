@@ -11,6 +11,9 @@ O nome da marca refere-se ao fabricante do chip NAND da sua consola, **não** do
     + Toshiba NAND:     
       988.807.168 bytes = 943 MB    
 
+    + Unkown Brand NAND:
+      954 MB
+
     + Samsung NAND:    
       1.300.234.240 bytes = 1.21GB    
 
