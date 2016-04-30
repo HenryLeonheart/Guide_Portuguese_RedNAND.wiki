@@ -51,14 +51,14 @@ Também vai ser configurado o Decrypt9 para ser executado no iniciar da consola 
 6. Copie o `SafeA9LHInstaller.dat` do zip do SafeA9LHInstaller para a raíz do cartão SD
 7. Copie o `hblauncher_loader.cia` do zip do `hblauncher_loader` para a raíz do cartão SD
 8. Copie o `arm9loaderhax.bin` e a pasta `luma` do zip do Luma3DS para a raíz do cartão SD
-10. Dentro da pasta `/luma/payloads`, renomeie o `Decrypt9WIP.bi`n para `def_Dec9.bin`
+10. Dentro da pasta `/luma/payloads`, renomeie o `Decrypt9WIP.bin` para `start_Decrypt9WIP.bin`
 11. Copie e substitua a pasta `3DS` do zip do EmuNAND9 para a raíz do cartão SD
 12. Copie o `EmuNAND9.bin` do zip do EmuNAND9 para a pasta `/luma/payloads/` no cartão SD
-13. Dentro da pasta `/luma/payloads`, renomeie o `EmuNAND9.bin` para `y_EmuN9.bin`
+13. Dentro da pasta `/luma/payloads`, renomeie o `EmuNAND9.bin` para `y_EmuNAND9.bin`
 14. Copie o `arm9loaderhax.bin` do zip do Uncart para a pasta `/luma/payloads/` no cartão SD
 15. Dentro da pasta `/luma/payloads`, renomeie o `arm9loaderhax.bin` para `x_Uncart.bin`
 16. Copie o `slot0x05KeyY.bin`, `slot0x11key96.bin`, `slot0x1BKeyX.bin`, e `slot0x25keyX.bin` para a raíz do cartão SD
-17. Copie o `firmware.bin` from do zip do Firmware NTR da sua consola para a pasta `/luma/` na raíz do cartão SD 
+17. Copie o `firmware.bin` from do zip do Firmware NTR da sua consola para a pasta `/luma/` na raíz do cartão SD (opcional) 
 18. Copie o backup `emuNAND_original.bin` da Secção I para a raíz do cartão SD
 
 ####Secção II - Instalar o Arm9LoaderHax
@@ -74,10 +74,8 @@ Também vai ser configurado o Decrypt9 para ser executado no iniciar da consola 
 
 1. Carregue no botão A button e no botãoD-Pad para escolher as seguintes opções:
       1. "Autoboot SysNAND"
-      2. "Use SysNAND FIRM as default (A9LH-only)"
-      3. "Force A9LH detection"
-      4. "Show current NAND in System Settings" (opcional)
-      5. "Show GBA boot screen in patched AGB_FIRM" (opcional, pode causar problemas com alguns jogos GBA)
+      2. "Show current NAND in System Settings" (opcional)
+      3. "Show GBA boot screen in patched AGB_FIRM" (opcional, pode causar problemas com alguns jogos GBA)
 2. Se tiver uma New 3DS, também pode usar a seguinte opção:
       1. Mude a opção "New 3DS CPU" para "Clock+L2(x)" para melhorar o desempenho dos jogos
 3. Pressione Start para guardar e reiniciar
