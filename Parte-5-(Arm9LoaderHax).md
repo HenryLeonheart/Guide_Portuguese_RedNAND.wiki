@@ -36,6 +36,7 @@ Também vai ser configurado o Decrypt9 para ser executado no iniciar da consola 
 + Versão mais recente do [EmuNAND9](https://github.com/d0k3/EmuNAND9/releases)
 + Versão mais recente do [SafeA9LHInstaller](https://github.com/AuroraWright/SafeA9LHInstaller/releases)
 + Versão mais recente do [Uncart para o arm9loaderhax](https://github.com/AuroraWright/uncart/releases) 
++ Versão mais recente do [Luma3DS Updater](https://mega.nz/#!4scyhIgC!TZuJBYYvF0tpGkPeG8_G1VQYWTx9IWVX8DZJahkCrWw) ([mirror](https://drive.google.com/file/d/0BzPfvjeuhqoDeFY0VzFGX0g1d0U/view?pref=2&pli=1)) 
 + [Firmware.bin](https://mega.nz/#!p0tTDJIQ!aikEtlvB8cjq-aJG9jC6GKx4uvlwN6oI9X2m1OY_ylE) ([mirror](https://drive.google.com/file/d/0BzPfvjeuhqoDM016eHZBQV95anc/view?usp=sharing)) zipado para o NTR da New 3DS   
 + [Firmware.bin](https://mega.nz/#!04lmVQxD!7IMsl4ChzKhkEaPXhCvEPmbEq_PpD9i06EzrIjtVSIQ) ([mirror](https://drive.google.com/file/d/0BzPfvjeuhqoDVFhnaVNzMlR4SVk/view?usp=sharing)) zipado para o NTR da Old 3DS
 
