@@ -110,6 +110,7 @@ Também vai ser configurado o Decrypt9 para ser executado no iniciar da consola 
 6. Atualize a sua SysNAND para a versão mais recente
 7. Abra a aplicação Saúde & Segurança (que agora é o FBI)
 8. Navegue até `hblauncher_loader.cia` e pressione A para instalar
+9. Navegue até `lumaupdate_1.1.2.cia` e pressione A para instalar
 10. Execute o Homebrew Launcher a partir do ícone do menu principal pelo menos uma vez para descarregar o payload
 
 Se tudo correu de acordo com o plano, o Arm9LoaderHax foi instalado na sua consola, a sua RedNAND foi copiada para a sua SysNAND, já não vai precisar da RedNAND, tem um instalador de CIAs e pode executar homebrews através do Homebrew Launcher que esta no seu menu principal. A sua consola agora entra automaticamente no CFW
