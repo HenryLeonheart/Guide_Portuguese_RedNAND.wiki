@@ -15,11 +15,11 @@ Isto vai instalar a versão do Arm9LoaderHax do [Delebile](https://github.com/de
 
 Se seguiu uma versão antiga deste guia que não incluia SysNAND atualizada e quer mudar para esta configuração, siga o guia por completo exceto a "Secção II - Instalar o Arm9LoaderHax"
 
-Se neste momento tem uma SysNAND atualizada com outro CFW que suporte A9LH e quer mudar para o Luma3DS, siga apenas "Trabalho Preparatório".
+**Se neste momento tem uma SysNAND atualizada com outro CFW que suporte A9LH e quer mudar para o Luma3DS, siga apenas "Trabalho Preparatório".**
 
 Este guia utiliza o modo "SysNAND atualizada", onde copia-se a RedNAND para a SysNAND (para manter os jogos instalados, etc.) e instala o Arm9LoaderHax para ter hax na SysNAND permanente e sem RedNAND.
 
-Também vai ser configurado o Decrypt9 para ser executado no iniciar da consola caso seja necessário, o que nos dá a funcionalidade de poder restaurar a consola sempre que algo correr mal ou brickar.
+Também vai ser configurado o Decrypt9 para ser executado no iniciar da consola caso seja necessário, o que nos dá a funcionalidade de poder restaurar a consola sempre que algo correr mal ou bloquear.
 
 
 ### O que é necessário
