@@ -4,7 +4,7 @@ Se se encontra entre as versões 9.0.0 e 9.8.0, deve seguir este guia, mas salta
 
 Se se encontra entre as versões 9.9.0 e 10.5.0, deve seguir este guia tal como se encontra.
 
-Se se encontra entre as versões 10.6.0 e 10.7.0, pode encontrar instruções para utilizar o ninjhax (requer uma cópia do Cubic Ninja) [aqui](http://smealum.github.io/ninjhax2/), ou instruções para utilizar o oot3dhax (requer uma cópia de Ocarina of Time 3D e powersaves ou uma 3DS que tenha o Homebrew Launcher) [aqui](https://github.com/yellows8/oot3dhax). O browserhax e o menuhax foram corrigidos na versão 10.6.0 e como tal, já não funcionam.
+Se se encontra entre as versões 10.6.0 e 10.7.0, pode encontrar instruções para utilizar o ninjhax (requer uma cópia do Cubic Ninja) [aqui](http://smealum.github.io/ninjhax2/), ou instruções para utilizar o oot3dhax (requer uma cópia de Ocarina of Time 3D/ Pokémon Super Mystery Dungeon e powersaves ou uma 3DS que tenha o Homebrew Launcher) [aqui](https://github.com/yellows8/oot3dhax). O browserhax e o menuhax foram corrigidos na versão 10.6.0 e como tal, já não funcionam.
 
 Se se encontra numa versão inferior à 9.0.0, pode encontrar instruções para atualizar para a 9.2.0-20 [aqui](https://github.com/HenryLeonheart/Guia_PT-PT/wiki/Atualiza%C3%A7%C3%A3o-9.2.0). O browserhax não é compatível com versões inferiores à 9.0.0.
 
