@@ -1,5 +1,5 @@
 + <a name="faq_latestfw" />**Q:** *Estou no firmware mais recente, a minha consola pode ser hackeada?*    
-  **A:** Normalmente a resposta seria não mas por enquanto, a versão mais recente neste momento (10.7.0) pode ser hackeada desde que tenham o jogo compatível.
+  **A:** Se está numa versão anterior à 10.7.0, pode. Caso esteja na 11.0.0, não poderá continuar este guia.
 
 + <a name="faq_updatecfw" />**Q:** *Como é que atualizo o Luma3DS?*    
   **A:** Normalmente só é necessário copiar a versão mais recente para o cartão SD e substituir os ficheiros antigos pelos novos, no entanto as novas versões podem ter mudanças na maneira de instalar, portanto tomem atenção.
