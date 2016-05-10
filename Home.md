@@ -1,5 +1,7 @@
 [Guia original em inglês](https://github.com/Plailect/Guide/wiki)
 
+### Não atualizem a 3DS para a versão 11.0.0-33 se pretendem iniciar este guia!
+
 ### Leiam todas as páginas introdutórias antes de procederem.
 
 **Antes de iniciar o guia, deve conhecer os riscos de fazer hacking na 3DS: SEMPRE que modificar o sistema, existe a possibilidade de bloquear a sua 3DS SEM POSSÍVEL RECUPERAÇÃO. São raras as vezes que acontecem mas são uma possibilidade na mesma por isso sigam TODAS as instruções TAL COMO ESTÃO APRESENTADAS.**
