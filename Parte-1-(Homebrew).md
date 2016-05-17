@@ -4,11 +4,22 @@ Se se encontra entre as versões 9.0.0 e 9.8.0, deve seguir este guia, mas salta
 
 Se se encontra entre as versões 9.9.0 e 10.5.0, deve seguir este guia tal como se encontra.
 
-Se se encontra entre as versões 10.6.0 e 10.7.0, pode encontrar instruções para utilizar o ninjhax (requer uma cópia do Cubic Ninja) [aqui](http://smealum.github.io/ninjhax2/), ou instruções para utilizar o oot3dhax (requer uma cópia de Ocarina of Time 3D/ Pokémon Super Mystery Dungeon e powersaves ou uma 3DS que tenha o Homebrew Launcher) [aqui](https://github.com/yellows8/oot3dhax). O browserhax e o menuhax foram corrigidos na versão 10.6.0 e como tal, já não funcionam.
+Se se encontra entre as versões 10.6.0 e 11.0.0, pode encontrar instruções para utilizar estes pontos de acesso:
+
++ [ninjhax](http://smealum.github.io/ninjhax2/) **(está temporariamente não funcional na versão 11.0.0; espere por uma atualização; isto não se aplica aos utilizares com hardmod)**
++ [oot3dhax](https://github.com/yellows8/oot3dhax) (requer uo jogo Ocarina of Time 3D e ou um Powersaves ou outra 3DS que já tenha o Homebrew Launcher) **(está temporariamente não funcional na versão 11.0.0; espere por uma atualização; isto não se aplica aos utilizares com hardmod)**
++ [supermysterychunkhax](https://smd.salthax.org/) (requer o jogo Pokémon Super Mystery Dungeon e outra 3DS que tenha o Homebrew Launcher)
++ [smashbroshax](https://gbatemp.net/threads/tutorial-using-smashhax-with-linux.397194/) (requer o Super Smash Bros e **só funciona na New 3DS**)
+
+Se está na versão 11.0.0, TEM de ter ter feito um downgrade através de um hardmod para poder completar a parte 2 a seguir.
+
+O browserhax e o menuhax foram corrigidos na versão 10.6.0 e não irão funcionar.
 
 Se se encontra numa versão inferior à 9.0.0, pode encontrar instruções para atualizar para a 9.2.0-20 [aqui](https://github.com/HenryLeonheart/Guia_PT-PT/wiki/Atualiza%C3%A7%C3%A3o-9.2.0). O browserhax não é compatível com versões inferiores à 9.0.0.
 
 Se utiliza um jogo como método de entrada, necessita de entrar no Homebrew Launcher através dele em vez do browserhax ou menuhax enquanto estiver na versão 10.6.0/10.7.0. Após completar o downgrade inicial para a versão 9.2.0, já não necessita do jogo para completar o resto do guia.
+
+#### Visão geral dos passos
 
 
 #### O que é necessário
