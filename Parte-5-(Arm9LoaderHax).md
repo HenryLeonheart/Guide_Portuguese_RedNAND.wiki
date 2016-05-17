@@ -1,13 +1,4 @@
-Não pode usar o OTP de outra consola ou vai brickar GARANTIDAMENTE.
-
-Este guia irá servir para instalar o atual CFW mais usado, neste caso o Luma3DS. Poderá instalar outros CFW se procurar no site Gbatemp. Não é aconselhável instalar o RxTools pois não tem Patches do FIRM que são necessários para poder atualizar a consola sem brická-la.
-
-O Luma3DS tem mais funcionalidades que os outros CFW e é mais fácil de utilizar que outros CFWs, portanto é recomendado a novatos.
-
-Atualmente o Luma3DS tem patches para jogar qualquer jogo de qualquer região, patches do AGB_FIRM e TWL_FIRM, o que permite instalar jogos de GBA e homebrew da DSi, entre outros.
-
-
-# **Instalar o Luma3DS**
+**Não pode usar o OTP de outra consola ou vai brickar GARANTIDAMENTE.**
 
 O passo final deste guia é instalar o Arm9LoaderHax e configurar o Luma3DS para executar milissegundos após o iniciar da consola. Isto é feito com o SafeA9LHInstaller da AuroraWright.
 
@@ -20,6 +11,13 @@ Se seguiu uma versão antiga deste guia que não incluia SysNAND atualizada e qu
 Este guia utiliza o modo "SysNAND atualizada", onde copia-se a RedNAND para a SysNAND (para manter os jogos instalados, etc.) e instala o Arm9LoaderHax para ter hax na SysNAND permanente e sem RedNAND.
 
 Também vai ser configurado o Decrypt9 para ser executado no iniciar da consola caso seja necessário, o que nos dá a funcionalidade de poder restaurar a consola sempre que algo correr mal ou bloquear.
+
+### Visão geral dos passos
+
+Nesta secção, iremos terminar todo o processo feito até agora: instalar o arm9loaderhax.
+
+Este é quase o melhor exploit no dispositivo que se pode ter porque é instalável permanentemente nas partições FIRM  da NAND e é executado muito antes do sistema operativo iniciar, permitindo não sóq ue funcione em _todas_ as versões instaladas como também proteger e recuperar de quase todas as situações que poderiam causar um bloqueio da consola numa consola sem o exploit como um menu principal não funcional ou um título não instalado corretamente.
+
 
 
 ### O que é necessário
