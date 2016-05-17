@@ -1,6 +1,7 @@
-[Guia original em inglês](https://github.com/Plailect/Guide/wiki)
+# [11.0.0-33: A consequência](https://www.reddit.com/r/3dshacks/comments/4iry4s/)
+***
 
-### Não atualizem a 3DS para a versão 11.0.0-33 se pretendem iniciar este guia!
+[Guia original em inglês](https://github.com/Plailect/Guide/wiki)
 
 ### Leiam todas as páginas introdutórias antes de procederem.
 
@@ -10,7 +11,7 @@ Este guia foi feito de maneira a ajudar um utilizador que tenha uma 3DS sem qual
 
 **Tem havido alguma confusão entre utilizadores sobre que consolas têm e os seus nomes. Vejam [esta](https://github.com/HenryLeonheart/Guia_PT-PT/wiki/Informa%C3%A7%C3%B5es-das-Consolas) página para ver imagens de cada tipo de 3DS.**
 
-Este guia vai funcionar nas New 3DS, Old 3DS e 2DS das regiões Europeias, Japonesas ou Americanas no firmware 10.7.0 ou inferior.
+Este guia vai funcionar nas New 3DS, Old 3DS e 2DS das regiões Europeias, Japonesas ou Americanas no firmware 10.7.0 ou inferior (11.0.0 se tiver um hardmod).
 
 Este guia utiliza o Arm9LoaderHax, o mais recente método de ter um firmware personalizado que nos dá quase total controlo sobre a consola apenas milissegundos após o iniciar da mesma, que é semelhante ao efeito do BootMii para a Wii. Os benefícios deste são vários e como tal, é recomendado usar este guia sobre qualquer outro que dependa de software desatualizado (como o Menuhax ou RxTools). (Usamos o RxTools no guia para atualizar a consola de firmwares mais antigos para o 9.2.0 porque é o único que suporta esses firmwares).
 
