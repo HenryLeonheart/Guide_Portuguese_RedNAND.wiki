@@ -1,4 +1,6 @@
-Esta parte do guia irá guiá-lo através de todo o processo de downgrade para 9.2.0 (a versão mais recente que dá controlo total do sistema) usando o PlaiSysUpdater.
+### [Leia isto primeiro](https://github.com/Plailect/PlaiSysUpdater/issues/8#issuecomment-218588857)
+
+_Se se deparar com este erro e não conseguir usar o modo de recuperação, pode editar as definições da ligação à internet  desde que a 3DS falhe a ligar-se a qualquer ponto de acesso (como por exemplo o sinal não ter alcance ou desligar o router)_
 
 Esta versão do PlaiSysUpdater (que é compatível com sistemas posteriores ao 9.2.0) usa um exploit instável e por causa disso, pode levar algumas tentativas até aparecerem os botões de escolha.
 
@@ -7,6 +9,21 @@ Se o PlaiSysUpdater deixar de responder em algum ponto durante o downgrade ou de
 Apesar de um sistema que foi downgraded poder mostrar no sistema 9.2.0, poderá não está feito. Deve reiniciar do início e fazer um downgrade uma segunda vez para instalar os ficheiros que estão em falta caso algo falhe a instalar. O Browserhax vai funcionar em downgrades parciais desde que esteja a utilizar a versão recomendada do PlaiSysUpdater.
 
 **TEM de fazer downgrade com o pacote correto para a sua consola/região ou vai brickar.**
+
+**Se estiver na versão 11.0.0, TEM de fazer um downgrade através de um hardmod para completar esta parte com sucesso.**
+
+#### Visão geral dos passos
+
+A 3DS tem dois processadores incorporados, o arm9 e o arm11. O processador arm11 é o que executa os jogos e aplicações enquanto que o arm9 trata das funcionalidades de segurança como as chaves criptográficas e verificação de assinaturas.
+
+Para ter acesso ao Homebrew Launcher, a camada exterior do sistema de segurança da 3DS foi quebrada, a zona do utilizador do arm11. Isto significa que agora é possível operar com os mesmos privilégios que qualquer outro jogo ou aplicação. Indo mais fundo.
+
+O último exploit do kernel arm9 que funciona sem passos extras ou hardware foi corrigido na versão 9.3.0, o que significa que de maneira a que seja possível termos os níveis mais altos de acesso que permitem a instalação do A9LH, é preciso fazer downgrade para um firmware anterior ao 9.3.0.
+
+Neste caso, vai-se aproveitar o exploit de kernel arm11 chamado de "[svchax](https://github.com/aliaspider/svchax)" para conseguir instalar e desinstalar títulos do sistema que são componentes do sistema operativo. Isto permite desinstalar os títulos do sistema atuais e substitui-los com títulos mais antigos que possibilitam novamente a utilização de exploits já corrigidos como o exploit do kernel <9.2.0.
+
+Para uma explicação mais detalhada sobre a segurança da 3DS, veja [esta](http://yifan.lu/2016/04/06/the-3ds-cryptosystem/) publicação do [Yifan Lu](https://github.com/yifanlu/).
+
 
 #### O que é necessário
 
@@ -36,6 +53,7 @@ Apesar de um sistema que foi downgraded poder mostrar no sistema 9.2.0, poderá 
 4. Copie a pasta `updates` do pacote do firmware 9.2.0 para a raíz do cartão SD
 5. Ejete o cartão SD e coloque-o na 3DS
 6. Inicie o Homebrew Launcher (se seguiu a parte anterior, pode fazer isto pressionando o D-Pad para baixo quando se liga a consola)
+**Se estiver a usar o supermysterychunchhax ou o smashbroshax como o seu ponto de entrada, deve abrir uma outra aplicação homebrew primeiro (como o menuhax_manager) e fechá-la novamente para que o svchax possa ser iniciado corretamente. (este problema ocorre devido aos conteúdos de memória não ficarem corrigidos)**
 7. Abra o PlaiSysUpdater
 8. Se não vir as opções de escolha com botões, desligue a consola no botão de energia e tente outra vez (Poderá ter de repetir várias vezes)
 9. Se vir as opções que podem escolhidas com um botão, prossiga
@@ -43,7 +61,7 @@ Apesar de um sistema que foi downgraded poder mostrar no sistema 9.2.0, poderá 
 11. Espere; Não toque em nada mesmo que pareça que está bloqueado
 12. Se mesmo depois de 30 segundo ainda estiver bloqueado, pode desligar a consola e tentar de novo
 13. Se tiver um erro antes da instalação, desligue a consola e tente outra vez (Poderá ter de repetir várias vezes)
-14. Se tiver um erro a meio da instalação, siga as instruções no ínicio para downgrades parciais
+14. Se tiver um erro a meio da instalação, siga as instruções no inicio para downgrades parciais
 15. Se bloquear na linha "Rebooting in 10 seconds" por mais de 10 segundos, pode desligar a 3DS em segurança
 16. Se tiver um ecrã preto depois de fazer downgrade, siga este [guia de resolução de problemas](https://github.com/HenryLeonheart/Guide_Portuguese/wiki/Resolu%C3%A7%C3%A3o-de-Problemas#ts_sys_down)
 17. Quando iniciar a consola, mude o tema para qualquer outro tema, depois mude de volta para remover o menuhax
