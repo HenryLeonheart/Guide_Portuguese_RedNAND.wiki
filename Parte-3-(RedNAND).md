@@ -6,11 +6,15 @@ Se a sua SysNAND alguma vez deixar de funcionar, tem um sistema bloqueado, mas s
 
 A RedNAND como é totalmente separada da SysNAND, pode ser atualizada para a versão mais recente, o que permite que possam jogar jogos num sistema "exploited"
 
-Infelizmente a RedNAND tem algumas [desvantagens](https://www.reddit.com/r/3dshacks/comments/49qj9w/arm9loaderhax_if_you_dont_like_sysnand_permahax/d0ud80d) e por isso é que apenas se vai utilizar a RedNAND para adquirir o OTP de forma segura e configurar o Arm9LoaderHax, que é superior.
+**Infelizmente a RedNAND tem algumas [desvantagens](https://www.reddit.com/r/3dshacks/comments/49qj9w/arm9loaderhax_if_you_dont_like_sysnand_permahax/d0ud80d) e por isso é que apenas se vai utilizar a RedNAND para adquirir o OTP de forma segura e configurar o Arm9LoaderHax, que é superior.**
 
 Esta parte do guia irá guiá-lo através de todo o processo de configurar a RedNAND e CFW no seu cartão SD e consola, depois formatar uma das NANDs para as desvincular uma da outra.
 
 Note que os termos EmuNAND e RedNAND referem-se a maneiras ligeiramente diferentes do [mesmo conceito](http://3dbrew.org/wiki/NAND_Redirection).
+
+#### Visão geral dos passos
+
+
 
 #### O que é necessário
 
@@ -20,11 +24,9 @@ Note que os termos EmuNAND e RedNAND referem-se a maneiras ligeiramente diferent
 * Versão mais recente do [TinyFormat](https://github.com/javimadgit/TinyFormat/releases)
 * Versão mais recente do [CakesFW](https://github.com/mid-kid/CakesForeveryWan/releases) (the .zip file)
 * *New 3DS:*
-    + CakesFW [firmware.bin](https://mega.nz/#!1xdnWDjR!dgy0Vs2VjuJsL23axRYIlAKeLctbYzyQBEvVwh6T-Zw) ([mirror](https://drive.google.com/open?id=0BzPfvjeuhqoDR3VUY1BQTjloSDA))
-    + CakesFW [firmkey.bin](https://mega.nz/#!VtdAlB7C!w5aZdVoDjaSYSJao0u9a-La6CoY2mWzjLVFzRvT8MmA) ([mirror](https://drive.google.com/file/d/0BzPfvjeuhqoDOHlpR2t4S2ZlTlU/view?usp=sharing))
+   + Ficheiro zipado [firmware bin](https://mega.nz/#!p0tTDJIQ!aikEtlvB8cjq-aJG9jC6GKx4uvlwN6oI9X2m1OY_ylE) ([mirror](https://drive.google.com/file/d/0BzPfvjeuhqoDM016eHZBQV95anc/view?usp=sharing)) do NTR para o Luma3DS
 * *Old 3DS:*
-    + CakesFW [firmware.bin](https://mega.nz/#!5kFDTa6Q!xhiYtPIkXoaRlfp65DmHXjXLFW6_-OWodpUqvOtLGtc) ([mirror](https://drive.google.com/file/d/0BzPfvjeuhqoDSW5mOVREcWE0Q2c/view?usp=sharing))
-    + CakesFW [firmkey.bin](https://mega.nz/#!htlGzArZ!AianutIfa4K-WtGfrVZNjDSCL_LaykJwGD20aMxDXtc) ([mirror](https://drive.google.com/file/d/0BzPfvjeuhqoDSXRhMlRfNU5OdTA/view?usp=sharing))
+    + Ficheiro zipado [firmware bin](https://mega.nz/#!04lmVQxD!7IMsl4ChzKhkEaPXhCvEPmbEq_PpD9i06EzrIjtVSIQ) ([mirror](https://drive.google.com/file/d/0BzPfvjeuhqoDVFhnaVNzMlR4SVk/view?usp=sharing)) do NTR para o Luma3DS
 
 #### Instruções
 
