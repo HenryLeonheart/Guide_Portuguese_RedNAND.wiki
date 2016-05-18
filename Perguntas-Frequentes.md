@@ -1,8 +1,11 @@
 + <a name="faq_latestfw" />**Q:** *Estou no firmware mais recente, a minha consola pode ser hackeada?*    
-  **A:** Se está numa versão anterior à 10.7.0, pode. Caso esteja na 11.0.0, não poderá continuar este guia.
+  **A:** Ver [isto](https://www.reddit.com/r/3dshacks/comments/4iry4s/).
+
++ <a name="faq_n3ds" />**Q:** *Tenho de fazer algo de diferente para a New 3DS vs Old 3DS ou 2DS?*    
+  **A:** Todos os modelos são feitos da mesma maneira; O OTPHelper deteta automaticamente que modelo é que está a usar e executa a ação correta através da opção `One Click Setup`, incluindo desbloquear a RedNAND na New 3DS.
 
 + <a name="faq_updatecfw" />**Q:** *Como é que atualizo o Luma3DS?*    
-  **A:** Normalmente só é necessário copiar a versão mais recente para o cartão SD e substituir os ficheiros antigos pelos novos, no entanto as novas versões podem ter mudanças na maneira de instalar, portanto tomem atenção.
+  **A:** Use o Luma3DS Updater
 
 + <a name="faq_rednand" />**Q:** *Qual é a diferença entre RedNAND e EmuNAND?*    
   **A:** A RedNAND e a EmuNAND são ambas diferentes tipos de  [redirecionamento da NAND ](http://3dbrew.org/wiki/NAND_Redirection) com algumas diferenças na maneira como funcionam. A maior vantagem em usar a RedNAND em vez da EmuNAND é que a RedNAND vai ter *sempre* um [espaço](https://github.com/Plailect/Guide/wiki/NAND-Size) ocupado inferior à EmuNAND, independentemente do tamanho do chip da SysNAND. Por exemplo, um utilizador com uma New 3DS com uma NAND interna de 1.8GB vai ter um backup da RedNAND de 1.2GB.
@@ -29,11 +32,11 @@
 + <a name="faq_homebrew" />**Q:** *Posso utilizar homebrew e emuladores com isto?*    
   **A:** Sim! Os Firmwares personalizados não só permitem usar o Homebrew Launcher como também permitem a possibilidade de jogar hackroms de jogos que encontre na net legalmente mesmo que hajam atualizações.
 
++ <a name="faq_updates" />**Q:** *Is it safe to update CFW SysNAND?*    
+  **A:** Yes, but if you are feeling apprehensive you can wait until there is confirmation it works.
+
 + <a name="faq_regionfree" />**Q:** *Posso usar isto para jogar jogos de outras regiões?*    
   **A:** O Luma3DS suporta patches de desbloqueio de regiões, o que permite aos utilizadores jogar jogos de outras regiões sem qualquer modificação ou passos extra.
-
-+ <a name="faq_arn2cakes" />**Q:** *Como posso mudar do antigo guia para SysNAND atualizada + Luma3DS?*    
-  **A:** Basta restaurar a sua SysNAND para um backup antes de instalar o A9LH e começar a partir da parte 5.
 
 + <a name="faq_updates" />**Q:** *É seguro atualizar a SysNAND com um CFW?*    
   **A:** Sim, mas se se sentir apreensivo a cerca de atualizar, espere por uma confirmação no GbaTemp ou outras comunidades de hacking.
