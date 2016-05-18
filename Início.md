@@ -12,7 +12,7 @@ Se precisar de formatar um novo cartão SD, pode usar [esta](http://www.ridgecro
 
 *O seguinte aplica-se a todas as consolas:*
 
-**Se já tiver CFW instalado numa versão entre 9.0.0 e 9.2.0, mude o trigger do menuhax para type 1 no D-Pad para baixo, depois siga o guia a partir da parte 4.**
+**Se já tiver CFW instalado numa versão entre 9.0.0 e 9.2.0, mude o trigger do menuhax para type 1 no D-Pad para baixo, depois siga o guia a partir da parte 4. Tome nota que onde quer que diga "RedNAND", pode fazer de conta que diz "EmuNAND". Eles são semelhantes e as instruções são iguais.**
 
 Se a sua versão for anterior a 9.0.0, siga as instruções da página "Atualização 9.2.0" para atualizar diretamente para 9.2.0.
 
