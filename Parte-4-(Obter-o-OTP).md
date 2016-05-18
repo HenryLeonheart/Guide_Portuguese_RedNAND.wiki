@@ -36,7 +36,7 @@ Assim que preparada, faz-se então o RedNAND para o firmware antigo da DS 2.1.0.
 
 Esta preparação primeiro verifica se a consola é uma New 3DS e se encontrar uma, aplicará alguns passos para desbloqueá-la (trocar o cabeçalho de uma NAND e arranjar alguns tipos de encriptação) para permitir à New 3DS correr um firmware exclusivo à Old 3DS (dado que a New 3DS foi lançada com o firmware 8.1.0).
 
-Após esta verificação da New 3DS, depois (em todas as consolas) verifica os caracteres de aplicações da RedNAND para garantir que o downgrade para a versão 2.1.0 foi completo com sucesso antes de copiarmos a nossa RedNAND para a SysNAND. Finalmente, realiza algumas verificações finais para garantir que tudo foi completado com sucesso, antes de permitir que reinicie.
+Após esta verificação da New 3DS, depois (em todas as consolas) verifica as hashes das aplicações da RedNAND para garantir que o downgrade para a versão 2.1.0 foi completo com sucesso antes de copiarmos a nossa RedNAND para a SysNAND. Finalmente, realiza algumas verificações finais para garantir que tudo foi completado com sucesso, antes de permitir que reinicie.
 
 Ao arrancar a versão 2.1.0, utilizamos um exploit arm9 kernel baseado no browser (["2xrsa"](https://github.com/b1l1s/2xrsa) de [Bilis](https://github.com/b1l1s) para arrancar o OTPHelper e extrair o OTP único da consola antes de restaurar a SysNAND do backup para voltar à versão 9.2.0.
 
