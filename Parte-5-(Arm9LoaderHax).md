@@ -95,8 +95,8 @@ Durante este processo, também vão ser configurados alguns programas como: o
 5. Selecione Full Install
 6. O instalador irá agora instalar o Arm9LoaderHax na sua consola (isto é muito rápido)
 7. Pressione o botão Select quando ligar a consola para entrar no menu de configuração do Luma3DS.
-+ Se se deparou com um ecrã preto, **siga este guia de resolução de problemas**.
-+ Se iniciar o SafeA9LHInstaller, **siga este guia de resolução de problemas**.
++ Se se deparou com um ecrã preto, [siga este guia de resolução de problemas](https://github.com/HenryLeonheart/Guide_Portuguese/wiki/Resolu%C3%A7%C3%A3o-de-Problemas#ts_sys_a9lh).
++ Se iniciar o SafeA9LHInstaller, [siga este guia de resolução de problemas](https://github.com/HenryLeonheart/Guide_Portuguese/wiki/Resolu%C3%A7%C3%A3o-de-Problemas#ts_safe_a9lh).
 
 ####Secção III - Configurar o Luma3DS
 
