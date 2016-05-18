@@ -10,9 +10,14 @@ Se já tiver uma EmuNAND, pode seguir esta parte sem trocar para a RedNAND basta
 
 Mais informações [aqui](https://github.com/HenryLeonheart/Guide_Portuguese/wiki/Informa%C3%A7%C3%B5es-sobre-o-OTP)  e [aqui](https://3dbrew.org/wiki/OTP_Registers).
 
-**A sua RedNAND TEM ser da mesma região que a SysNAND ou irá BRICKAR Se alterou a região da sua RedNAND, TEM de criar uma RedNAND NOVA ou irá BRICKAR**
+**O seu SecureInfo_A da RedNAND TEM ser da mesma região que o SecureInfo_A da sua SysNAND ou irá BLOQUEAR A CONSOLA Se alterou a região da sua RedNAND ou o ficheiro SecureInfo_A de alguma maneira, TEM de criar uma RedNAND NOVA ou irá BLOQUEAR**
 
 **TEM de fazer o downgrade com o pack correto para a região da sua consola ou irá BRICKAR**
+
+_Se está a usar a usar ReiNand,TEM de usar a versão mais recente (v4.1 ou acima) ou não conseguirá fazer downgrade do NATIVE_FIRM na EmuNAND/RedNAND e o PlaiSysUpdater irá falhar 100% das vezes._
+
+#### Visão geral dos passos
+
 
 
 #### O que é necessário
@@ -30,6 +35,8 @@ Mais informações [aqui](https://github.com/HenryLeonheart/Guide_Portuguese/wik
  +    [New 3DS / Old 3DS ou 2DS 2.1.0 - USA](https://mega.nz/#!EpExwB6K!jfMSznN3_aT14N7LyM_BDBonBQz0mQTs0fx5pURoneU) ([Mirror](https://drive.google.com/file/d/0BzPfvjeuhqoDWWtBODVzQWxpZ3c/view?usp=sharing))    
 
 #### Instruções
+
+Se a sua RedNAND/EmuNAND tiver sido atualizada para a versão 11.0.0 ou mais alto, precisa do ficheiro `firmware.bin` do NTR da parte 5 na pasta `/luma/` ou restaure a sua EmuNAND a partir de um backup mais antigo para conseguir fazer downgrade. Isto porque o FIRM do firmware 11.0.0 corrigiu a maneira de fazer downgrade.
 
 ##### Secção I - Trabalho Preparatório
 
