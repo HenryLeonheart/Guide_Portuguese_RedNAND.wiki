@@ -16,6 +16,8 @@ Mais informações [aqui](https://github.com/HenryLeonheart/Guide_Portuguese/wik
 
 _Se está a usar a usar ReiNand,TEM de usar a versão mais recente (v4.1 ou acima) ou não conseguirá fazer downgrade do NATIVE_FIRM na EmuNAND/RedNAND e o PlaiSysUpdater irá falhar 100% das vezes._
 
+**Se está a usar o Luma3DS e NÃO seguiu a Parte 3, deve copiar o ficheiro `firmware.bin` correto da Parte 3 para a pasta `/luma/` no seu cartão SD, se não o ficzer, o downgrade vai falhar.**
+
 #### Visão geral dos passos
 
 
