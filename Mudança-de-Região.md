@@ -13,45 +13,78 @@ Mudar de região é quase desnecessário dado que o Luma3DS agora permite instal
 
 #### O que é necessário
 
-* [SecureInfo_A.zip](https://mega.nz/#!4wdwlZpY!yPFb8D7lAFR-dz7yVYg0HeFfak1kge7KB0BvoWe0CHw) ([mirror](https://drive.google.com/file/d/0BzPfvjeuhqoDMlNVa3VJT2N1UFk/view?usp=sharing))
+* Um editor hexidecimal:
+    - Windows: [HxD](https://mh-nexus.de/en/hxd/)
+    - Mac: [Hex Fiend](http://ridiculousfish.com/hexfiend/)
+    - Linux: [Bless](http://home.gna.org/bless/index.html)
 * Versão mais recente do [sysUpdater](https://github.com/profi200/sysUpdater/releases)
-* Versão mais recente do [downgrade_check](https://github.com/svanheulen/downgrade_check/releases)
-* Os ficheiros zipados da versão 9.2.0 para a sua consola e região:  
-**Note que os packs da New 3DS 9.2.0 não são os mesmos do pack da Part 2**
+* Versão mais recente do [FBI](https://github.com/Steveice10/FBI/releases)
+* Versão mais recente do [GodMode9](https://github.com/d0k3/GodMode9/releases)
+* Os ficheiros zipados da versão 9.2.0 para a sua consola e região e os da região que pretende:    
+**Tome nota que os packs 9.2.0 da New 3DS 9.2.0 não são os mesmos da Parte 2**
  +    [New 3DS 9.2.0 (Mudança de Região) - EUR](https://mega.nz/#!Rg8XlZaR!-q7Xe_GHyt2MEWrLzKc3rxY2fE47QMFk-VN_3PE5i4w) ([Mirror](https://drive.google.com/file/d/0BzPfvjeuhqoDSDdEY1d1Zkg3eDg/view?usp=sharing))    
  +    [New 3DS 9.2.0 (Mudança de Região) - JAP](https://mega.nz/#!x0c3CKBA!zJCScD9i_pVyu3s35N8ap4nLLC6M0GmDyz_VdNunGms) ([Mirror](https://drive.google.com/file/d/0BzPfvjeuhqoDTHlWNmlKaFRBM2s/view?usp=sharing))    
  +    [New 3DS 9.2.0 (Mudança de Região) - USA](https://mega.nz/#!1oc0XASa!kAeUYyKEKFwdnE31c2hNHjvavSkE5HThDNLpMqXHH4o) ([Mirror](https://drive.google.com/file/d/0BzPfvjeuhqoDUURZUmc2d0VSVW8/view?usp=sharing))    
  ~
- +    [Old 3DS ou 2DS 9.2.0 - EUR](https://mega.nz/#!xh0wCRYQ!AaxVlej5jG4YPthojiI403alEtYfrkqq4FfdTy10EcU
+ +    [Old 3DS or 2DS 9.2.0 - EUR](https://mega.nz/#!xh0wCRYQ!AaxVlej5jG4YPthojiI403alEtYfrkqq4FfdTy10EcU
 ) ([Mirror](https://drive.google.com/file/d/0BzPfvjeuhqoDT0oxaGxPSmJ5Rlk/view?usp=sharing))    
- +    [Old 3DS ou 2DS 9.2.0 - JAP](https://mega.nz/#!dxMUgTDL!sWvpVP4yWL_H66sOMG9VCJh3xMGG0_GgaX22gTpRE24
+ +    [Old 3DS or 2DS 9.2.0 - JAP](https://mega.nz/#!dxMUgTDL!sWvpVP4yWL_H66sOMG9VCJh3xMGG0_GgaX22gTpRE24
 ) ([Mirror](https://drive.google.com/file/d/0BzPfvjeuhqoDNnNrXzh4UlFPNzQ/view?usp=sharing))    
- +    [Old 3DS ou 2DS 9.2.0 - USA](https://mega.nz/#!VsMTFDIR!-TfpWoCcCNEky-EfWHFDb1Cf6Ob0VJL0oF01J2YD2Cs) ([Mirror](https://drive.google.com/file/d/0BzPfvjeuhqoDRVY4YWVsMjVqTkU/view?usp=sharing))    
+ +    [Old 3DS or 2DS 9.2.0 - USA](https://mega.nz/#!VsMTFDIR!-TfpWoCcCN   
 
 #### Instruções
 
-1. Copie e combine a pasta `3ds` do zip downgrade_check na raíz do cartão SD
-1. Copie `sysUpdater.cia` do zip sysUpdater para a raíz do cartão SD
-2. Copie `SecureInfo_A` da pasta da região que quer mudar dentro do zip `SecureInfo_A.zip` para a raíz do cartão SD
-2. Apague qualquer pasta`updates` existente do cartão SD se existir uma
-3. Copie a pasta `updates` do zip com o firmware 9.2.0 para a raíz do cartão SD
-4. Ejete o cartão SD e volte a colocá-lo na 3DS
-5. Use o FBI para instalar o `sysUpdater.cia`
-6. Volte ao menu principal e abra o sysUpdater
-7. Pressione o botão Y para fazer downgrade para a região que quer mudar
-8. Se tiver algum erro antes da instalação, desligue a 3DS pressionando o botão de energia e tente outra vez (pode demorar algumas vezes)
-9. Se parar na linha "Rebooting in 10 seconds" por mais de 10 segundos, pode desligar a 3DS no botão de energia em segurança
-10. Inicie o Decrypt9 através do Arm9LoaderHax pressionando L+R ou Select no Luma3DS quando ligar a consola (irá iniciar a consola e aparecerá um ecrã preto de outra forma)
-11. Vá a "SysNAND Options" e depois "File Dump..."
-12. "Dump SecureInfo_A" para `sysSecureInfo_A` de modo a que tenha um backup do seu SecureInfo_A original
-13. Volte para "SysNAND Options" e depois "File Inject..."
-14. "Inject SecureInfo_A" de `SecureInfo_A` 
-15. Pressione Select no menu principal para ejetar o cartão SD
-16. Coloque o cartão SD no computador, e renomeie `sysSecureInfo_A` para `SecureInfo_A-BACKUP`, copie `SecureInfo_A-BACKUP` para um local seguro no seu computador no caso de precisar no futuro
-17. Apague `SecureInfo_A-BACKUP` da raíz do cartão SD
-18. Reinsira o cartão SD na sua 3DS e pressione Start para reiniciar
-19. Abra o HomeBrew Launcher e abra depois o Downgrade Check
-20. Pressione A para verificar os títulos
-21. Quaisquer títulos extras podem ser removidos com o FBI dado serem restos de uma região antiga (isto é opcional)
-22. Quaisquer títulos que estejam em falta podem ser descarregados como CIAs através do [3DNUS](https://github.com/zoltx23/3DNUS/releases) e instalados com o FBI
-23. Atualize a sua SysNAND para a versão mais recente.
+1. Copie o `GodMode9.bin` da zip do GodMode9 para a pasta `/luma/payloads` no cartão SD
+2. Renomeie `GodMode9.bin` na pasta `/luma/payloads` para `up_GodMode9.bin`
+3. Copie o `sysUpdater.cia` do zip do sysUpdater para a raíz do cartão SD
+4. Copie o `FBI.cia` do zip do FBI para a raíz do cartão SD
+5. Apague qualquer pasta `updates` do seu cartão SD se tiver alguma
+6. Copie a pasta `updates` do zip do firmware 9.2.0 para a raíz do cartão SD
+7. Ejete o cartão SD e coloque-o na 3DS
+8. Use o FBI para instalar o `sysUpdater.cia` e o `FBI.cia` *(tome nota de qual FBI foi instalado como CIA e qual foi injetado na Saúde & Segurança)*
+9. Volte ao menu principal e abra o sysUpdater
+10. Pressione Y para fazer downgrade para a região que pretende mudar
+11. Se tiver algum erro antes da instalação, desligue a consola ao carregar no botão de energia e tente novamente (isto pode levar algumas tentativas até funcionar)
+12. Se o programa deixar de responder na frase "Rebooting in 10 seconds" por mais de 10 segundos, pode desligar a consola no botão de energia
+13. Inicie o Decrypt9 ao pressionar Start quando a consola ligar
+14. Vá a "SysNAND Options" e depois "File Dump..."
+15. Escolha "Dump SecureInfo_A" para `SecureInfo_A`
+16. Pressione Select no menu principal para ejetar o cartão SD
+17. Coloque o cartão SD no seu computador e renomeie `SecureInfo_A` para `SecureInfo_C` e copie o ficheiro para uma pasta segura no seu computador
+18. Apague `SecureInfo_C` da raíz do seu cartão SD
+19. Abra `SecureInfo_C` no seu computador usando o editor hexadecimal
+20. Vá ao inicio da linha 00000100 e mude o primeiro par de números para um dos seguintes pares que correspondem à *região que pretende mudar*:
+    - "00" : JPN
+    - "01" : USA
+    - "02" : EUR
+21. Guarde o ficheiro e copie o ficheiro editado `SecureInfo_C` para a raíz do cartão SD
+22. Reinsira o cartão SD na sua 3DS e pressione Start para reiniciar, carregando no botão para cima para iniciar o GodMode9  
+**(Tenha MUITO cuidado com esta ferramenta, ela pode bloquear a sua consola se a manusear incorretamente, mesmo com o arm9loaderhax instalado!)**
+23. Navegue para `SDCARD`
+24. Pressione Y no ficheiro `SecureInfo_C` para copiá-lo
+25. Pressione B para voltar ao menu principal
+26. Navegue para `SYSNAND CTRNAND` -> `rw` -> `sys`
+27. Pressione Y na pasta para colar `SecureInfo_C` e substituir o `SecureInfo_C` existente se algum existir
+28. Pressione Start para reiniciar
+29. Inicie o FBI que foi instalado via CIA
+30. Navegue para o menu "Titles"
+
+Scroll past the green titles until you see the red ones begin. These are system titles installed to the internal flash memory of your device, not to the SD card. Many, but not all, of these red system titles will have a "Product Code" on the top screen.
+
+
+
+**Any red system title that either does not have a Product Code, or has the Product Code "CTR-P-CTAP" should be ignored for the following instructions!**
+
+Look at the following list and determine the letter that corresponds to your PREVIOUS device region. This should be the one from *BEFORE* the region change.
+
++ "E" : USA
++ "J" : JPN
++ "P" : EUR
+
+Use the FBI title menu to delete any title whose product code *ends* in the letter corresponding to your previous device region. This will remove leftover system programs designed for your previous region which will cause issues if left installed.
+
+**Remember that any red system title that either does not have a Product Code, or has the Product Code "CTR-P-CTAP" (even though it ends in "P") should be ignored!**
+
+You can now update your region changed CFW SysNAND to the latest version
+
+If you experience any strange bugs (especially any related to Super Smash Bros and Monster Hunter 4 if you are on an Old 3DS), you should make a SysNAND backup, then backup your SD card, then try performing a System Format.
