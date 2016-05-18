@@ -4,10 +4,20 @@ Se não consegue ligar a 3DS, por favor veja a secção relevante ao seu problem
 
 **Se mesmo assim não consegue resolver o seu problema e precisa de alguém que o ajude, por favor faça upload de todos os ficheiros .log da raíz do seu cartão SD para [Up1](https://up1.ca/) e peça ajuda com toda a informação detalhada que possuir acerca do seu problema e o que tentou.**
 
+## <a name="ts_safe_a9lh" />O Sistema inicia diretamente para o SafeA9LHInstaller
+
+Copiou o ficheiro `arm9loaderhax.bin` errado para o seu cartão SD (só era suposto copiar a pasta `3ds` e o ficheiro `SafeA9LHInstaller.dat` do zip do SafeA9LHInstaller).
+
+1. Use the correct `arm9loaderhax.bin`
+   1. Copy `arm9loaderhax.bin` from the Luma3DS zip to the root of your SD card
+   2. Reboot holding select and continue
 
 ## <a name="ts_bs_rednand" />Ecrã preto quando inicia a RedNAND
 
-1. Restaure um backup da sua RedNAND. *(Deve ter um destes)*
+1. Tente fazer reset à configuração do Luma e corrija as opções.
+   1. Apague o `/luma/config.bin` do seu cartão SD
+   2. Coloque as suas opções e veja se inicia
+2. Restaure um backup da sua RedNAND. *(Deve ter um destes)*
 
 ## <a name="ts_otphelper_verify_fail" />O OTPHelper falha a verificação da minha NAND
 
@@ -31,6 +41,9 @@ Repita os passos para voltar a ter o erro que teve.
 14. Se mesmo assim falhar, restaure a SysNAND a partir do backup `SysNAND_original.bin`, restaure a RedNAND do backup `emuNAND_formatted.bin` e recomece a partir da Parte 4 - Secção II - Passo 9.
 
 ####"Validation Stage 1: FAILED" and "Validation Stage 2: FAILED"  
+
+**ISTO SÓ SE APLICA A ERROS RELACIONADOS COM FICHEIROS .TMD, NÃO COM ERROS RELACIONADOS COM FICHEIROS .APP** 
+**Se teve um erro relacionado com um ficheiro .app, deve restaurar a SysNAND com o backup `sysNAND_original.bin` e restaure a RedNAND com o backup `emuNAND_formatted.bin` e tente novamente a partir da Parte 4 - Secção II - Passo 9..**
 
 1. Verifique `otphelper.log` para ver quais são os títulos onde a hash TMD são diferentes
 2. Descarregue a versão mais recente do [GodMode9](https://github.com/d0k3/GodMode9/releases)
@@ -66,15 +79,11 @@ Pode flashar a SysNAND por sua conta e risco, ou tentar desfragmentar a NAND usa
 
 ## <a name="ts_bs_ctrnand" />Ecrã preto quando a SysNAND inicia após injetar a CTRNAND
 
-O Plailect errou numa versão mais antiga do guia e alguns utilizadores fizeram backup antes de atualizar e não ao contrário, o que leva a que o CFW esteja à espera de uma NAND 10.2+ e tem uma 9.2.
-
-#####Luma3DS
-
-1. Descarregue o [patched_firmware_sys.bin](https://up1.ca/#BBTyUYm47YF3hBwBYhKGsA)
-2. Apague o `patched_firmware_sys.bin` da pasta `/luma/` na raíz do cartão SD se existir
-3. Copie o `patched_firmware_sys.bin` que descarregou para a pasta `/luma/` que está na raíz do cartão SD
-4. Continue o resto da Parte 5, após atualizar a RedNAND para a versão mais recente, apague o  `patched_firmware_sys.bin` da pasta `/luma/` na raíz do seu cartão SD para gerar um novo ficheiro
-
+1. Tenha a certeza que não tem uma pasta chamada "Decrypt9" na **raíz** do cartão SD
+1. Tente descarregar novamente e copiar os ficheiros do OTPHelper
+3. Tente verificar o sistema de ficheiros do cartão SD com algo como `fsck.vfat <caminho do cartão SD>` (em *nix) ou `CHKDSK <letra do cartão SD> /F` (no Windows)
+2. Tente fazer backup dos ficheiros SD, formatar e voltar a colocá-los
+5. Tente um outro cartão SD
 
 ## <a name="ts_otp_helper" />O OTPHelper/Decrypt9 não restaura / não encontra o meu backup da NAND
 
@@ -111,17 +120,22 @@ O Plailect errou numa versão mais antiga do guia e alguns utilizadores fizeram 
       1. Verifique se `/luma/firmware.bin` existe;
       2. Verifique se `/luma/firmware.bin` é o correto para a sua consola.
 
-2. Teste abrir o Decrypt9
+2. Tente fazer reset à configuração do Luma e corrija as opções.
+   1. Apague o `/luma/config.bin` do seu cartão SD
+   2. Coloque as suas opções e veja se inicia
+
+3. Teste abrir o Decrypt9
    1. Carregue no Start quando ligar a consola
-2. Tente [este](https://mega.nz/#!YxMiGDhB!VZLv2XPSqFFzEhf4kGMXAdQtSpIGvnp2vu2W1j4o7cc/) ([mirror](https://drive.google.com/file/d/0BzPfvjeuhqoDanVaR3FTUTFqNFU/view?usp=sharing))payload de teste.
+
+4. Tente [este](https://mega.nz/#!YxMiGDhB!VZLv2XPSqFFzEhf4kGMXAdQtSpIGvnp2vu2W1j4o7cc/) ([mirror](https://drive.google.com/file/d/0BzPfvjeuhqoDanVaR3FTUTFqNFU/view?usp=sharing))payload de teste.
    1. Renomeie `/arm9loaderhax.bin`, se existir para outra coisa.
    2. Coloque o `arm9loaderhax.bin` do arquivo acima na raíz do cartão SD.
    3. Insira o cartão SD na 3DS e ligue-a.
-   4. Pressione A. A sua 3DS deve desligar; Isto significa que o Arm9LoaderHax está a funcionar e outra coisa é que não está funcional; A sua consola **não** está brickada.
+   4. Pressione A. A sua 3DS deve desligar; Isto significa que o Arm9LoaderHax está a funcionar e outra coisa é que não está funcional; A sua consola **não** está bloqueada.
 
-3. A sua 3DS poderá estar brickada. Para suporte em tempo real, contacte o Plailect ou outro operador do canal  [#3dshacks no Rizon IRC](https://qchat.rizon.net/?channels=3dshacks&uio=d4).
+3. A sua 3DS poderá estar bloqueada. Para suporte em tempo real, contacte o Plailect ou outro operador do canal  [#3dshacks no Rizon IRC](https://qchat.rizon.net/?channels=3dshacks&uio=d4).
 
 ## <a name="ts_sys_blue" />Ecrã azul quando a 3DS liga (erro de bootrom)
 
-1. A  tua 3DS está brickada.
+1. A sua 3DS está bloqueada.
 2. Vai precisar de um [hardmod](https://gbatemp.net/threads/414498/) ou reparação / substituição da sua consola.
