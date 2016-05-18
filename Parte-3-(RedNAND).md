@@ -14,6 +14,17 @@ Note que os termos EmuNAND e RedNAND referem-se a maneiras ligeiramente diferent
 
 #### Visão geral dos passos
 
+Esta seção irá guiá-lo através dos passos para estabelecer um CFW ("Custom Firmware"), mais especificamente o Luma3DS da [AuroraWright](https://github.com/AuroraWright/), que pode arrancar uma partição da RedNAND do cartão SD. Tal requer acesso ao kernel arm9 e é uma das razões para termos realizado o downgrade anteriormente.
+
+A criação efetiva da RedNAND é gerida por uma aplicação chamada EmuNAND, de d0k3, que formata o seu cartão SD para conter uma partição neste que armazena uma cópia da memória interna do seu sistema (Chip NAND).
+
+A NAND não contém quaisquer dos seus conteúdos de utilizados (jogos, gravações dlc, temas, etc), mas apenas todos os títulos do sistema, alguns ficheiros únicos para a consola e uma "ligação" para a pasta no seu cartão SD que realmente contém todo o seu conteúdo de utilizador. Esta "ligação" é que o é substituída durante uma formatação do sistema, o que faz com que a 3DS procure conteúdo numa nova pasta (com uma chave de encriptação diferente para que as outras NAND não a consigam utilizar).
+
+Neste processo iremos copiar a NAND que contém esta ligação para a sua RedNAND e formatar a SysNAND, realizando um processo chamado "desconetar", que acontece quando se formata uma NAND para efetivamente parar as NAND uma da outra, garantido que estas não utilizam a mesma pasta do cartão SD, que pode causar vários efeitos secundários estranhos.
+
+De seguida, atualizaremos a RedNAND para a versão mais recente, mas não a SysNAND, pois ainda necessitamos de aceder à mesma para explorar o kernel arm9.
+
+
 
 
 #### O que é necessário
