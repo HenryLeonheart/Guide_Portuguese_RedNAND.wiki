@@ -69,22 +69,20 @@ Mudar de região é quase desnecessário dado que o Luma3DS agora permite instal
 29. Inicie o FBI que foi instalado via CIA
 30. Navegue para o menu "Titles"
 
-Scroll past the green titles until you see the red ones begin. These are system titles installed to the internal flash memory of your device, not to the SD card. Many, but not all, of these red system titles will have a "Product Code" on the top screen.
+Faça scroll passado os títulos verdes até ver os títulos a vermelho. Estes são os títulos do sistema instalados na mem´roia flash do seu dispositivo, não no cartão SD. Para muitos, mas não todos, estes títulos do sistema a vermelho vão ter um "Código" no ecrã superior.
 
+**Qualquer título de sistema vermelho que não tenha um código associado, ou tem o código "CTR-P-CTAP" deve ser ignorado nas seguintes instruções!**
 
-
-**Any red system title that either does not have a Product Code, or has the Product Code "CTR-P-CTAP" should be ignored for the following instructions!**
-
-Look at the following list and determine the letter that corresponds to your PREVIOUS device region. This should be the one from *BEFORE* the region change.
+Veja a seguinte lista e determine que letra corresponde à região associada ao seu dispositivo antes de mudar de região. 
 
 + "E" : USA
 + "J" : JPN
 + "P" : EUR
 
-Use the FBI title menu to delete any title whose product code *ends* in the letter corresponding to your previous device region. This will remove leftover system programs designed for your previous region which will cause issues if left installed.
+Use o menu de títulos do FBI para apagar qualquer título em que o código *termine* na letra correspondente à região anterior à mudança de região. Isto vai remover os programas feitos para a região anntigaque causará problemas se continuarem instalados.
 
-**Remember that any red system title that either does not have a Product Code, or has the Product Code "CTR-P-CTAP" (even though it ends in "P") should be ignored!**
+**Lembre-se que qualquer título de sistema vermelho que não tenha um código ou qe tenha o código "CTR-P-CTAP" (mesmo que acabe em "P") deve ser ignorado!**
 
-You can now update your region changed CFW SysNAND to the latest version
+Pode atualizar a sua consola agora para a versão mais recente no seu CFW SysNAND
 
-If you experience any strange bugs (especially any related to Super Smash Bros and Monster Hunter 4 if you are on an Old 3DS), you should make a SysNAND backup, then backup your SD card, then try performing a System Format.
+Se tiver algum erro estranho (especialmente se relacionado com o Super Smash Bros ou Monster Hunter 4 se estiver numa Old 3DS), faça um backup da SysNAND, depois faça backup do cartão SD e tente fazer uma formatação do sistema.
