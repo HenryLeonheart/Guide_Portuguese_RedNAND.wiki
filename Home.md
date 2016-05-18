@@ -1,5 +1,7 @@
 # [11.0.0-33: A consequência](https://www.reddit.com/r/3dshacks/comments/4iry4s/)
-***
+
+##[AGE (Melhoria do guia de a9lh)](http://bob.me.tz/age/)
+
 
 [Guia original em inglês](https://github.com/Plailect/Guide/wiki)
 
