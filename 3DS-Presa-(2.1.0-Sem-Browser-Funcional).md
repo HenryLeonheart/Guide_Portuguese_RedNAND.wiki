@@ -1,14 +1,12 @@
 **SE TEM UMA NEW 3DS E DE ALGUMA FORMA ESTÁ NO 2.1 SEM ALGUM BACKUP OU UM BROWSER NÃO FUNCIONAL, NÃO ATUALIZE. SE ATUALIZAR DE UMA NEW 3DS NO 2.1 PARA UMA VERSÃO ACIMA DE 6.X, VAI TER UM _BRICK_. PARA AGORA, TEM DE RESTAURAR O SEU SISTEMA A PARTIR DE UM BACKUP DA NAND DE ALGUMA FORMA.**
 
-Se fez downgrade para a versão 2.1.0 **numa Old 3DS ou New 3DS** mas por algum motivo tem um *browser não funcional**, este guia é para si. 
+Se fez downgrade para a versão 2.1.0 **numa Old 3DS ou New 3DS** mas por algum motivo tem um **browser não funcional**, este guia é para si. 
 
 Se fez downgrade para 2.1.0 **numa Old 3DS ou 2DS** mas por algum motivo não tem **um backup funcional da NAND** (com ou sem um browser funcional), pode atualizar para 9.2.0 através de um cartucho com a atualização 4.X e depois seguir [isto](https://github.com/Plailect/Guide/wiki/9.2.0-Update).
 
-Se fez downgrade para 2.1.0 **numa New 3DS** mas por algum motivo não tem **backups funcionais da NAND** (com ou sem um browser funcional), o Plailect está a trabalhar numa possível solução que envolve EmuNAND + NCSD / truques de Criptografia. 
+Se fez downgrade para 2.1.0 **numa New 3DS** mas por algum motivo não tem **backups funcionais da NAND** (com ou sem um browser funcional), o Plailect está a trabalhar numa possível solução que envolve EmuNAND + NCSD / truques de Criptografia. Pode encontrar o tutorial [aqui](https://gbatemp.net/threads/tutorial-restore-n3ds-from-fw-2-1-without-nand-backups.424476/)
 
-Se fez downgrade para 2.1.0 numa **2DS** e **deixou o botão de comunicação wireless desligado** (com ou sem um browser funcional), pode atualizar para 9.2.0 se atualizar com um cartucho para qualquer versão acima de 6.X (possívelmente 4.X também, leia o parágrafo da New 3DS abaixo deste) e siga [isto](https://github.com/Plailect/Guide/wiki/9.2.0-Update).
-
-Se fez downgrade para 2.1.0 **numa New 3DS** e **deixou o botão de comunicação wireless desligado** (com ou sem um browser funcional), pode fazer reset da wireless removendo a bateria durante alguns segundos e ligando novamente a consola.
+Se fez downgrade para 2.1.0 **numa New 3DS ou 2DS** e **deixou o botão de comunicação wireless desligado** (com ou sem um browser funcional), pode fazer reset da wireless removendo a bateria durante alguns segundos e ligando novamente a consola.
 
 #### O que é necessário
 
