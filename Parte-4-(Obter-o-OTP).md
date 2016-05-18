@@ -20,6 +20,26 @@ _Se está a usar a usar ReiNand,TEM de usar a versão mais recente (v4.1 ou acim
 
 #### Visão geral dos passos
 
+Nesta seção, iremos fazer o downgrade para a versão 2.1.0 de forma a tirar partido de um lapso nessa versão com o fim de extrair o (OTP)[https://github.com/Plailect/Guide/wiki/OTP-Info] único da consola. Este ficheiro OTP é necessário para instalar o arm9loaderhax e **não pode** ser partilhado com outras consolas.
+
+Tal é efetuado ao fazer-se backups da RedNAND e da SysNAND e prepará-las para o downgrade. Preparamo-las para o downgrade ao colocar todos os ficheiros para várias aplicações necessárias (incluindo a injeção do FBI, que é um instalador de aplicações em formato CIA), seguido da formatação da RedNAND.
+
+Vamos utilizar a RedNAND em vez da SysNAND para o procedimento de downgrade porque, se algo for instalado de forma imprópria, ou correr mal, assim fica apenas com uma RedNAND quebrada (que pode ser facilmente restaurada através da SysNAND) em vez de ficar com uma SysNAND quebrada, que resultaria num brick (uma consola não funcional).
+
+Antes de fazer o downgrade da RedNAND, primeiro vamos formatá-la duas vezes (após fazer um backup). A formatação em si é efetuada para evitar quaisquer conflitos com títulos do utilizador instalados e aumenta ainda mais a segurança do processo.
+
+A razão pela qual formatamos duas vezes e não uma deve-se a determinar-se que a RedNAND e a SysNAND estão conetadas se ambas tiverem sido formatadas o mesmo número de vezes.
+
+No caso da maior parte dos utilizadores, dado que se formatou a SysNAND na Parte 3, formatar a RedNAND fará com que a contagem de formatações para cada NAND suba para 1, o que irá reconetá-las e fará com que leiam as mesmas pastas do cartão SD. Nos nossos testes, as NAND ligadas exibiram comportamentos estranhos durante o processo downgrade para a versão 2.1.0 e, por causa disto, formatamos a RedNAND uma segunda vez para desconetá-las.
+
+Assim que preparada, faz-se então o RedNAND para o firmware antigo da DS 2.1.0. Utilizamos então a OTPHelper, uma ferramenta mais uma vez criada por (d0k3)[https://github.com/d0k3/], para fazer o resto da preparação 2.1.0 ao correr o seu One Click Setup.
+
+Esta preparação primeiro verifica se a consola é uma New 3DS e se encontrar uma, aplicará alguns passos para desbloqueá-la (trocar o cabeçalho de uma NAND e arranjar alguns tipos de encriptação) para permitir à New 3DS correr um firmware exclusivo à Old 3DS (dado que a New 3DS foi lançada com o firmware 8.1.0).
+
+Após esta verificação da New 3DS, depois (em todas as consolas) verifica os caracteres de aplicações da RedNAND para garantir que o downgrade para a versão 2.1.0 foi completo com sucesso antes de copiarmos a nossa RedNAND para a SysNAND. Finalmente, realiza algumas verificações finais para garantir que tudo foi completado com sucesso, antes de permitir que reinicie.
+
+Ao arrancar a versão 2.1.0, utilizamos um exploit arm9 kernel baseado no browser (("2xrsa")[https://github.com/b1l1s/2xrsa] de (Bilis)[https://github.com/b1l1s] para arrancar o OTPHelper e extrair o OTP único da consola antes de restaurar a SysNAND do backup para voltar à versão 9.2.0.
+
 
 
 #### O que é necessário
