@@ -2,8 +2,8 @@
 
 ##[AGE (Melhoria do guia de a9lh)](http://bob.me.tz/age/)
 
-
 [Guia original em inglês](https://github.com/Plailect/Guide/wiki)
+[Versão PT-BR](https://github.com/Haagenti/Guide-pt_BR/wiki)
 
 ### Leiam todas as páginas introdutórias antes de procederem.
 
