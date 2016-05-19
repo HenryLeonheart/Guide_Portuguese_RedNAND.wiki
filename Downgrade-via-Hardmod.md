@@ -1,39 +1,39 @@
-The version of autofirm used in this guide was modified from [Raugo](https://gbatemp.net/members/356694/)'s original autofirm by [Reboot.ms](https://www.reboot.ms/forum/threads/2403/), it is being rehosted [with permission](https://www.reddit.com/r/3dshacks/comments/4ipeuh/guide_downgrade_from_110_to_92_via_hardmod/d30ipdf?context=1).
+A versão usada no guia do autofirm foi modificada da versão do [Raugo](https://gbatemp.net/members/356694/)' do [Reboot.ms](https://www.reboot.ms/forum/threads/2403/), está a ser hospedada [com permissão](https://www.reddit.com/r/3dshacks/comments/4ipeuh/guide_downgrade_from_110_to_92_via_hardmod/d30ipdf?context=1).
 
-If you are on 11.0.0, you must follow this guide to downgrade your NATIVE_FIRM using a hardmod in order to directly dump and restore your NAND.    
+Se está no 11.0.0, tem de seguir este guia para fazer downgrade do seu NATIVE_FIRM usando um hardmod de maneira a extrair e restaurar a sua NAND diretamente.
 
-If you are below version 9.0.0 then you should follow [this](https://github.com/Plailect/plailect.github.io/wiki/9.2.0-Update) guide instead to update.    
+Se está numa versão inferior a 9.0.0 então pode seguir [este](https://github.com/HenryLeonheart/Guide_Portuguese/wiki/Atualiza%C3%A7%C3%A3o-9.2.0) guia para atualizar.    
 
-If you are between 9.0.0 and 10.7.0 you can just follow the instructions [here](https://github.com/Plailect/plailect.github.io/wiki/Get-Started).    
+Se está numa versão entre o 9.0.0 e o 10.7.0, pode simplesmente seguir as instruções [aqui](https://github.com/HenryLeonheart/Guide_Portuguese/wiki/In%C3%ADcio).    
 
-**An excellent guide to getting a hardmod can be found [here](https://gbatemp.net/threads/414498/).**
+**Um guia excelente para fazer um hardmod pode ser encontrado [aqui](https://gbatemp.net/threads/414498/).**
 
-This is a currently working implementation of the "FIRM partitions known-plaintext" exploit detailed [here](https://www.3dbrew.org/wiki/3DS_System_Flaws).
+Esta é uma implementação funcional de um exploit chamado "FIRM partitions known-plaintext" que é detalhado [aqui](https://www.3dbrew.org/wiki/3DS_System_Flaws).
 
-This will work on both a New and Old 3DS.
+Isto funciona tanto na New 3DS como na Old 3DS/2DS.
 
-**After following these instructions on version 11.0.0, you must have an alternate entrypoint such as one of the ones detailed in [Get Started](https://github.com/Plailect/Guide/wiki/Get-Started) in order to enter the homebrew launcher and downgrade.**
+**Depois de seguir estas instruções na versão 11.0.0, deve ter um ponto de entrada alternativo como um dos exemplificados na [Parte 1 (Homebrew)](https://github.com/HenryLeonheart/Guide_Portuguese/wiki/Parte-1-%28Homebrew%29) de maneira a poder entrar no Homebrew Launcher e fazer downgrade.**
 
-#### What you need
+#### O que é necessário
 
-* Your 11.0.0 NAND extracted using your [hardmod](https://gbatemp.net/threads/414498/)
+* A sua NAND 11.0.0 extraída com o seu [hardmod](https://gbatemp.net/threads/414498/)
 * [Autofirm 11.0 - Reboot edition](https://mega.nz/#!dl8ASTjB!2jsKbAYTAlspHhxYCt9Wzvia74xEvgtzGQxGLe3TJiM) ([mirror](https://drive.google.com/open?id=0BzPfvjeuhqoDRTlwYUQ1NDJoVlk))
-* The 10.4.0 and 11.0.0 decrypted NATIVE_FIRM CIAs for your device:
+* Os CIAs do NATIVE_FIRM da sua consola das versões 10.4.0 e 11.0.0:
     + [Old 3DS 10.4.0 - 0004013800000002 v23341](https://mega.nz/#!I5EmyCZC!pU-bG9Esg30LINlasTP43Sei6aDNnTIzh1ojwECKOrU) ([Mirror](https://drive.google.com/open?id=0BzPfvjeuhqoDUGxYbmkwVThSUHc))    
     + [Old 3DS 11.0.0 - 0004013800000002 v24368](https://mega.nz/#!AgUGAbKD!0iNXI1ioLM7mBzACfBrPLotYk8g-LzcdTgcuTsQCmHQ) ([Mirror](https://drive.google.com/open?id=0BzPfvjeuhqoDaG1jbERyQ1BGcHc))    
     + [New 3DS 10.4.0 - 0004013820000002 v23341](https://mega.nz/#!1xcEAApQ!anu5UenuD-uEm6z14n680rQThEgViAsytWh5ZuTa_hc) ([Mirror](https://drive.google.com/open?id=0BzPfvjeuhqoDRHlOTWJZNGtxVkk))
     + [New 3DS 11.0.0 - 0004013820000002 v24368](https://mega.nz/#!dk8BgZaJ!8EM0Wk4NHl6-_O4hhcatIpAx-vfkjMKZs7uQh__OKRw) ([Mirror](https://drive.google.com/open?id=0BzPfvjeuhqoDeVhnUU1semtNQjQ))
 
-#### Instructions
+#### Instruções
 
-1. Extract the `autofirm_Reboot_11.0.zip` file to a folder called `autofirm_Reboot_11.0`
-2. Place a copy of your NAND backup (named `nand.bin`) in the `autofirm_Reboot_11.0` folder
-4. Place both NATIVE_FIRM CIAs that correspond to your device in the `autofirm_Reboot_11.0` folder
-7. Run "autofirm_ENG.bat" and select which device the NAND backup is for
-8. Wait while the script runs
-8. If everything worked, then you will have a modified `nand.bin` containing the 10.4.0 NATIVE_FIRM on version 11.0.0
-9. Flash this `nand.bin` to your device with your hardmod
+1. Extraia o ficheiro `autofirm_Reboot_11.0.zip` para a pasta chamada `autofirm_Reboot_11.0`
+2. Coloque uma cópia do seu backup da NAND (chamado `nand.bin`) na pasta `autofirm_Reboot_11.0`
+4. Coloque ambos os CIAs do NATIVE_FIRM que correspondem à sua consola na pasta `autofirm_Reboot_11.0`
+7. Execute o ficheiro "autofirm_ENG.bat" e selecione para qual consola é que o backup da NAND é destinado
+8. Espere enquanto o script está ser executado
+8. Se tudo tiver funcionado como devido, irá ter um `nand.bin` modificado que contém o NATIVE_FIRM da versão 10.4.0 na versão 11.0.0
+9. Faça flash deste `nand.bin` na sua consola com o seu hardmod
 
-Your version number will *not* have changed in the settings, but the exploit has worked.
+O número da sua versão *não* terá mudado nas definições mas o exploit funcionou.
 
-**You can now follow the rest of this guide from [here](https://github.com/Plailect/Guide/wiki/Part-1-(Homebrew)). Remember that you will still need an alternate entrypoint such as one of the ones detailed in [Get Started](https://github.com/Plailect/Guide/wiki/Get-Started) in order to enter the homebrew launcher and downgrade.**
+**Pode seguir o resto do guia a partir da [Parte 1 (Homebrew)](https://github.com/HenryLeonheart/Guide_Portuguese/wiki/Parte-1-%28Homebrew%29). Lembre-se que vai precisar de um ponto de entrada alternativo para poder entrar no Homebrew Launcher e fazer downgrade.**
