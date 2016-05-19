@@ -1,4 +1,4 @@
-A versão usada no guia do autofirm foi modificada da versão do [Raugo](https://gbatemp.net/members/356694/)' do [Reboot.ms](https://www.reboot.ms/forum/threads/2403/), está a ser hospedada [com permissão](https://www.reddit.com/r/3dshacks/comments/4ipeuh/guide_downgrade_from_110_to_92_via_hardmod/d30ipdf?context=1).
+A versão usada no guia do autofirm foi modificada da versão do [Raugo](https://gbatemp.net/members/356694/) do [Reboot.ms](https://www.reboot.ms/forum/threads/2403/), está a ser hospedada [com permissão](https://www.reddit.com/r/3dshacks/comments/4ipeuh/guide_downgrade_from_110_to_92_via_hardmod/d30ipdf?context=1).
 
 Se está no 11.0.0, tem de seguir este guia para fazer downgrade do seu NATIVE_FIRM usando um hardmod de maneira a extrair e restaurar a sua NAND diretamente.
 
