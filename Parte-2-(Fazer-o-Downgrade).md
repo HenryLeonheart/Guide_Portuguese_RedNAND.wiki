@@ -1,5 +1,15 @@
 ### [Leia isto primeiro](https://github.com/Plailect/PlaiSysUpdater/issues/8#issuecomment-218588857)
 
+**Todas** as variações do sysUpdater, _incluindo_ o PlaiSysUpdater, têm uma pequenissima chance de causa um "soft brick" assim que o downgrade estiver completo e a consola reinicie. Isto vai fazer com que o sistema inicie diretamente para o [ecrã de erro da Nintendo](https://www.3dbrew.org/wiki/ErrDisp) dizendo aos utilizadores para desligar a consola.
+
+A razão de isto acontecer é desconhecida mas pode ser evitada ao formatar o sistema antes de fazer downgrade. Acontece com mais frequência a quem tem uma consola de embaixador ou com DSiWare instalado.
+
+Assim que este erro acontece, só pode ser resolvido através da inicialização do modo de segurança (A + R + L + Cima no D-Pad) para atualizar para a versão do sistema mais recente.
+
+Neste momento, a versão mais recente é a 11.0.0 que bloqueou completamente todos os meios de fazer downgrade por software e se alguém se deparar com este erro, não vão poder fazer downgrade a não ser que façam um [hardmod](https://github.com/HenryLeonheart/Guide_Portuguese/wiki/Downgrade-via-Hardmod).
+
+***
+
 _Se se deparar com este erro e não conseguir usar o modo de recuperação, pode editar as definições da ligação à internet  desde que a 3DS falhe a ligar-se a qualquer ponto de acesso (como por exemplo o sinal não ter alcance ou desligar o router)_
 
 Esta versão do PlaiSysUpdater (que é compatível com sistemas posteriores ao 9.2.0) usa um exploit instável e por causa disso, pode levar algumas tentativas até aparecerem os botões de escolha.
@@ -47,30 +57,31 @@ Para uma explicação mais detalhada sobre a segurança da 3DS, veja [esta](http
 #### Instruções
 **Se já estiver no firmware 9.2.0-20, avance para o passo 18.**
 
-1. Copie e substitua a pasta `3ds` do zip do PlaiSysUpdater para a raíz do cartão SD
-2. Copie e substitua a pasta `3ds` do zip do EmuNAND9 para a raíz do cartão SD
-3. Apague qualquer pasta `updates` existente no cartão SD se houver alguma
-4. Copie a pasta `updates` do pacote do firmware 9.2.0 para a raíz do cartão SD
-5. Ejete o cartão SD e coloque-o na 3DS
-6. Inicie o Homebrew Launcher (se seguiu a parte anterior, pode fazer isto pressionando o D-Pad para baixo quando se liga a consola)
+1. **Agora é uma boa altura para usar um [gestor de saves](https://github.com/meladroit/svdt/releases) para fazer backup de quaisquer saves importantes (no caso de algo acontecer de errado inesperadamente)**
+2. Copie e substitua a pasta `3ds` do zip do PlaiSysUpdater para a raíz do cartão SD
+3. Copie e substitua a pasta `3ds` do zip do EmuNAND9 para a raíz do cartão SD
+4. Apague qualquer pasta `updates` existente no cartão SD se houver alguma
+5. Copie a pasta `updates` do pacote do firmware 9.2.0 para a raíz do cartão SD
+6. Ejete o cartão SD e coloque-o na 3DS
+7. Inicie o Homebrew Launcher (se seguiu a parte anterior, pode fazer isto pressionando o D-Pad para baixo quando se liga a consola)
 **Se estiver a usar o supermysterychunchhax ou o smashbroshax como o seu ponto de entrada, deve abrir uma outra aplicação homebrew primeiro (como o menuhax_manager) e fechá-la novamente para que o svchax possa ser iniciado corretamente. (este problema ocorre devido aos conteúdos de memória não ficarem corrigidos)**
-7. Abra o PlaiSysUpdater
-8. Se não vir as opções de escolha com botões, desligue a consola no botão de energia e tente outra vez (Poderá ter de repetir várias vezes)
-9. Se vir as opções que podem escolhidas com um botão, prossiga
-10. Pressione o botão Y para fazer downgrade para 9.2.0
-11. Espere; Não toque em nada mesmo que pareça que está bloqueado
-12. Se mesmo depois de 30 segundo ainda estiver bloqueado, pode desligar a consola e tentar de novo
-13. Se tiver um erro antes da instalação, desligue a consola e tente outra vez (Poderá ter de repetir várias vezes)
-14. Se tiver um erro a meio da instalação, siga as instruções no inicio para downgrades parciais
-15. Se bloquear na linha "Rebooting in 10 seconds" por mais de 10 segundos, pode desligar a 3DS em segurança
-16. Se tiver um ecrã preto depois de fazer downgrade, siga este [guia de resolução de problemas](https://github.com/HenryLeonheart/Guide_Portuguese/wiki/Resolu%C3%A7%C3%A3o-de-Problemas#ts_sys_down)
-17. Quando iniciar a consola, mude o tema para qualquer outro tema, depois mude de volta para remover o menuhax
-18. Reinstale o menuhax usando o browserhax e o HomeBrew Launcher (não precisa de reconfigurar nada, basta pressionar para instalar no menuhax_manager)
-19. Verifique a sua versão nas Definições de sistema, deve estar no 9.2.0
-20. Inicie o Homebrew Launcher usando o ponto de entrada da sua escolha (como o menuhax)
-21. Abra o EmuNAND9 **(Isto pode ter de ser repetido algumas vezes)**
-22. Vá a EmuNAND Manager Options, e faça backup da SysNAND para `sysNAND.bin`
-23. Pressione Select no menu principal para ejetar o cartão SD
-24. Coloque o cartão SD no computador e copie `sysNAND.bin` para um local seguro; faça backups em várias localizações; este backup vai salvá-lo de um brick se algo correr mal no futuro **(O seu backup deve ter um tamanho igual ao que aparece [nesta](https://github.com/HenryLeonheart/Guide_Portuguese/wiki/Tamanho-da-NAND) página; se não for igual, apague o backup e faça um de novo!)**
-25. Pode apagar `sysNAND.bin` do cartão SD depois de copiado para o computador
-26. Reinsira o cartão SD na 3DS e pressione Start para reiniciar
+8. Abra o PlaiSysUpdater
+9. Se não vir as opções de escolha com botões, desligue a consola no botão de energia e tente outra vez (Poderá ter de repetir várias vezes)
+10. Se vir as opções que podem escolhidas com um botão, prossiga
+11. Pressione o botão Y para fazer downgrade para 9.2.0
+12. Espere; Não toque em nada mesmo que pareça que está bloqueado
+13. Se mesmo depois de 30 segundo ainda estiver bloqueado, pode desligar a consola e tentar de novo
+14. Se tiver um erro antes da instalação, desligue a consola e tente outra vez (Poderá ter de repetir várias vezes)
+15. Se tiver um erro a meio da instalação, siga as instruções no inicio para downgrades parciais
+16. Se bloquear na linha "Rebooting in 10 seconds" por mais de 10 segundos, pode desligar a 3DS em segurança
+17. Se tiver um ecrã preto depois de fazer downgrade, siga este [guia de resolução de problemas](https://github.com/HenryLeonheart/Guide_Portuguese/wiki/Resolu%C3%A7%C3%A3o-de-Problemas#ts_sys_down)
+18. Quando iniciar a consola, mude o tema para qualquer outro tema, depois mude de volta para remover o menuhax
+19. Reinstale o menuhax usando o browserhax e o HomeBrew Launcher (não precisa de reconfigurar nada, basta pressionar para instalar no menuhax_manager)
+20. Verifique a sua versão nas Definições de sistema, deve estar no 9.2.0
+21. Inicie o Homebrew Launcher usando o ponto de entrada da sua escolha (como o menuhax)
+22. Abra o EmuNAND9 **(Isto pode ter de ser repetido algumas vezes)**
+23. Vá a EmuNAND Manager Options, e faça backup da SysNAND para `sysNAND.bin`
+24. Pressione Select no menu principal para ejetar o cartão SD
+25. Coloque o cartão SD no computador e copie `sysNAND.bin` para um local seguro; faça backups em várias localizações; este backup vai salvá-lo de um brick se algo correr mal no futuro **(O seu backup deve ter um tamanho igual ao que aparece [nesta](https://github.com/HenryLeonheart/Guide_Portuguese/wiki/Tamanho-da-NAND) página; se não for igual, apague o backup e faça um de novo!)**
+26. Pode apagar `sysNAND.bin` do cartão SD depois de copiado para o computador
+27. Reinsira o cartão SD na 3DS e pressione Start para reiniciar
