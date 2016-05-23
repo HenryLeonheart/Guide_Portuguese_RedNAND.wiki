@@ -65,40 +65,39 @@ Se a sua RedNAND/EmuNAND tiver sido atualizada para a versão 11.0.0 ou mais alt
 1. **Agora é uma boa altura para usar um [gestor de saves]([save manager](https://github.com/meladroit/svdt/releases)) para fazer backup de quaisquer saves importantes (siga os passos 10 - 18 e depois instale o CIA do [hblauncher_loader](https://github.com/yellows8/hblauncher_loader/releases))**
 2. Copie ambas as pastas `OTPHelper` e `Decrypt9WIP` dos ficheiros zip respetivos e coloque na pasta `/3ds/` do cartão SD
 3. Copie o `PlaiSysUpdater.cia` do zip do PlaiSysUpdater, `TinyFormat.cia` do zip do TinyFormat, e ambos o ficheiros bin `arm11.bin` e `arm9.bin` do zip do OTPHelper para a raíz do cartão SD
-4. Copie e substitua a pasta `3DS` do zip do FBI com a pasta que está na raíz do cartão SD
-5. Reinsira o cartão SD na 3DS, pressione Start e inicie a 3DS na RedNAND usando qualquer CFW (se seguiu a parte 3 deste guia, pode fazer isso através da CakesFW no Homebrew Launcher)
-6. **CERTIFIQUE-SE QUE SE ENCONTRA NA RedNAND (SE SEGUIU A PARTE 3, CONFIRME QUE NÃO TEM UMA PASTA CHAMADA SYSNAND)**
-7. Atualize a sua **RedNAND** para a versão mais recente usando as definições do sistema se já não estiver atualizado (**NÃO ENTRE NA GESTÃO DE DADOS OU SAIA DAS DEFINIÇÕES DO SISTEMA PORQUE SE NÃO, IRÁ REINICIAR PARA A SYSNAND**)
-8. Reinicie para a SysNAND
-9. **Tenha a certeza que a Wi-Fi está ligada (que não tenha sido desligada nas definições do menu principal), não vai poder ligar a Wi-Fi no firmware 2.1**
-10. Abra o Homebrew Launcher na SysNAND através do ponto de entrada da sua escolha
-11. Abra o Decrypt9 **(Poderá ter de repetir várias vezes)**, vá à opção "EmuNAND Options" e selecione a opção "Health & Safety Dump" para extrair a aplicação Saúde & Segurança chamada `hs.app` **(Pode usar o botão para Cima / Baixo e Esquerda / Direita para mudar o nome)**
-12. Pressione Select para ejetar o cartão SD e colocá-lo no computador
-13. Extraia o Universal Inject Generater e copie o ficheiro `hs.app` do cartão SD e o `FBI.cia` do zip do FBI para a pasta `input`
-14. Faça duplo clique no`go.bat` *(ou execute `go.sh` no Terminal com o Linux / Mac)*
-15. Copie o ficheiro `FBI_inject_with_banner.app` para a raíz do cartão SD e reinsira o cartão na 3DS
-16. Pressione B no Decrypt9, vá a "EmuNAND Options" e selecione"Health & Safety Inject"
-17. Pressione para baixo e selecione `FBI_inject_with_banner.app`, depois pressione A para injetar
-18. Vá ao menu principal e pressione Stat para reiniciar
-19. Entre no Homebrew Launcher na sysNAND através do ponto de entrada da sua escolha
-20. Abra o OTPHelper
-21. Vá a "NAND Backup & Restore"
-22. Faça backup da EmuNAND para o ficheiro `emuNAND_original.bin` **(Pode usar o botão para Cima / Baixo e Esquerda / Direita para mudar o nome)**
-23. Vá às opções da SysNAND no menu principal
-24. Faça backup da SysNAND para o ficheiro `sysNAND_original.bin`
-25. Pressione Select no menu principal para ejetar o cartão SD
-26. Coloque o cartão SD no computador, copie `sysNAND_original.bin` e `emuNAND_original.bin` para um local seguro no seu computador, vai precisar dos ficheiros mais tarde **(Os seus backups devem ter um tamanho idêntico aos [desta](https://github.com/HenryLeonheart/Guide_Portuguese/wiki/Tamanho-da-NAND) página; se não tiver o mesmo tamanho, deve apagá-los e fazer novos backups!)**
-27. Apague `emuNAND_original.bin` e `sysNAND_original.bin` do seu cartão SD
-28. Reinsira o cartão SD na 3DS, pressione Start e o botão direito ao mesmo tempo para reiniciar, inicie a 3DS e vá para a RedNAND usando qualquer CFW (se seguiu a parte 3 deste guia, deve fazer issoutlizando o CakesFW a partir do Homebrew Launcher)
-29. Inicie a aplicação de Saúde e Segurança (que agora é o FBI) na RedNAND
-30. Navegue até `TinyFormat.cia` e pressione A para instalar
-31. Pressione o botão Home para sair do FBI e depois abra o TinyFormat usando o ícone do menu principal
-32. Pressione Y para formatar a **RedNAND**
-33. Reinicie e volte à RedNAND e complete a configuração do sistema inicial *sem* vincular um Nintendo Network ID
-34. **Repita os passos 29 até 33, isto não é opcional (por outras palavras, tem de formatar a RedNAND duas vezes com o TinyFormat - se não o fizer, a sua consola pode brickar quando fizer o downgrade)**
-35. Remova qualquer modificação feitas à TWL ou o PlaiSysUpdater poderá dar erro
-36. Inicie a aplicação de Saúde e Segurança (que agora é o FBI)
-37. Navegue até `PlaiSysUpdater.cia` e pressione A para instalar
+4. Reinsira o cartão SD na 3DS, pressione Start e inicie a 3DS na RedNAND usando qualquer CFW (se seguiu a parte 3 deste guia, pode fazer isso através da CakesFW no Homebrew Launcher)
+5. **CERTIFIQUE-SE QUE SE ENCONTRA NA RedNAND (SE SEGUIU A PARTE 3, CONFIRME QUE NÃO TEM UMA PASTA CHAMADA SYSNAND)**
+6. Atualize a sua **RedNAND** para a versão mais recente usando as definições do sistema se já não estiver atualizado (**NÃO ENTRE NA GESTÃO DE DADOS OU SAIA DAS DEFINIÇÕES DO SISTEMA PORQUE SE NÃO, IRÁ REINICIAR PARA A SYSNAND**)
+7. Reinicie para a SysNAND
+8. **Tenha a certeza que a Wi-Fi está ligada (que não tenha sido desligada nas definições do menu principal), não vai poder ligar a Wi-Fi no firmware 2.1**
+9. Abra o Homebrew Launcher na SysNAND através do ponto de entrada da sua escolha
+10. Abra o Decrypt9 **(Poderá ter de repetir várias vezes)**, vá à opção "EmuNAND Options" e selecione a opção "Health & Safety Dump" para extrair a aplicação Saúde & Segurança chamada `hs.app` **(Pode usar o botão para Cima / Baixo e Esquerda / Direita para mudar o nome)**
+11. Pressione Select para ejetar o cartão SD e colocá-lo no computador
+12. Extraia o Universal Inject Generater e copie o ficheiro `hs.app` do cartão SD e o `FBI.cia` do zip do FBI para a pasta `input`
+13. Faça duplo clique no`go.bat` *(ou execute `go.sh` no Terminal com o Linux / Mac)*
+14. Copie o ficheiro `FBI_inject_with_banner.app` para a raíz do cartão SD e reinsira o cartão na 3DS
+15. Pressione B no Decrypt9, vá a "EmuNAND Options" e selecione"Health & Safety Inject"
+16. Pressione para baixo e selecione `FBI_inject_with_banner.app`, depois pressione A para injetar
+17. Vá ao menu principal e pressione Stat para reiniciar
+18. Entre no Homebrew Launcher na sysNAND através do ponto de entrada da sua escolha
+19. Abra o OTPHelper
+20. Vá a "NAND Backup & Restore"
+21. Faça backup da EmuNAND para o ficheiro `emuNAND_original.bin` **(Pode usar o botão para Cima / Baixo e Esquerda / Direita para mudar o nome)**
+22. Vá às opções da SysNAND no menu principal
+23. Faça backup da SysNAND para o ficheiro `sysNAND_original.bin`
+24. Pressione Select no menu principal para ejetar o cartão SD
+25. Coloque o cartão SD no computador, copie `sysNAND_original.bin` e `emuNAND_original.bin` para um local seguro no seu computador, vai precisar dos ficheiros mais tarde **(Os seus backups devem ter um tamanho idêntico aos [desta](https://github.com/HenryLeonheart/Guide_Portuguese/wiki/Tamanho-da-NAND) página; se não tiver o mesmo tamanho, deve apagá-los e fazer novos backups!)**
+26. Apague `emuNAND_original.bin` e `sysNAND_original.bin` do seu cartão SD
+27. Reinsira o cartão SD na 3DS, pressione Start e o botão direito ao mesmo tempo para reiniciar, inicie a 3DS e vá para a RedNAND usando qualquer CFW (se seguiu a parte 3 deste guia, deve fazer issoutlizando o CakesFW a partir do Homebrew Launcher)
+28. Inicie a aplicação de Saúde e Segurança (que agora é o FBI) na RedNAND
+29. Navegue até `TinyFormat.cia` e pressione A para instalar
+30. Pressione o botão Home para sair do FBI e depois abra o TinyFormat usando o ícone do menu principal
+31. Pressione Y para formatar a **RedNAND**
+32. Reinicie e volte à RedNAND e complete a configuração do sistema inicial *sem* vincular um Nintendo Network ID
+33. **Repita os passos 29 até 33, isto não é opcional (por outras palavras, tem de formatar a RedNAND duas vezes com o TinyFormat - se não o fizer, a sua consola pode brickar quando fizer o downgrade)**
+34. Remova qualquer modificação feitas à TWL ou o PlaiSysUpdater poderá dar erro
+35. Inicie a aplicação de Saúde e Segurança (que agora é o FBI)
+36. Navegue até `PlaiSysUpdater.cia` e pressione A para instalar
 
 ##### Secção II - Fazer o Downgrade
 1. Reinicie a consola para a SysNAND e vá ao Homebrew Launcher através do ponto de entrada da sua escolha
