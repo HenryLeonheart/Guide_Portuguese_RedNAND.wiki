@@ -1,12 +1,10 @@
 **Não pode usar o OTP de outra consola ou vai brickar GARANTIDAMENTE.**
 
-O passo final deste guia é instalar o Arm9LoaderHax e configurar o Luma3DS para executar milissegundos após o iniciar da consola. Isto é feito com o SafeA9LHInstaller da AuroraWright.
+O passo final deste guia é instalar o Arm9LoaderHax e configurar o Luma3DS para executar milissegundos após o iniciar da consola. Isto é feito com o SafeA9LHInstaller da [AuroraWright](https://github.com/AuroraWright/).
 
 Isto vai instalar a versão do Arm9LoaderHax do [Delebile](https://github.com/delebile/arm9loaderhax)
 
-Se seguiu uma versão antiga deste guia que não incluia SysNAND atualizada e quer mudar para esta configuração, siga o guia por completo exceto a "Secção II - Instalar o Arm9LoaderHax"
-
-**Se neste momento tem uma SysNAND atualizada com outro CFW que suporte A9LH e quer mudar para o Luma3DS, siga apenas "Trabalho Preparatório".**
+**Se neste momento tem uma SysNAND atualizada + Cakes e quer mudar para o Luma3DS, siga apenas "Trabalho Preparatório".**
 
 Este guia utiliza o modo "SysNAND atualizada", onde copia-se a RedNAND para a SysNAND (para manter os jogos instalados, etc.) e instala o Arm9LoaderHax para ter hax na SysNAND permanente e sem RedNAND.
 
@@ -14,7 +12,7 @@ Também vai ser configurado o Decrypt9 para ser executado no iniciar da consola 
 
 ### Visão geral dos passos
 
-Nesta secção, iremos terminar todo o processo feito até agora: instalar o arm9loaderhax.
+Nesta secção, chegamos ao culminar de todo o processo feito até agora: instalar o arm9loaderhax.
 
 Este é quase o melhor exploit no dispositivo que se pode ter porque é instalável permanentemente nas partições FIRM  da NAND e é executado muito antes do sistema operativo iniciar, permitindo não sóq ue funcione em _todas_ as versões instaladas como também proteger e recuperar de quase todas as situações que poderiam causar um bloqueio da consola numa consola sem o exploit como um menu principal não funcional ou um título não instalado corretamente.
 
@@ -25,7 +23,7 @@ Neste caso vai ser usado o Luma3DS da [AuroraWright](https://github.com/AuroraWr
 
 Assim que o arm9laoderhax é instalado e o Luma3DS é configurado com as definições corretas, irá ser feito um backup do cartão SD e formatá-lo usando o EmuNAND9 para remover qualquer RedNAND obsoleta e recuperar o espaço ocupado pela mesma anteriormente.
 
-Durante este processo, também vão ser configurados alguns programas como: o 
+Durante este processo, também vão ser configurados alguns programas como: 
 
 * **FBI** _(instala CIAs de jogos e aplicações)_
 * **Luma3DS Updater** _(atualiza o CFW facilmente)_
@@ -91,10 +89,9 @@ Durante este processo, também vão ser configurados alguns programas como: o
 1. Reinsira o cartão SD na sua 3DS
 2. Abra o Homebrew Launcher a partir da SysNAND através do ponto acesso da sua escolha
 3. Inicie o SafeA9LHInstaller
-4. "Exploiting arm9" deverá ser quase instantâneo, se ficar bloqueado, reinicie e tente outra vez
-5. Selecione Full Install
-6. O instalador irá agora instalar o Arm9LoaderHax na sua consola (isto é muito rápido)
-7. Pressione o botão Select quando ligar a consola para entrar no menu de configuração do Luma3DS.
+4. Selecione Full Install
+5. O instalador irá agora instalar o Arm9LoaderHax na sua consola (isto é muito rápido)
+6. Pressione o botão Select quando ligar a consola para entrar no menu de configuração do Luma3DS.
 + Se se deparou com um ecrã preto, [siga este guia de resolução de problemas](https://github.com/HenryLeonheart/Guide_Portuguese/wiki/Resolu%C3%A7%C3%A3o-de-Problemas#ts_sys_a9lh).
 + Se iniciar o SafeA9LHInstaller, [siga este guia de resolução de problemas](https://github.com/HenryLeonheart/Guide_Portuguese/wiki/Resolu%C3%A7%C3%A3o-de-Problemas#ts_safe_a9lh).
 
@@ -133,16 +130,21 @@ Durante este processo, também vão ser configurados alguns programas como: o
 ####Secção VI - Finalizar a configuração
 
 1. Reinsira o cartão SD na 3DS
-2. Do menu EmuNAND Manager Options, faça um backup da SysNAND chamado `sysNAND.bin`
+2. A partir do menu "EmuNAND Manager Options", faça um backup da SysNAND chamado `sysNAND.bin`
 3. Pressione Select no menu principal para ejetar o cartão SD e coloque-o no computador
 4. Renomeie `sysNAND.bin` para `sysNAND-A9LHAX.bin` e copie-o para um local seguro no seu computador; este é um backup que já inclui o Arm9LoaderHax **(O seu backup deve ter o tamanho exato que aparece [nesta](https://github.com/HenryLeonheart/Guide_Portuguese/wiki/Tamanho-da-NAND) página; se não for igual, apague o backup e faça um de novo!)**
 5. Apague `sysNAND-A9LHAX.bin` do seu cartão SD
 6. Reinsira o cartão SD na 3DS e pressione Start para reiniciar
-7. Atualize a sua SysNAND para a versão mais recente
+7. Atualize a sua SysNAND para a versão mais recente através das definições do sistema
 8. Abra a aplicação Saúde & Segurança (que agora é o FBI)
-9. Navegue até `hblauncher_loader.cia` e pressione A para instalar
-10. Navegue até `StarUpdater.cia` e pressione A para instalar
-11. Execute o Homebrew Launcher a partir do ícone do menu principal pelo menos uma vez para descarregar o payload
+9. Selecione "SD"
+10. Navegue até `hblauncher_loader.cia` e pressione A para instalar
+11. Navegue até `StarUpdater.cia` e pressione A para instalar
+12. Saia com o botão do menu principal
+13. Execute o Homebrew Launcher a partir do ícone do menu principal pelo menos uma vez para descarregar o payload
+14. Saia do Homebrew Launcher através de pressionar o botão Start e inicie o Star Updater
+15. Selecione "Update unstable Luma3DS" para instalar o commit mais recente do CFW 
+16. Reinicie!
 
 Se tudo correu de acordo com o plano, o Arm9LoaderHax foi instalado na sua consola, a sua RedNAND foi copiada para a sua SysNAND, já não vai precisar da RedNAND, tem um instalador de CIAs e pode executar homebrews através do Homebrew Launcher que esta no seu menu principal. A sua consola agora entra automaticamente no CFW
 
@@ -154,7 +156,7 @@ Pode usar o Star Updater para atualizar o Luma3DS para a versão mais atualizada
 + Pode carregar no Select quando liga a consola para iniciar o menu de configuração do Luma3DS.
 + Pode carregar no Select quando liga a consola para iniciar o Decrypt9, uma ferramenta completa da NAND.
 + Pode carregar no Select quando liga a consola para iniciar o EmuNAND9, uma ferramenta completa para gerir a RedNAND e o cartão SD.
-+ Pode carregar no Select quando liga a consola para iniciar o Uncart, uma ferramenta para converter jogos físicos em ficheiros executáveis.
++ Pode carregar no Select quando liga a consola para iniciar o Uncart, uma ferramenta para [converter jogos físicos em ficheiros executáveis](https://www.reddit.com/r/3dshacks/comments/4hwuhf/).
 + Pode remover os ficheiros extra da raíz do cartão SD que não estejam nesta imagem.
 
 ![SD Card](https://camo.githubusercontent.com/e6e8e2594d153faa5f1d085d31dbbf988faaf392/687474703a2f2f692e696d6775722e636f6d2f4f786a5843314f2e706e67)
