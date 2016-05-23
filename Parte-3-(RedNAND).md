@@ -25,8 +25,6 @@ Neste processo iremos copiar a NAND que contém esta ligação para a sua RedNAN
 De seguida, atualizaremos a RedNAND para a versão mais recente, mas não a SysNAND, pois ainda necessitamos de aceder à mesma para explorar o kernel arm9.
 
 
-
-
 #### O que é necessário
 
 * [slot0x11key96.bin](https://mega.nz/#!IgdFVJiK!TTdhiZ25uxoWlciIySVOynTcHCh8Oyp9JQMzu4opPy4) ([Mirror](https://drive.google.com/file/d/0BzPfvjeuhqoDZzB5dUhtMjlfcnc/view?usp=sharing))
@@ -42,8 +40,8 @@ De seguida, atualizaremos a RedNAND para a versão mais recente, mas não a SysN
 #### Instruções
 
 1. Copie ambos os ficheiros `slot0x11key96.bin` e `slot0x25keyX.bin` para a raíz do cartão SD
-2. Copie os conteúdos do ficheiro zipado CakesFW para a raíz do cartão SD
-3. Copie os ficheiros zipados `firmware.bin` e `firmkey.bin` para a pasta `Cakes` no cartão SD
+2. Copie o ficheiro `Luma3DS.dat`, a pasta `3DS` e a pasta `luma` para a raíz do cartão SD
+3. **Copie o `firmware.bin` do ficheiro zipado do NTR do Luma3DS  para a pasta `/luma/` no cartão SD**
 4. Copie e substitua a pasta `3ds` do ficheiro zipado EmuNAND9 zip para a raíz do cartão SD
 5. Copie a pasta `TinyFormat` do ficheiro zipado TinyFormat para a pasta `/3ds/` no cartão SD
 6. **Faça Backup de todos os ficheiros no cartão SD para o computador, todos os ficheiros serão eliminados no próximo passo**
@@ -56,18 +54,17 @@ De seguida, atualizaremos a RedNAND para a versão mais recente, mas não a SysN
 13. Coloque o cartão SD no computador e copie os ficheiros de volta para o cartão SD
 14. Reinsira o cartão SD na 3DS e pressione Start para reiniciar 
 15. Abra o Homebrew Launcher através do ponto de entrada que preferir
-16. Abra o CakesFW **(Isto pode ter de ser repetido algumas vezes)**
-17. Selecione a opção "Select Patches"
-18. Ative as opções "Enable EmuNAND" e "Disable Signature Checks" e pressione Start para continuar
-19. Selecione "Boot CFW" para entrar na RedNAND (tem de executar o CakesFW a partir do Homebrew Launcher sempre que quiser entrar na RedNAND)
-20. Se iniciar o menu principal, está na RedNAND
-21. Reinicie a consola para ir para a SysNAND e vá de novo ao Homebrew Launcher através do ponto de entrada que preferir (o menuhax irá sempre abrir o Homebrew Launcher a partir da SysNAND)
-22. Abra o TinyFormat
-23. Pressione o botão Y para formatar a sua SysNAND (Não se preocupe, está tudo guardado na RedNAND)
-24. Faça a configuração inicial sem vincular o seu NNID, ele tem de continuar vinculado à RedNAND para evitar problemas
-25. Crie uma pasta chamada "SysNAND" na primeira página do menu principal
-26. Siga a Parte 1 para reinstalar o menuhax na SysNAND dado que a formatação removeu-o
-27. Inicie a RedNAND e mude o tema da RedNAND para desinstalar o menuhax da RedNAND; ele pode causar problemas se não retirar e ter temas diferentes ajuda a distinguir as duas NANDs
-28. **Se vir uma pasta SysNAND, então não está na RedNAND. NÃO ATUALIZE, DESCUBRA O QUE CORREU MAL**
-29. Atualize a sua **RedNAND** para a versão mais atualizada usando as definições de sistema da 3DS (**Quando sair das Definições do sistema / Gestão de Dados, irá voltar à SysNAND peloq ue tenha a certeza de que está na RedNAND antes de atualizar!**)
-30. A 3DS neste momento está configurada, deve abrir o CakesFW a partir do Homebrew Launcher sempre que quiser entrar na RedNAND; No final deste guia, irá iniciar a consola na SysNAND através de CFW por defeito em vez da SysNAND normal
+16. Abra o Luma3DS **(Isto pode ter de ser repetido algumas vezes)**
+17. Ative a opção "Show current NAND in System Settings"
+18. Pressione Start para entrar na RedNAND (deve primeiro executar o Luma3DS a partir do Hmebrew Launcher sempre que quiser entrar na RedNAND)
+19. Se iniciar o menu principal, está na RedNAND
+20. Reinicie a consola para ir para a SysNAND e vá de novo ao Homebrew Launcher através do ponto de entrada que preferir (o menuhax irá sempre abrir o Homebrew Launcher a partir da SysNAND)
+21. Abra o TinyFormat
+22. Pressione o botão Y para formatar a sua SysNAND (Não se preocupe, está tudo guardado na RedNAND)
+23. Faça a configuração inicial sem vincular o seu NNID, ele tem de continuar vinculado à RedNAND para evitar problemas
+24. Reinstale o menuhax na SysNAND dado que a formatação removeu-o
+25. Inicie a RedNAND
+26. Abra as definições de sistema 
+27. **Se não viu "Emu" na frente do número da versão do firmware, então não está na RedNAND, NÃO ATUALIZE, DESCUBRA O QUE ACONTECEU DE ERRADO**
+28. Atualize a sua **RedNAND** para a versão mais atualizada usando as definições de sistema da 3DS (**Quando sair das Definições do sistema / Gestão de Dados, irá voltar à SysNAND peloq ue tenha a certeza de que está na RedNAND antes de atualizar!**)
+29. A 3DS neste momento está configurada, deve abrir o CakesFW a partir do Homebrew Launcher sempre que quiser entrar na RedNAND; No final deste guia, irá iniciar a consola na SysNAND através de CFW por defeito em vez da SysNAND normal
