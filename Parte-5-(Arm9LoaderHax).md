@@ -45,7 +45,7 @@ Durante este processo, também vão ser configurados alguns programas como: o
 + Versão mais recente do [EmuNAND9](https://github.com/d0k3/EmuNAND9/releases)
 + Versão mais recente do [SafeA9LHInstaller](https://github.com/AuroraWright/SafeA9LHInstaller/releases)
 + Versão mais recente do [Uncart para o arm9loaderhax](https://github.com/AuroraWright/uncart/releases) 
-+ Versão mais recente do [Luma3DS Updater](3ds.intherack.com/files/lumaupdate_1.2.0.cia)
++ Versão mais recente do [Star Updater](https://github.com/astronautlevel2/StarUpdater/releases)
 +New 3DS:
 + [Firmware.bin](https://mega.nz/#!p0tTDJIQ!aikEtlvB8cjq-aJG9jC6GKx4uvlwN6oI9X2m1OY_ylE) ([mirror](https://drive.google.com/file/d/0BzPfvjeuhqoDM016eHZBQV95anc/view?usp=sharing)) zipado para o NTR da New 3DS   
 + O payload 11.0.0 para o Homebrew Launcher da sua região:
@@ -72,7 +72,7 @@ Durante este processo, também vão ser configurados alguns programas como: o
 6. Copie e substitua a pasta `3ds` do zip do SafeA9LHInstaller para a raíz do cartão SD
 7. Copie o `SafeA9LHInstaller.dat` do zip do SafeA9LHInstaller para a raíz do cartão SD
 8. Copie o `hblauncher_loader.cia` do zip do `hblauncher_loader` para a raíz do cartão SD
-9. Copie o `lumaupdate_1.2.0.cia` para a raíz do cartão SD
+9. Copie o `StarUpdater.cia` para a raíz do cartão SD
 10. Copie o `arm9loaderhax.bin` e a pasta `luma` do zip do Luma3DS para a raíz do cartão SD
 11. Copie o `Decrypt9WIP.bin`da pasta Decrypt9WIP para a pasta `/luma/payloads/` no seu cartão SD
 12. Dentro da pasta `/luma/payloads`, renomeie o `Decrypt9WIP.bin` para `start_Decrypt9WIP.bin`
@@ -141,12 +141,12 @@ Durante este processo, também vão ser configurados alguns programas como: o
 7. Atualize a sua SysNAND para a versão mais recente
 8. Abra a aplicação Saúde & Segurança (que agora é o FBI)
 9. Navegue até `hblauncher_loader.cia` e pressione A para instalar
-10. Navegue até `lumaupdate_1.1.2.cia` e pressione A para instalar
+10. Navegue até `StarUpdater.cia` e pressione A para instalar
 11. Execute o Homebrew Launcher a partir do ícone do menu principal pelo menos uma vez para descarregar o payload
 
 Se tudo correu de acordo com o plano, o Arm9LoaderHax foi instalado na sua consola, a sua RedNAND foi copiada para a sua SysNAND, já não vai precisar da RedNAND, tem um instalador de CIAs e pode executar homebrews através do Homebrew Launcher que esta no seu menu principal. A sua consola agora entra automaticamente no CFW
 
-Pode usar o Luma3DS Updater para atualizar o Luma3DS para a versão mais atualizada bastando para isso abrir e pressionar o botão A _(isto não é o mesmo que uma atualização do sistema; só descarrega e extrai os novos ficheiros do Luma3DS)_
+Pode usar o Star Updater para atualizar o Luma3DS para a versão mais atualizada bastando para isso abrir e pressionar o botão A _(isto não é o mesmo que uma atualização do sistema; só descarrega e extrai os novos ficheiros do Luma3DS)_
 
 
 + Já não poderá iniciar a consola sem o cartão SD. É normal.
