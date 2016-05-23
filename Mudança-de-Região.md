@@ -4,7 +4,7 @@ Esta é uma secção complementar do guia para mudar de região numa SysNAND com
 
 **É ACONSELHÁVEL ter backups funcionais da NAND (como por exemplo `sysNAND-A9LHAX.bin`) no caso de algo errado acontecer.**
 
-_Para a eShop está funcional, TEM de apagar a [sua conta da eShop](https://www.nintendo.pt/Assistencia/Nintendo-3DS-e-Nintendo-2DS/Utiliza-ccedil-atilde-o/Nintendo-eShop/Apagar-a-conta-na-Nintendo-eShop/Apagar-a-conta-na-Nintendo-eShop-241407.html) e depois formatar o sistema assim que tiver terminado todos os passos. Vai perder todos os dados como jogos, DLC, temas e saves (a não ser que os guarde com algo como [JK Save Manager](https://gbatemp.net/threads/release-jks-savemanager-homebrew-cia-save-manager.413143/))_
+_Para a eShop estAR funcional (Apenas para a Old 3DS/2DS, as New 3DS não conseguem aceder a eShop depois de mudar a região), TEM de apagar a [sua conta da eShop](https://www.nintendo.pt/Assistencia/Nintendo-3DS-e-Nintendo-2DS/Utiliza-ccedil-atilde-o/Nintendo-eShop/Apagar-a-conta-na-Nintendo-eShop/Apagar-a-conta-na-Nintendo-eShop-241407.html) e depois formatar o sistema assim que tiver terminado todos os passos. Vai perder todos os dados como jogos, DLC, temas e saves (a não ser que os guarde com algo como [JK Save Manager](https://gbatemp.net/threads/release-jks-savemanager-homebrew-cia-save-manager.413143/))_
 
 **Mudar de região é quase desnecessário dado que o Luma3DS agora permite instalações sem bloqueio regional e [emulação regional por título](https://github.com/AuroraWright/Luma3DS/wiki/Options-and-usage).**
 
@@ -84,5 +84,4 @@ Pode atualizar a sua consola agora para a versão mais recente no seu CFW SysNAN
 
 Se tiver algum erro estranho (especialmente se relacionado com o Super Smash Bros ou Monster Hunter 4 se estiver numa Old 3DS), faça um backup da SysNAND, depois faça backup do cartão SD e tente fazer uma formatação do sistema.
 
-
-_Para a eShop está funcional, TEM de apagar a [sua conta da eShop](https://www.nintendo.pt/Assistencia/Nintendo-3DS-e-Nintendo-2DS/Utiliza-ccedil-atilde-o/Nintendo-eShop/Apagar-a-conta-na-Nintendo-eShop/Apagar-a-conta-na-Nintendo-eShop-241407.html) e depois formatar o sistema assim que tiver terminado todos os passos. Vai perder todos os dados como jogos, DLC, temas e saves (a não ser que os guarde com algo como [JK Save Manager](https://gbatemp.net/threads/release-jks-savemanager-homebrew-cia-save-manager.413143/))_
+_Para a eShop estAR funcional (Apenas para a Old 3DS/2DS, as New 3DS não conseguem aceder a eShop depois de mudar a região), TEM de apagar a [sua conta da eShop](https://www.nintendo.pt/Assistencia/Nintendo-3DS-e-Nintendo-2DS/Utiliza-ccedil-atilde-o/Nintendo-eShop/Apagar-a-conta-na-Nintendo-eShop/Apagar-a-conta-na-Nintendo-eShop-241407.html) e depois formatar o sistema assim que tiver terminado todos os passos. Vai perder todos os dados como jogos, DLC, temas e saves (a não ser que os guarde com algo como [JK Save Manager](https://gbatemp.net/threads/release-jks-savemanager-homebrew-cia-save-manager.413143/))_
