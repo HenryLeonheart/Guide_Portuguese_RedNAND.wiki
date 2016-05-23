@@ -16,10 +16,13 @@
 + s_99 por apoio emocional
 + dark_samus por ser incrível
 + Urbanshadow por ajudar a reparar o script de Python do Plailect
++ Austronautlevel2 for Star Updater
 + Mrrraou por ajudar com o suporte
 + Raugo pelo autofirm
++ Reboot.ms pela versão modificado do autofirm
 + felipejfc pelo compilador web do a9lhax
 + AuroraWright peloSafeA9LHInstaller
-+ d0k3 pelo OTPHelper, Decrypt9WIP e EmuNAND9
++ d0k3 pelo OTPHelper, Decrypt9WIP, GodMode9 e EmuNAND9
++ elSeledonio pela dica sobre a eShop em consolas com regiões modificadas
 + todos do [#Cakey no Freenode](http://webchat.freenode.net/?channels=%23Cakey) por serem fantásticos
 + Henryleonheart e asaver por terem traduzido este guia para PT-PT
