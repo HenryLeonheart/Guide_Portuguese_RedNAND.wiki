@@ -1,22 +1,16 @@
-Esta é uma secção complementar do guia para mudar de região numa SysNAND com arm9loaderhax. Isto pode ser feito com a instalação de CIAs para injetar o ficheiro SecureInfo_A da região pretendida. Esta secção assume que já tenham CFW SysNAND; Se não tiverem, sigam  [esta](https://github.com/HenryLeonheart/Guide_Portuguese/wiki/Part-5-%28arm9loaderhax%29) secção primeiro.
+Esta é uma secção complementar do guia para mudar de região numa SysNAND com arm9loaderhax. Isto pode ser feito com a instalação de CIAs para injetar o ficheiro SecureInfo_A da região pretendida.
 
-**É NECESSÁRIO ter completado a parte 5 e instalado o Arm9loaderhax ou vai BRICKAR.**
+**É NECESSÁRIO ter completado a parte 5 e instalado o Arm9loaderhax ou vai BLOQUEAR A CONSOLA.**
 
 **É ACONSELHÁVEL ter backups funcionais da NAND (como por exemplo `sysNAND-A9LHAX.bin`) no caso de algo errado acontecer.**
 
-A e-shop não funciona desta maneira para quem mudar de região. Quando um método que permita que a e-shop funcione apareça, esta secção irá ser atualizada.
+_Para a eShop está funcional, TEM de apagar a [sua conta da eShop](https://www.nintendo.pt/Assistencia/Nintendo-3DS-e-Nintendo-2DS/Utiliza-ccedil-atilde-o/Nintendo-eShop/Apagar-a-conta-na-Nintendo-eShop/Apagar-a-conta-na-Nintendo-eShop-241407.html) e depois formatar o sistema assim que tiver terminado todos os passos. Vai perder todos os dados como jogos, DLC, temas e saves (a não ser que os guarde com algo como [JK Save Manager](https://gbatemp.net/threads/release-jks-savemanager-homebrew-cia-save-manager.413143/))_
 
-Note que a mudança de regiões é experimental e pode fazer com que vários coisas deixem de funcionar.
-
-Mudar de região é quase desnecessário dado que o Luma3DS agora permite instalações livres de regiões.
+**Mudar de região é quase desnecessário dado que o Luma3DS agora permite instalações sem bloqueio regional e [emulação regional por título](https://github.com/AuroraWright/Luma3DS/wiki/Options-and-usage).**
 
 
 #### O que é necessário
 
-* Um editor hexidecimal:
-    - Windows: [HxD](https://mh-nexus.de/en/hxd/)
-    - Mac: [Hex Fiend](http://ridiculousfish.com/hexfiend/)
-    - Linux: [Bless](http://home.gna.org/bless/index.html)
 * Versão mais recente do [sysUpdater](https://github.com/profi200/sysUpdater/releases)
 * Versão mais recente do [FBI](https://github.com/Steveice10/FBI/releases)
 * Versão mais recente do [GodMode9](https://github.com/d0k3/GodMode9/releases)
@@ -34,6 +28,8 @@ Mudar de região é quase desnecessário dado que o Luma3DS agora permite instal
 
 #### Instruções
 
+Algumas consola têm um ficheiro `SecureInfo_B` em vez de `SecureInfo_A`; Isto não causa qualquer problema e deve usar o `SecureInfo_B` nos passos relevantes
+
 1. Copie o `GodMode9.bin` da zip do GodMode9 para a pasta `/luma/payloads` no cartão SD
 2. Renomeie `GodMode9.bin` na pasta `/luma/payloads` para `up_GodMode9.bin`
 3. Copie o `sysUpdater.cia` do zip do sysUpdater para a raíz do cartão SD
@@ -46,34 +42,35 @@ Mudar de região é quase desnecessário dado que o Luma3DS agora permite instal
 10. Pressione Y para fazer downgrade para a região que pretende mudar
 11. Se tiver algum erro antes da instalação, desligue a consola ao carregar no botão de energia e tente novamente (isto pode levar algumas tentativas até funcionar)
 12. Se o programa deixar de responder na frase "Rebooting in 10 seconds" por mais de 10 segundos, pode desligar a consola no botão de energia
-13. Inicie o Decrypt9 ao pressionar Start quando a consola ligar
-14. Vá a "SysNAND Options" e depois "File Dump..."
-15. Escolha "Dump SecureInfo_A" para `SecureInfo_A`
-16. Pressione Select no menu principal para ejetar o cartão SD
-17. Coloque o cartão SD no seu computador e renomeie `SecureInfo_A` para `SecureInfo_C` e copie o ficheiro para uma pasta segura no seu computador
-18. Apague `SecureInfo_C` da raíz do seu cartão SD
-19. Abra `SecureInfo_C` no seu computador usando o editor hexadecimal
-20. Vá ao inicio da linha 00000100 e mude o primeiro par de números para um dos seguintes pares que correspondem à *região que pretende mudar*:
+13. Inicie o GodMode9 através do arm9loaderhax pressionando o botão para Cima
+**(Tenha MUITO cuidado com esta ferramenta, ela pode bloquear a sua consola se a manusear incorretamente, mesmo com o arm9loaderhax instalado!)**
+14. Navegue para `SYSNAND CTRNAND` -> `rw` -> `sys`
+15. Pressione Y no ficheiro `SecureInfo_A` para copiá-lo
+16. Pressione Y +ara colar uma cópia do `SecureInfo_A`
+17. Selecione "Copy path(s)"
+18. Pressione A para desbloquear a escrita na SysNAND e 
+19. Use o D-Pad para renomear o ficheiro  para `SecureInfo_C`, pressionando A quando estiver pronto (substitua qualquer `SecureInfo_A` existente)
+20. Faça scroll até o `SecureInfo_C` que acabou de colar
+21. Pressione A no `SecureInfo_C` e selecione "Show in Hexeditor"
+22. Pressione A para continuar
+23. Pressione A para entrar no modo de edição
+24. Vá ao início da linha 00000100 e pressione A
+25. Mantenha carregado o botão A enquanto pressiona para Cima ou para Baixo no D-Pad para editar o número
+26. Vá ao inicio da linha 00000100 e mude o primeiro par de números para um dos seguintes pares que correspondem à *região que pretende mudar*:
     - "00" : JPN
     - "01" : USA
     - "02" : EUR
-21. Guarde o ficheiro e copie o ficheiro editado `SecureInfo_C` para a raíz do cartão SD
-22. Reinsira o cartão SD na sua 3DS e pressione Start para reiniciar, carregando no botão para cima para iniciar o GodMode9  
-**(Tenha MUITO cuidado com esta ferramenta, ela pode bloquear a sua consola se a manusear incorretamente, mesmo com o arm9loaderhax instalado!)**
-23. Navegue para `SDCARD`
-24. Pressione Y no ficheiro `SecureInfo_C` para copiá-lo
-25. Pressione B para voltar ao menu principal
-26. Navegue para `SYSNAND CTRNAND` -> `rw` -> `sys`
-27. Pressione Y na pasta para colar `SecureInfo_C` e substituir o `SecureInfo_C` existente se algum existir
-28. Pressione Start para reiniciar
-29. Inicie o FBI que foi instalado via CIA
-30. Navegue para o menu "Titles"
+27. Pressione B para sair do modo de edição e pressione B novamente para voltar ao diretório
+28. Deve ver um `SecureInfo_A` e um `SecureInfo_C` se tudo tiver sido feito corretamente (`SecureInfo_C` é usado em vez do `SecureInfo_A` quando usa o Luma3DS se detetar o ficheiro quando a consola inicia)
+29. Pressione Start para reiniciar
+30. Inicie o FBI que foi instalado via CIA
+31. Navegue para o menu "Titles"
 
 Faça scroll passado os títulos verdes até ver os títulos a vermelho. Estes são os títulos do sistema instalados na mem´roia flash do seu dispositivo, não no cartão SD. Para muitos, mas não todos, estes títulos do sistema a vermelho vão ter um "Código" no ecrã superior.
 
 **Qualquer título de sistema vermelho que não tenha um código associado, ou tem o código "CTR-P-CTAP" deve ser ignorado nas seguintes instruções!**
 
-Veja a seguinte lista e determine que letra corresponde à região associada ao seu dispositivo antes de mudar de região. 
+Veja a seguinte lista e determine que letra corresponde à região associada ao seu dispositivo ANTERIOR à mudança de região.
 
 + "E" : USA
 + "J" : JPN
@@ -86,3 +83,6 @@ Use o menu de títulos do FBI para apagar qualquer título em que o código *ter
 Pode atualizar a sua consola agora para a versão mais recente no seu CFW SysNAND
 
 Se tiver algum erro estranho (especialmente se relacionado com o Super Smash Bros ou Monster Hunter 4 se estiver numa Old 3DS), faça um backup da SysNAND, depois faça backup do cartão SD e tente fazer uma formatação do sistema.
+
+
+_Para a eShop está funcional, TEM de apagar a [sua conta da eShop](https://www.nintendo.pt/Assistencia/Nintendo-3DS-e-Nintendo-2DS/Utiliza-ccedil-atilde-o/Nintendo-eShop/Apagar-a-conta-na-Nintendo-eShop/Apagar-a-conta-na-Nintendo-eShop-241407.html) e depois formatar o sistema assim que tiver terminado todos os passos. Vai perder todos os dados como jogos, DLC, temas e saves (a não ser que os guarde com algo como [JK Save Manager](https://gbatemp.net/threads/release-jks-savemanager-homebrew-cia-save-manager.413143/))_
