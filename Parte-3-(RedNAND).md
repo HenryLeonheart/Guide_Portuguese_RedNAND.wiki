@@ -31,7 +31,7 @@ De seguida, atualizaremos a RedNAND para a versão mais recente, mas não a SysN
 * [slot0x25keyX.bin](https://mega.nz/#!BoFyzbzT!95N9tJXAi8BfPUzlbwuZC8r8S6Sq6oy-UfuAZz3LhHo) ([Mirror](https://drive.google.com/file/d/0BzPfvjeuhqoDZ1VNUHpQd2owUlE/view?usp=sharing))
 * Versão mais recente do [EmuNAND9](https://github.com/d0k3/EmuNAND9/releases)
 * Versão mais recente do [TinyFormat](https://github.com/javimadgit/TinyFormat/releases)
-* Versão mais recente do [Luma3DS](https://github.com/AuroraWright/Luma3DS/releases) (the .zip file)
+* Versão mais recente do [Luma3DS](https://github.com/AuroraWright/Luma3DS/releases) (o ficheiro .7z que não diz dev)
 * *New 3DS:*
    + Ficheiro zipado [firmware bin](https://mega.nz/#!p0tTDJIQ!aikEtlvB8cjq-aJG9jC6GKx4uvlwN6oI9X2m1OY_ylE) ([mirror](https://drive.google.com/file/d/0BzPfvjeuhqoDM016eHZBQV95anc/view?usp=sharing)) do NTR para o Luma3DS
 * *Old 3DS:*
