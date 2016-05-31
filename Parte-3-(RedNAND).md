@@ -66,5 +66,5 @@ De seguida, atualizaremos a RedNAND para a versão mais recente, mas não a SysN
 25. Inicie a RedNAND
 26. Abra as definições de sistema 
 27. **Se não viu "Emu" na frente do número da versão do firmware, então não está na RedNAND, NÃO ATUALIZE, DESCUBRA O QUE ACONTECEU DE ERRADO**
-28. Atualize a sua **RedNAND** para a versão mais atualizada usando as definições de sistema da 3DS (**Quando sair das Definições do sistema / Gestão de Dados, irá voltar à SysNAND peloq ue tenha a certeza de que está na RedNAND antes de atualizar!**)
-29. A 3DS neste momento está configurada, deve abrir o CakesFW a partir do Homebrew Launcher sempre que quiser entrar na RedNAND; No final deste guia, irá iniciar a consola na SysNAND através de CFW por defeito em vez da SysNAND normal
+28. Atualize a sua **RedNAND** para a versão mais atualizada usando as definições de sistema da 3DS (**Quando sair das Definições do sistema / Gestão de Dados, irá voltar à SysNAND pelo que tenha a certeza de que está na RedNAND antes de atualizar!**)
+29. A 3DS neste momento está configurada, deve abrir o Luma3DS a partir do Homebrew Launcher sempre que quiser entrar na RedNAND; No final deste guia, irá iniciar a consola na SysNAND através de CFW por defeito em vez da SysNAND normal
