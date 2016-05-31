@@ -14,7 +14,7 @@
   **A:** Não. O Arm9LoaderHax é um método superior de iniciar o hax que funciona no inicio do sistema e permite coisas como firmware personalizado verdadeiro.
 
 + <a name="faq_need" />**Q:** *O que é que é preciso para seguir este guia?*    
-  **A:** Este guia pode ser feito sem qualquer custo com software gratuito e **(se estiver no 10.6.0 ou 10.7.0)** um jogo compatível como por exemplo **([Ocarina of Time 3D](http://www.nintendo.com/games/detail/the-legend-of-zelda-ocarina-of-time-3d-3ds) + um [PowerSaves Pro](http://www.amazon.com/dp/B00IVJ1M7M/) ou uma 3DS já hackeada)** OU **([Cubic Ninja](http://www.amazon.com/dp/B004SG211I) (funciona sem qualquer extra))**    
+  **A:** Este guia pode ser feito sem qualquer custo com software gratuito e **(se estiver no 10.6.0 ou 10.7.0)** um jogo compatível**    
     *Nota: Se está a usar um jogo para hacks, vai precisar de entrar no Homebrew Launcher através desse jogo em vez do Menuhax ou Browserhax se estiver na versão 10.6.0/10.7.0. Após terminar o downgrade para 9.2.0 inicial, já não irás necessitar do jogo para completar o resto do guia.*
 
 + <a name="faq_risky" />**Q:** *Quão arriscado é hackear a minha consola?*    
