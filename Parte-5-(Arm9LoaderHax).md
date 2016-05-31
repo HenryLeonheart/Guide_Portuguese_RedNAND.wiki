@@ -26,9 +26,9 @@ Assim que o arm9laoderhax é instalado e o Luma3DS é configurado com as defini�
 Durante este processo, também vão ser configurados alguns programas como: 
 
 * **FBI** _(instala CIAs de jogos e aplicações)_
-* **Luma3DS Updater** _(atualiza o CFW facilmente)_
+* **Star Updater** _(atualiza o CFW facilmente)_
 * **Uncart** _(converte jogos de cartucho físicos em ficheiros digitais CIA)_
-* **Decrypt9** _(permite restaurar as NANDs e outros antes do arranque do SO e permite recuperar de bloqueios da consola)_
+* **Hourglass9** _(permite restaurar as NANDs e outros antes do arranque do SO e permite recuperar de bloqueios da consola)_
 * **EmuNAND9** _(gere instalações de RedNANDs entre outras funcionalidades)._
 
 
@@ -39,7 +39,7 @@ Durante este processo, também vão ser configurados alguns programas como:
 + [slotkey_input.zip](https://mega.nz/#!R0VQGDLJ!LIUoz_ErqmbXpOO2cBsmyG6KGCgBdR5xjOg7EPci5Ao) ([mirror](https://drive.google.com/file/d/0BzPfvjeuhqoDN0ZaTjFfQkpNc3M/view?pref=2&pli=1))
 + Versão mais recente do [hblauncher_loader](https://github.com/yellows8/hblauncher_loader/releases)
 + Versão mais recente do [Luma3DS](https://github.com/AuroraWright/Luma3DS/releases)
-+ Versão mais recente do [Decrypt9WIP](https://github.com/d0k3/Decrypt9WIP/releases)
++ Versão mais recente do [Hourglass9](https://github.com/d0k3/Hourglass9/releases)
 + Versão mais recente do [EmuNAND9](https://github.com/d0k3/EmuNAND9/releases)
 + Versão mais recente do [SafeA9LHInstaller](https://github.com/AuroraWright/SafeA9LHInstaller/releases)
 + Versão mais recente do [Uncart para o arm9loaderhax](https://github.com/AuroraWright/uncart/releases) 
@@ -72,8 +72,8 @@ Durante este processo, também vão ser configurados alguns programas como:
 8. Copie o `hblauncher_loader.cia` do zip do `hblauncher_loader` para a raíz do cartão SD
 9. Copie o `StarUpdater.cia` para a raíz do cartão SD
 10. Copie o `arm9loaderhax.bin` e a pasta `luma` do zip do Luma3DS para a raíz do cartão SD
-11. Copie o `Decrypt9WIP.bin`da pasta Decrypt9WIP para a pasta `/luma/payloads/` no seu cartão SD
-12. Dentro da pasta `/luma/payloads`, renomeie o `Decrypt9WIP.bin` para `start_Decrypt9WIP.bin`
+11. Copie o `Hourglass9.bin`do ficheiro zip Hourglass9 para a pasta `/luma/payloads/` no seu cartão SD
+12. Dentro da pasta `/luma/payloads`, renomeie o `Decrypt9WIP.bin` para `start_Hg9.bin`
 13. Copie e substitua a pasta `3DS` do zip do EmuNAND9 para a raíz do cartão SD
 14. Copie o `EmuNAND9.bin` do zip do EmuNAND9 para a pasta `/luma/payloads/` no cartão SD
 15. Dentro da pasta `/luma/payloads`, renomeie o `EmuNAND9.bin` para `y_EmuNAND9.bin`
@@ -108,11 +108,10 @@ Durante este processo, também vão ser configurados alguns programas como:
 
 ####Secção IV - Copiar os dados da RedNAND para a SysNAND
 
-1. Reinicie e abra o Decrypt9 a paritr do arm9loaderhax pressionando Start quando a consola está a iniciar
-2. Vá a "SysNAND Options"
-3. Vá a "SysNAND Backup/Restore..."
-4. Selecione "NAND Restore **(keep a9lh)**"
-5. Confirme e restaure o `emuNAND_original.bin`
+1. Reinicie e abra o Hourglass9 a paritr do arm9loaderhax pressionando Start quando a consola está a iniciar
+2. Vá a "SysNAND Backup/Restore..."
+3. Selecione "SysNAND Restore"
+4. Confirme e restaure o `emuNAND_original.bin`
 
 ####Secção V - Remover a RedNAND do cartão SD
 
@@ -154,7 +153,7 @@ Pode usar o Star Updater para atualizar o Luma3DS para a versão mais atualizada
 + Já não poderá iniciar a consola sem o cartão SD. É normal.
 + Agora irá sempre iniciar a consola na SysNAND por defeito.
 + Pode carregar no Select quando liga a consola para iniciar o menu de configuração do Luma3DS.
-+ Pode carregar no Select quando liga a consola para iniciar o Decrypt9, uma ferramenta completa da NAND.
++ Pode carregar no Select quando liga a consola para iniciar o Hourglass9, uma ferramenta completa da NAND.
 + Pode carregar no Select quando liga a consola para iniciar o EmuNAND9, uma ferramenta completa para gerir a RedNAND e o cartão SD.
 + Pode carregar no Select quando liga a consola para iniciar o Uncart, uma ferramenta para [converter jogos físicos em ficheiros executáveis](https://www.reddit.com/r/3dshacks/comments/4hwuhf/).
 + Pode remover os ficheiros extra da raíz do cartão SD que não estejam nesta imagem.
