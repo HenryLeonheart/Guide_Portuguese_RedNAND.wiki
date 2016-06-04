@@ -6,7 +6,7 @@ Se se encontra entre as versões 9.9.0 e 10.5.0, deve seguir este guia tal como 
 
 Se se encontra entre as versões 10.6.0 e 11.0.0 ou tem uma versão do browser (o último número do firmware como por exemplo 11.0.0**-33**) mais baixo que **-20**, tem de usar as seguintes instruções para pontos de acesso alternativos em vez da parte 1
 
-+ [freakyhax](https://plutooo.github.io/freakyhax/) **(requer o jogo FreakyForms Deluxe)**
++ [freakyhax](https://plutooo.github.io/freakyhax/) **(requer o jogo Freakyforms Deluxe)**
 + [ninjhax](http://smealum.github.io/ninjhax2/) **(está temporariamente não funcional na versão 11.0.0; espere por uma atualização; isto não se aplica aos utilizares com hardmod)**
 + [oot3dhax](https://github.com/yellows8/oot3dhax) (requer uo jogo Ocarina of Time 3D e ou um Powersaves ou outra 3DS que já tenha o Homebrew Launcher) **(está temporariamente não funcional na versão 11.0.0; espere por uma atualização; isto não se aplica aos utilizares com hardmod)**
 + [supermysterychunkhax](https://smd.salthax.org/) (requer o jogo Pokémon Super Mystery Dungeon e outra 3DS que tenha o Homebrew Launcher)
