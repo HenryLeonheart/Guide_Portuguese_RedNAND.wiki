@@ -58,8 +58,6 @@ Ao arrancar a versão 2.1.0, utilizamos um exploit arm9 kernel baseado no browse
 
 #### Instruções
 
-Se a sua RedNAND/EmuNAND tiver sido atualizada para a versão 11.0.0 ou mais alto, precisa do ficheiro `firmware.bin` do NTR da parte 5 na pasta `/luma/` ou restaure a sua EmuNAND a partir de um backup mais antigo para conseguir fazer downgrade. Isto porque o FIRM do firmware 11.0.0 corrigiu a maneira de fazer downgrade.
-
 ##### Secção I - Trabalho Preparatório
 
 1. **Agora é uma boa altura para usar um [gestor de saves]([save manager](https://github.com/meladroit/svdt/releases)) para fazer backup de quaisquer saves importantes (siga os passos 10 - 18 e depois instale o CIA do [hblauncher_loader](https://github.com/yellows8/hblauncher_loader/releases))**
@@ -83,21 +81,21 @@ Se a sua RedNAND/EmuNAND tiver sido atualizada para a versão 11.0.0 ou mais alt
 19. Abra o OTPHelper
 20. Vá a "NAND Backup & Restore"
 21. Faça backup da EmuNAND para o ficheiro `emuNAND_original.bin` **(Pode usar o botão para Cima / Baixo e Esquerda / Direita para mudar o nome)**
-22. Vá às opções da SysNAND no menu principal
-23. Faça backup da SysNAND para o ficheiro `sysNAND_original.bin`
-24. Pressione Select no menu principal para ejetar o cartão SD
-25. Coloque o cartão SD no computador, copie `sysNAND_original.bin` e `emuNAND_original.bin` para um local seguro no seu computador, vai precisar dos ficheiros mais tarde **(Os seus backups devem ter um tamanho idêntico aos [desta](https://github.com/HenryLeonheart/Guide_Portuguese/wiki/Tamanho-da-NAND) página; se não tiver o mesmo tamanho, deve apagá-los e fazer novos backups!)**
-26. Apague `emuNAND_original.bin` e `sysNAND_original.bin` do seu cartão SD
+22. Faça backup da SysNAND para o ficheiro `sysNAND_original.bin`
+23. Pressione Select no menu principal para ejetar o cartão SD
+24. Coloque o cartão SD no computador, copie `sysNAND_original.bin`, `emuNAND_original.bin`, `sysNAND_original.sha` e `emuNAND_original.sha` para um local seguro no seu computador, vai precisar dos ficheiros mais tarde **(Os seus backups devem ter um tamanho idêntico aos [desta](https://github.com/HenryLeonheart/Guide_Portuguese/wiki/Tamanho-da-NAND) página; se não tiver o mesmo tamanho, deve apagá-los e fazer novos backups!)**
+25. Apague `emuNAND_original.bin` do seu cartão SD
+26. Se tiver um cartão SD pequeno e estiver com falta de espaço apague `sysNAND_original.bin` também.
 27. Reinsira o cartão SD na 3DS, pressione Start e o botão direito ao mesmo tempo para reiniciar, inicie a 3DS e vá para a RedNAND usando qualquer CFW (se seguiu a parte 3 deste guia, deve fazer issoutlizando o CakesFW a partir do Homebrew Launcher)
 28. Inicie a aplicação de Saúde e Segurança (que agora é o FBI) na RedNAND
 29. Navegue até `TinyFormat.cia` e pressione A para instalar
 30. Pressione o botão Home para sair do FBI e depois abra o TinyFormat usando o ícone do menu principal
 31. Pressione Y para formatar a **RedNAND**
 32. Reinicie e volte à RedNAND e complete a configuração do sistema inicial *sem* vincular um Nintendo Network ID
-33. **Repita os passos 29 até 33, isto não é opcional (por outras palavras, tem de formatar a RedNAND duas vezes com o TinyFormat - se não o fizer, a sua consola pode brickar quando fizer o downgrade)**
-34. Remova qualquer modificação feitas à TWL ou o PlaiSysUpdater poderá dar erro
-35. Inicie a aplicação de Saúde e Segurança (que agora é o FBI)
-36. Navegue até `PlaiSysUpdater.cia` e pressione A para instalar
+34. **Repita os passos 29 até 33, isto não é opcional (por outras palavras, tem de formatar a RedNAND duas vezes com o TinyFormat - se não o fizer, a sua consola pode brickar quando fizer o downgrade)**
+35. Remova qualquer modificação feitas à TWL ou o PlaiSysUpdater poderá dar erro
+36. Inicie a aplicação de Saúde e Segurança (que agora é o FBI)
+37. Navegue até `PlaiSysUpdater.cia` e pressione A para instalar
 
 ##### Secção II - Fazer o Downgrade
 1. Reinicie a consola para a SysNAND e vá ao Homebrew Launcher através do ponto de entrada da sua escolha
@@ -110,6 +108,7 @@ Se a sua RedNAND/EmuNAND tiver sido atualizada para a versão 11.0.0 ou mais alt
 8. Reinsira o cartão SD na 3DS, pressione Start e o botão direito ao mesmo tempo para reiniciar e inicie a RedNAND usando um CFW qualquer
 9. Abra o PlaiSysUpdater **na RedNAND**
 10. Pressione X para fazer downgrade da RedNAND para 2.1.0
+⋅⋅*Se se deparar com um erro no downgrade relacionado com NFIRM, certifique-se de que leu toda a informação em "Visão geral dos passos" e efetuado todas as instruções relevantes.   
 11. Se se deparar com um erro durante algum ponto do downgrade, restaura o backup da RedNAND `emuNAND_formatted.bin` usando o OTPHelper através do Homebrew Menu na SysNAND. Depois disso, pode tentar novamente fazer o downgrade na RedNAND, restaurando a partir do backup sempre que algo falhar até funcionar corretamente. *Este processo de downgrade pode levar várias tentativas até funcionar em algumas situações, continue a tentar até funcionar*     
 12. **A RedNAND irá ficar brickada pelo downgrade na New 3DS (não na Old 3DS), mas também não vai poder entrar nela de qualquer das maneiras pois nenhum CFW permite iniciar a RedNAND na versão 2.1.0 (um ecrã preto irá aparecer quando iniciar um CFW, o que é normal)**
 13. Reinicie para a SysNAND e va ao Homebrew Launcher através do ponto de entrada da sua escolha
@@ -120,21 +119,4 @@ Se a sua RedNAND/EmuNAND tiver sido atualizada para a versão 11.0.0 ou mais alt
 17. Reinicie
 18. Se tiver um ecrã preto, ligue a 3DS sem o cartão SD e reinsira quando vir o menu principal. Se isto falhar, siga este guia de [resolução de problemas](https://github.com/HenryLeonheart/Guide_Portuguese/wiki/Resolu%C3%A7%C3%A3o-de-Problemas#ts_sys_down)
 
-##### Secção III - Obter o OTP
-
-*(Na 2DS quando no firmware 2.1.0, o ecrã fica esticado, o que é normal)*
-
-1. Vá a `http://dukesrg.github.io/2xrsa.html?arm11.bin` na sua 3DS
-2. O OTPHelper irá iniciar, selecione a opção "Dump otp.bin (0x100)"
-3. Pressione Select no menu principal para ejetar o cartão SD
-4. Coloque o cartão SD no seu computador e copie `otp.bin` para um local seguro no seu computador
-5. Verifique que o `otp.bin` tem 256 bytes
-6. Faça backup do `otp.bin` em várias localizações (como por exemplo serviços de gestão de dados online)
-
-##### Secção IV - Restaurar o sistema
-1. Copie o backup `sysNAND_original.bin` da secção I para a raíz do cartão SD
-2. Reinsira o cartão na 3DS e pressione B para voltar ao menu principal
-3. Vá a "NAND Backup & Restore"
-4. Restaure a SysNAND a partir do backup `sysNAND_original.bin`
-5. Faça figas
-6. Reinicie!
+**Têm havido relatos de bricks causados por se deixar uma New 3DS na versão 2.1.0 no modo de descanso durante largos períodos de tempo. Devido a isto, deve evitar deixar o dispositivo em modo de descanso e completar a Parte V sem qualquer demora (tal aplica-se estritamente a dispositivos deixados no modo de descanso durante largos períodos de tempo, não a dispositivos em utilização).**
