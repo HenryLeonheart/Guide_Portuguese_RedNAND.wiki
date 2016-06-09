@@ -10,9 +10,9 @@
 
 
 [Parte 1 - Homebrew](https://github.com/HenryLeonheart/Guia_PT-PT/wiki/Parte-1-%28Homebrew%29)    
-[Parte 2 - Downgrade 9.2.0](https://github.com/HenryLeonheart/Guide_Portuguese/wiki/Parte-2-%28Fazer-o-Downgrade%29)    
+[Parte 2 - Downgrade 9.2.0](https://github.com/HenryLeonheart/Guide_Portuguese/wiki/Parte-2-(Downgrade-9.2.0))    
 [Parte 3 - RedNAND](https://github.com/HenryLeonheart/Guide_Portuguese/wiki/Parte-3-%28RedNAND%29)    
-[Parte 4 - Downgrade 2.1.0](https://github.com/HenryLeonheart/Guide_Portuguese/wiki/Parte-4-%28Obter-o-OTP%29)    
+[Parte 4 - Downgrade 2.1.0](https://github.com/HenryLeonheart/Guide_Portuguese/wiki/Parte-4-(Downgrade-2.1.0))    
 [Parte 5 - Arm9LoaderHax (A9LH)](https://github.com/HenryLeonheart/Guide_Portuguese/wiki/Parte-5-%28Arm9LoaderHax%29)     
 
 [Atualização 9.2.0](https://github.com/HenryLeonheart/Guia_PT-PT/wiki/Atualização-9.2.0)         
