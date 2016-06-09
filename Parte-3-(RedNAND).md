@@ -27,8 +27,7 @@ De seguida, atualizaremos a RedNAND para a versão mais recente, mas não a SysN
 
 #### O que é necessário
 
-* [slot0x11key96.bin](https://mega.nz/#!IgdFVJiK!TTdhiZ25uxoWlciIySVOynTcHCh8Oyp9JQMzu4opPy4) ([Mirror](https://drive.google.com/file/d/0BzPfvjeuhqoDZzB5dUhtMjlfcnc/view?usp=sharing))
-* [slot0x25keyX.bin](https://mega.nz/#!BoFyzbzT!95N9tJXAi8BfPUzlbwuZC8r8S6Sq6oy-UfuAZz3LhHo) ([Mirror](https://drive.google.com/file/d/0BzPfvjeuhqoDZ1VNUHpQd2owUlE/view?usp=sharing))
+
 * Versão mais recente do [EmuNAND9](https://github.com/d0k3/EmuNAND9/releases)
 * Versão mais recente do [TinyFormat](https://github.com/javimadgit/TinyFormat/releases)
 * Versão mais recente do [Luma3DS](https://github.com/AuroraWright/Luma3DS/releases) (o ficheiro .7z que não diz dev)
@@ -39,32 +38,31 @@ De seguida, atualizaremos a RedNAND para a versão mais recente, mas não a SysN
 
 #### Instruções
 
-1. Copie ambos os ficheiros `slot0x11key96.bin` e `slot0x25keyX.bin` para a raíz do cartão SD
-2. Copie o ficheiro `Luma3DS.dat`, a pasta `3DS` e a pasta `luma` para a raíz do cartão SD
-3. **Copie o `firmware.bin` do ficheiro zipado do NTR do Luma3DS  para a pasta `/luma/` no cartão SD**
-4. Copie e substitua a pasta `3ds` do ficheiro zipado EmuNAND9 zip para a raíz do cartão SD
-5. Copie a pasta `TinyFormat` do ficheiro zipado TinyFormat para a pasta `/3ds/` no cartão SD
-6. **Faça Backup de todos os ficheiros no cartão SD para o computador, todos os ficheiros serão eliminados no próximo passo**
-7. Reinsira o cartão SD na 3DS, abra o Homebrew Launcher com o ponto de entrada à sua escolha
-8. Abra o EmuNAND9 **(Isto pode ter de ser repetido algumas vezes - se mesmo assim não funcionar, tente refazer o downgrade para verificar que está tudo bem)**
-9. Selecione a opção "Complete RedNAND setup"
-10. Ignore a mensagem sobre o `starter.bin` e pressione A para continuar
-11. Confirme e aguarde pelo fim do processo
-12. Pressione Select no menu principal para ejetar o cartão SD
-13. Coloque o cartão SD no computador e copie os ficheiros de volta para o cartão SD
-14. Reinsira o cartão SD na 3DS e pressione Start para reiniciar 
-15. Abra o Homebrew Launcher através do ponto de entrada que preferir
-16. Abra o Luma3DS **(Isto pode ter de ser repetido algumas vezes)**
-17. Ative a opção "Show current NAND in System Settings"
-18. Pressione Start para entrar na RedNAND (deve primeiro executar o Luma3DS a partir do Hmebrew Launcher sempre que quiser entrar na RedNAND)
-19. Se iniciar o menu principal, está na RedNAND
-20. Reinicie a consola para ir para a SysNAND e vá de novo ao Homebrew Launcher através do ponto de entrada que preferir (o menuhax irá sempre abrir o Homebrew Launcher a partir da SysNAND)
-21. Abra o TinyFormat
-22. Pressione o botão Y para formatar a sua SysNAND (Não se preocupe, está tudo guardado na RedNAND)
-23. Faça a configuração inicial sem vincular o seu NNID, ele tem de continuar vinculado à RedNAND para evitar problemas
-24. Reinstale o menuhax na SysNAND dado que a formatação removeu-o
-25. Inicie a RedNAND
-26. Abra as definições de sistema 
-27. **Se não viu "Emu" na frente do número da versão do firmware, então não está na RedNAND, NÃO ATUALIZE, DESCUBRA O QUE ACONTECEU DE ERRADO**
-28. Atualize a sua **RedNAND** para a versão mais atualizada usando as definições de sistema da 3DS (**Quando sair das Definições do sistema / Gestão de Dados, irá voltar à SysNAND pelo que tenha a certeza de que está na RedNAND antes de atualizar!**)
-29. A 3DS neste momento está configurada, deve abrir o Luma3DS a partir do Homebrew Launcher sempre que quiser entrar na RedNAND; No final deste guia, irá iniciar a consola na SysNAND através de CFW por defeito em vez da SysNAND normal
+1. Copie o ficheiro `Luma3DS.dat`, a pasta `3DS` e a pasta `luma` para a raíz do cartão SD
+2. **Copie o `firmware.bin` do ficheiro zipado do NTR do Luma3DS  para a pasta `/luma/` no cartão SD**
+3. Copie e substitua a pasta `3ds` do ficheiro zipado EmuNAND9 zip para a raíz do cartão SD
+4. Copie a pasta `TinyFormat` do ficheiro zipado TinyFormat para a pasta `/3ds/` no cartão SD
+5. **Faça Backup de todos os ficheiros no cartão SD para o computador, todos os ficheiros serão eliminados no próximo passo**
+6. Reinsira o cartão SD na 3DS, abra o Homebrew Launcher com o ponto de entrada à sua escolha
+7. Abra o EmuNAND9 **(Isto pode ter de ser repetido algumas vezes - se mesmo assim não funcionar, tente refazer o downgrade para verificar que está tudo bem)**
+8. Selecione a opção "Complete RedNAND setup"
+9. Ignore a mensagem sobre o `starter.bin` e pressione A para continuar
+10. Confirme e aguarde pelo fim do processo
+11. Pressione Select no menu principal para ejetar o cartão SD
+12. Coloque o cartão SD no computador e copie os ficheiros de volta para o cartão SD
+13. Reinsira o cartão SD na 3DS e pressione Start para reiniciar 
+14. Abra o Homebrew Launcher através do ponto de entrada que preferir
+15. Abra o Luma3DS **(Isto pode ter de ser repetido algumas vezes)**
+16. Ative a opção "Show current NAND in System Settings"
+17. Pressione Start para entrar na RedNAND (deve primeiro executar o Luma3DS a partir do Hmebrew Launcher sempre que quiser entrar na RedNAND)
+18. Se iniciar o menu principal, está na RedNAND
+19. Reinicie a consola para ir para a SysNAND e vá de novo ao Homebrew Launcher através do ponto de entrada que preferir (o menuhax irá sempre abrir o Homebrew Launcher a partir da SysNAND)
+20. Abra o TinyFormat
+21. Pressione o botão Y para formatar a sua SysNAND (Não se preocupe, está tudo guardado na RedNAND)
+22. Faça a configuração inicial sem vincular o seu NNID, ele tem de continuar vinculado à RedNAND para evitar problemas
+23. Reinstale o menuhax na SysNAND dado que a formatação removeu-o
+24. Inicie a RedNAND
+25. Abra as definições de sistema 
+26. **Se não viu "Emu" na frente do número da versão do firmware, então não está na RedNAND, NÃO ATUALIZE, DESCUBRA O QUE ACONTECEU DE ERRADO**
+27. Atualize a sua **RedNAND** para a versão mais atualizada usando as definições de sistema da 3DS (**Quando sair das Definições do sistema / Gestão de Dados, irá voltar à SysNAND pelo que tenha a certeza de que está na RedNAND antes de atualizar!**)
+28. A 3DS neste momento está configurada, deve abrir o Luma3DS a partir do Homebrew Launcher sempre que quiser entrar na RedNAND; No final deste guia, irá iniciar a consola na SysNAND através de CFW por defeito em vez da SysNAND normal
