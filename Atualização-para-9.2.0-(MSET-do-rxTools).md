@@ -34,42 +34,43 @@ Esta secção do guia faz parte da secção [Atualização para 9.2.0](https://g
 
 #### Instruções
 
-1. Copy the `rxTools` folder from `RxTools-3.0-beta_2.zip` to the root of your SD card
-2. Copy the `firm` folder from `firm.zip` to the `/rxTools/` folder on your SD card
-2. Copy `slot0x25keyX.bin` to the root of your SD card
-3. Delete any existing `updates` folder from your SD card if there is one
-4. Copy the `updates` folder from the 9.2.0 firmware zip to the root of your SD card
-5. Copy sysUpdater.cia from the sysUpdater zip to the root of your SD card
-6. Eject your SD card and put it back in your 3DS
-8. Put `Decrypt9.nds` from the Decrypt9 zip on your DS flashcard
-9. Start your DS flashcard from your 3DS
-10. Go to SysNAND File Options, then select the Dump Health & Safety option to dump Health & Safety to `hs.app`
-12. Press Select to eject your SD card, then put it in your computer
-13. Extract Universal Inject Generater, then copy both `hs.app` from your SD card and `FBI.cia` from the FBI zip to the `input` folder
-14. Double click `go.bat`
-15. Copy `FBI_inject_with_banner.app` to the root of your SD card and reinsert your SD card into your 3DS
-16. Press B on Decrypt9, then go to SysNAND File Options and select the Inject Health & Safety option
-17. Press down once to select `FBI_inject_with_banner.app`, then press A to inject
-18. Go back to the EmuNAND file options menu in Decrypt9 *(If you have one)*
-19. Backup EmuNAND to `emuNAND.bin` *(If you have one)*
-19. Go to the SysNAND file options menu on the main menu
-29. Backup SysNAND to `sysNAND.bin`
-7. Press Select on the main menu to eject your SD card
-8. Put your SD card in your computer, then rename `sysNAND.bin` and `emuNAND.bin` *(If you have one)* to `sysNAND-OLD.bin` and `emuNAND-OLD.bin` *(If you have one)*
-9. Copy over `sysNAND-OLD.bin` and `emuNAND-OLD.bin` *(If you have one)* to a safe folder on your computer in case you ever want to revert to this version
-10. Delete `sysNAND-OLD.bin` and `emuNAND-OLD.bin` *(If you have one)* from your SD card
-18. Reinsert your SD card into your 3DS, then press Start to restart your 3DS
-7. Put `rxinstaller.nds` from the `mset` folder in `RxTools-3.0-beta_2.zip` on your DS flashcard
-9. Start your DS flashcard from your 3DS
-10. Select the correct option for your system version
+1. Copie a pasta `rxTools` do ficheiro zip `RxTools-3.0-beta_2.zip` para a raíz do cartão SD
+2. Copie a pasta `firm` do ficheiro zip `firm.zip` para a pasta `/rxTools/` no seu cartão SD
+3. Copie o ficheiro `slot0x25keyX.bin` para a raíz do cartão SD
+4. Apague qualquer pasta `updates` existente no seu cartão SD se é que há alguma
+5. Copie a pasta `updates` do ficherio zip do firmware 9.2.0 para a raíz do cartão SD 
+6. Copie o sysUpdater.cia do ficheiro zip do sysUpdater para a raíz do cartão SD
+7. Ejete o cartão SD e coloque-o na sua 3DS
+8. Coloque o `Decrypt9.nds` do ficheiro zipado do Decrypt9 na sua flashcard da DS
+9. Abra a sua flashcard a partir da 3DS
+10. Vá a "SysNAND File Options" e selecione "Dump Health & Safety" para descarregar o ficheiro `hs.app`
+11. Pressione Select para ejetar o cartão SD e coloque-o no computador
+12. Extraia o Universal Inject Generator e copie ambos os ficheiros `hs.app` do seu cartão SD e o `FBI.cia` da ficheiro zipado do FBI para a pasta `input`
+13. Faça duplo-clique no ficheiro `go.bat`
+14. Copie o ficheiro `FBI_inject_with_banner.app` para a raíz do cartão SDe reinsira o cartão SD na sua 3DS
+15. Pressione B no Decrypt9 e vá a "SysNAND File Options" e selecione "Inject Health & Safety"
+16. Pressione o botão para baixo uma vez e selecione `FBI_inject_with_banner.app`, depois pressione A para injetar
+17. Volte a "EmuNAND file options" no Decrypt9 *se tiver uma*
+18. Faça backup da EmuNAND para `emuNAND.bin` *se tiver um*
+19. Vá a "SysNAND file options" no menu principal
+20. Fça backup da SysNAND para sysNAND.bin`
+21. Pressione Select no menu principal para ejetar o seu cartão SD
+22. Coloque o cartão SD no seu computador e renomeie `sysNAND.bin` e `emuNAND.bin` *se tiver uma* para `sysNAND-OLD.bin` e 
+`emuNAND-OLD.bin` *se tiver uma*
+23. Copie `sysNAND-OLD.bin` e `emuNAND-OLD.bin` *se tiver uma* para um local seguro no seu computador no caso de alguma vez querer voltar a esta versão
+24. Apague `sysNAND-OLD.bin` e `emuNAND-OLD.bin` *se tiver uma* do seu cartão SD
+25. Reinsira o seu cartão SD na 3DS e pressione Start para reiniciar a sua 3DS
+26. Coloque o ficheiro `rxinstaller.nds` da pasta `mset`do ficheiro zipado `RxTools-3.0-beta_2.zip` na sua flashcard da DS
+27. Inicie a sua flashcard a partir da 3DS
+28. Selecione a opção correta para a sua versão do sistema
     + 4.X.X -> "4.x rxTools"
     + 6.X.X -> "6.x rxTools"
-11. Go to System Settings, then "Other Settings", then "Profile", then "Nintendo DS Profile" then hold L while it boots rxTools (press L again if you get an error)
-12. Go to the right until you get to "Advanced Options"
-13. Select either "Devmode" or "Pasta Mode"
-14. Your 3DS will reboot back into the home menu
-25. Launch the Health and Safety Application (which is now FBI)
-26. Navigate to `sysUpdater.cia` and press A to install
-28. Press the home button to go to the home menu, then open the sysUpdater application and press the A button to install
+29. Vá às Definições do Sistema e depois a "Outras definições", depois "Perfil" e depois "Perfil da Nintendo DS", após isso, pressione L enquanto abre o rxTools (pressione L outra vez se tiver algum erro)
+30. Pressione para a direita até chegar a "Advanced Options"
+31. Selecione ou "Devmode" ou "Pasta Mode"
+32. A sua 3DS irá reiniciar para o menu principal
+33. Inicie a aplicação Saúde e Segurança (que agora é o FBI)
+34. Navegue para `sysUpdater.cia` e pressione A para instalar
+35. Pressione o botão do menu principal e abra a aplicação sysUpdater pressionando A para instalar
 
-You can now follow the rest of this guide from Part 3 [here](https://github.com/Plailect/Guide/wiki/Part-3-(RedNAND)).
+Agora pode seguir o resto do guia a partir da Parte 3 [aqui](https://github.com/HenryLeonheart/Guide_Portuguese/wiki/Parte-3-%28RedNAND%29).
