@@ -2,7 +2,7 @@
 
 [Guia original em inglês](https://github.com/Plailect/Guide/wiki)
 
-[Versão PT-BR (**Não seguir este guia porque está desatualizado e VAI causar bloqueios na consola**)](https://github.com/Haagenti/Guide-pt_BR/wiki)
+[Versão PT-BR (**Não seguir este guia porque está desatualizado e VAI causar bloqueios nas consolas**)](https://github.com/Haagenti/Guide-pt_BR/wiki)
 
 ### Leiam todas as páginas introdutórias antes de procederem.
 
