@@ -1,0 +1,75 @@
+A Maioria das aplicações CFW e software foram feitos para usar uma versão da SysNAND entre 9.0.0 e 9.2.0. Se está numa versão anterior a 9.0.0, vai precisar de usar este guia para atualizar a sua 3DS sem ir para a versão mais recente.
+
+Se está numa versão entre 9.0.0 e 10.7.0, pode simplesmente seguir [estas](https://github.com/HenryLeonheart/Guide_Portuguese/wiki/In%C3%ADcio) instruções.     
+
+Se já tem uma RedNAND, este guia lida exclusivamente com a SysNAND e deve seguir todas as instruções através da mesma ou da SysNAND.
+
+Tome nota que os termos EmuNAND e RedNAND referem-se a métodos ligeiramente diferentes do [mesmo conceito](http://3dbrew.org/wiki/NAND_Redirection).
+
+Esta secção do guia faz parte da secção [Atualização para 9.2.0](https://github.com/HenryLeonheart/Guide_Portuguese/wiki/Atualiza%C3%A7%C3%A3o-para-9.2.0)
+
+
+#### O que é necessário
+
+* [RxTools-3.0-beta_2.zip](https://github.com/roxas75/rxTools/releases/download/3.0-beta_2/RxTools-3.0-beta_2.zip)
+* [firm.zip](https://mega.nz/#!0tsBlDRa!h-Q1fODAUVWPlptA0hCh_C7fC6KI5KyuPbN2jPDxBU4) ([mirror](https://drive.google.com/open?id=0BzPfvjeuhqoDajMtZ1BxbjFCVEk))
+* [slot0x25keyX.bin](https://mega.nz/#!BoFyzbzT!95N9tJXAi8BfPUzlbwuZC8r8S6Sq6oy-UfuAZz3LhHo) ([Mirror](https://drive.google.com/file/d/0BzPfvjeuhqoDZ1VNUHpQd2owUlE/view?usp=sharing))
+* [Decrypt9WIP 20160118](https://github.com/d0k3/Decrypt9WIP/releases/tag/20160118)
+* Versão mais recente do [sysUpdater](https://github.com/profi200/sysUpdater/releases/)
+* Versão mais recente do [FBI](https://github.com/Steveice10/FBI/releases/)
+* Versão mais recente do [Universal Inject Generator](https://github.com/d0k3/Universal-Inject-Generator/archive/master.zip)
+* Os ficheiros zipados da versão 9.2.0 para a sua consola e região:
+ +    [New 3DS 9.2.0 - EUR](https://mega.nz/#!F4U32b4B!tPhl3G0HEmzg5Pd5zQ29ndf1icQqU_LBoogygSL13EY) ([Mirror](https://drive.google.com/open?id=0BzPfvjeuhqoDOWpMTWdybzF3TUU))    
+ +    [New 3DS 9.2.0 - JAP](https://mega.nz/#!VxcF3TIK!Bm5LgFxo5V4Nepe9ZlWnx7bichE1V7p7pR_HqwimU5M
+) ([Mirror](https://drive.google.com/file/d/0BzPfvjeuhqoDU2plUWwxa2gtV0E/view?usp=sharing))    
+ +    [New 3DS 9.2.0 - USA](https://mega.nz/#!gslWiIoK!SF7uFk9rzWTK6oitCDoeAdvphcCzhKWsnTAMXw7zwOU
+) ([Mirror](https://drive.google.com/file/d/0BzPfvjeuhqoDbEV2aTRjb1oxekE/view?usp=sharing))    
+ ~
+ +    [Old 3DS or 2DS 9.2.0 - EUR](https://mega.nz/#!xh0wCRYQ!AaxVlej5jG4YPthojiI403alEtYfrkqq4FfdTy10EcU
+) ([Mirror](https://drive.google.com/file/d/0BzPfvjeuhqoDT0oxaGxPSmJ5Rlk/view?usp=sharing))    
+ +    [Old 3DS or 2DS 9.2.0 - JAP](https://mega.nz/#!dxMUgTDL!sWvpVP4yWL_H66sOMG9VCJh3xMGG0_GgaX22gTpRE24
+) ([Mirror](https://drive.google.com/file/d/0BzPfvjeuhqoDNnNrXzh4UlFPNzQ/view?usp=sharing))    
+ +    [Old 3DS or 2DS 9.2.0 - USA](https://mega.nz/#!VsMTFDIR!-TfpWoCcCNEky-EfWHFDb1Cf6Ob0VJL0oF01J2YD2Cs) ([Mirror](https://drive.google.com/file/d/0BzPfvjeuhqoDRVY4YWVsMjVqTkU/view?usp=sharing))    
+
+
+#### Instruções
+
+1. Copie a pasta `rxTools` do ficheiro zipado ficheiro `RxTools-3.0-beta_2.zip` para a raíz do cartão SD
+2. Copie a pasta `firm` do ficheiro zipado ficheiro `firm.zip` para a pasta `/rxTools/` no seu cartão SD
+3. Copie o ficheiro `slot0x25keyX.bin` para a raíz do cartão SD
+4. Apague qualquer pasta `updates` que tenha no cartão SD se existe alguma
+5. Copie a pasta `updates` do ficheiro zipado do firmware 9.2.0 para a raíz do cartão SD
+6. Copie o sysUpdater.cia do ficheiro zip do sysUpdater para a raíz do cartão SD
+7. Ejete o cartão SD e coloque-o na sua 3DS
+8. Abra o browser e abra um dos seguintes URLs na sua 3DS
+    + `http://go.gateway-3ds.com/`
+    + `http://www.reboot.ms/3ds/load.html?Launcher.dat`
+    + `http://dukesrg.github.io/?Decrypt9WIP.dat`
+9. Se o exploit tiver sido bem sucedido, o Decrypt9 deve ter sido aberto com sucesso
+10. Vá a "SysNAND File Options" e selecione "Dump Health & Safety" para descarregar o ficheiro `hs.app`
+11. Pressione Select para ejetar o cartão SD e coloque-o no computador
+12. Extraia o Universal Inject Generator e copie ambos os ficheiros `hs.app` do seu cartão SD e o `FBI.cia` da ficheiro zipado do FBI para a pasta `input`
+13. Faça duplo-clique no ficheiro `go.bat`
+14. Copie o ficheiro `FBI_inject_with_banner.app` para a raíz do cartão SD e reinsira o cartão SD na sua 3DS
+15. Pressione B no Decrypt9 e vá a "SysNAND File Options" e selecione "Inject Health & Safety"
+16. Pressione o botão para baixo uma vez e selecione `FBI_inject_with_banner.app`, depois pressione A para injetar
+17. Volte a "EmuNAND file options" no Decrypt9 *se tiver uma*
+18. Faça backup da EmuNAND para `emuNAND.bin` *se tiver um*
+19. Vá a "SysNAND file options" no menu principal
+20. Faça backup da SysNAND para sysNAND.bin`
+21. Pressione Select no menu principal para ejetar o seu cartão SD
+22. Coloque o cartão SD no seu computador e renomeie `sysNAND.bin` e `emuNAND.bin` *se tiver uma* para `sysNAND-OLD.bin` e 
+`emuNAND-OLD.bin` *se tiver uma*
+23. Copie `sysNAND-OLD.bin` e `emuNAND-OLD.bin` *se tiver uma* para um local seguro no seu computador no caso de alguma vez querer voltar a esta versão
+24. Apague `sysNAND-OLD.bin` e `emuNAND-OLD.bin` *se tiver uma* do seu cartão SD
+25. Reinsira o seu cartão SD na 3DS e pressione Start para reiniciar a sua 3DS
+26. Abra o browser e vá a `http://www.reboot.ms/3ds/load.html?rxTools.dat`
+27. Se o exploit tiver sido bem sucedido, terá iniciado o rxTools e irá pedir-lhe para pressionar o botão R, o que deve fazer
+28. Deixe instalar os ficheiros que precisa
+29. Selecione `Devmode`
+30. A sua 3DS irá reiniciar para o menu principal
+31. Inicie a aplicação Saúde e Segurança (que agora é o FBI)
+32. Navegue para `sysUpdater.cia` e pressione A para instalar
+33. Pressione o botão do menu principal e abra a aplicação sysUpdater pressionando A para instalar
+
+Agora pode seguir o resto do guia a partir da Parte 3 [aqui](https://github.com/HenryLeonheart/Guide_Portuguese/wiki/Parte-3-%28RedNAND%29).
