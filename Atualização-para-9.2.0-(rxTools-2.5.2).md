@@ -47,7 +47,7 @@ Esta secção do guia faz parte da secção [Atualização para 9.2.0](https://g
 11. Pressione Select para ejetar o cartão SD e coloque-o no computador
 12. Extraia o Universal Inject Generator e copie ambos os ficheiros `hs.app` do seu cartão SD e o `FBI.cia` da ficheiro zipado do FBI para a pasta `input`
 13. Faça duplo-clique no ficheiro `go.bat`
-14. Copie o ficheiro `FBI_inject_with_banner.app` para a raíz do cartão SDe reinsira o cartão SD na sua 3DS
+14. Copie o ficheiro `FBI_inject_with_banner.app` para a raíz do cartão SD e reinsira o cartão SD na sua 3DS
 15. Pressione B no Decrypt9 e vá a "SysNAND File Options" e selecione "Inject Health & Safety"
 16. Pressione o botão para baixo uma vez e selecione `FBI_inject_with_banner.app`, depois pressione A para injetar
 17. Volte a "EmuNAND file options" no Decrypt9 *se tiver uma*
