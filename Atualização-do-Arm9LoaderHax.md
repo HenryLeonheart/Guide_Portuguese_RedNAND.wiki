@@ -8,7 +8,7 @@ A nova versão do arm9loaderhax (às vezes apelidada "v2" porque é instalada us
 
 As vantagens de atualizar neste momento são diminutas e só asseguram compatibilidade com futuros ficheiros `arm9loaderhax.bin`, portanto é completamente opcional.
 
-**Neste momento, a nova versão ("v2") é imcompatível com o [CtrBootManager9](https://github.com/AuroraWright/SafeA9LHInstaller/issues/13).**
+Os utilizadores do CtrBootManager9 têm de usar [esta](https://github.com/OperationNT414C/CtrBootManager/releases/tag/V7) versão do CtrBootManager que é compatível com a nova versão.
 
 Os payloads com screen-init do arm9loaderhax ligam o ecrã antes de passar o controlo para o arm9loaderhax.bin (o que faz com que funcione com todos os ficheiros arm9loaderhax.bin), enquanto que os payloads que não têm screen-init (o que permite o arm9loaderhax.bin controlar a luminosidade durante o arranque e faz com que a consola inicie como uma consola sem modificações). Pode escolher qualquer um dos dois (o guia costumava ter só payloads com screen-init).
 
@@ -20,14 +20,14 @@ Os payloads com screen-init do arm9loaderhax ligam o ecrã antes de passar o con
 
 #### Instruções
 
-1. Renomeie o ficheiro `arm9loaderhax.bin` na raíz do seu cartão SD para `arm9loaderhax.bin.bak`
-2. Copie o `arm9loaderhax.bin` do ficheiro zip do SafeA9LHInstaller para a raíz do seu cartão SD
+1. Copie o `arm9loaderhax.bin` do ficheiro zip do SafeA9LHInstaller para a pasta `/luma/payloads` que está na raíz do seu cartão SD
+2. Renomeie o `arm9loaderhax.bin` na pasta `/luma/payloads` para `down_safea9lhinstaller.bin`
 3. Copie a pasta `a9lh` do ficheiro zip `data_input_v2.zip` para a raíz do seu cartão SD
 4. Copie os ficheiros `payload_stage1.bin` e `payload_stage2.bin` do ficheiro zip do arm9loaderhax zip para a pasta `a9lh` no seu cartão SD
 5. Reinsira o cartão SD na sua 3DS
 6. Inicie a consola
 7. Pressione Select para atualizar o arm9loaderhax
 8. Desligue a consola e coloque o cartão SD no seu computador
-9. Apague o ficheiro `arm9loaderhax.bin` da raíz do seu cartão SD
-10. Renomeie `arm9loaderhax.bin.bak` na raíz do seu cartão SD novamente para `arm9loaderhax.bin`
+9. Apague a pasta `a9lh` da raíz do seu cartão SD
+10. Apague o ficheiro `down_safea9lhinstaller.bin` da pasta `/luma/payloads`
 11. Reinsira o cartão SD na sua 3DS e inicie a consola
