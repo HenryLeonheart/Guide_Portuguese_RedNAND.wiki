@@ -16,7 +16,7 @@
 [Parte 5 - Arm9LoaderHax (A9LH)](https://github.com/HenryLeonheart/Guide_Portuguese/wiki/Parte-5-%28Arm9LoaderHax%29)     
 
 [Atualização para 9.2.0](https://github.com/HenryLeonheart/Guia_PT-PT/wiki/Atualização-para-9.2.0)         
-[Atualizar o Arm9LoaderHax](https://github.com/HenryLeonheart/Guide_Portuguese/wiki/Atualizar-o-Arm9LoaderHax)
+[Atualização do Arm9LoaderHax](https://github.com/HenryLeonheart/Guide_Portuguese/wiki/Atualiza%C3%A7%C3%A3o-do-Arm9LoaderHax)
 [Mudança de Região](https://github.com/HenryLeonheart/Guia_PT-PT/wiki/Mudan%C3%A7a-de-Regi%C3%A3o)        
 [Custom Firmwares (CFW)](https://github.com/HenryLeonheart/Guide_Portuguese/wiki/Custom-Firmwares-%28CFW%29)        
 [Downgrade via Hardmod](https://github.com/HenryLeonheart/Guide_Portuguese/wiki/Downgrade-via-Hardmod)  
