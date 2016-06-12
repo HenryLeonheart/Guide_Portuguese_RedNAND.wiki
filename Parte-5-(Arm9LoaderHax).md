@@ -30,6 +30,8 @@ Durante este processo, também vão ser configurados alguns programas como:
 * **Hourglass9** _(permite restaurar as NANDs e outros antes do arranque do SO e permite recuperar de bloqueios da consola)_
 * **EmuNAND9** _(gere instalações de RedNANDs entre outras funcionalidades)._
 
+Os payloads com screen-init do arm9loaderhax ligam o ecrã antes de passar o controlo para o arm9loaderhax.bin (o que faz com que funcione com todos os ficheiros arm9loaderhax.bin), enquanto que os payloads que não têm screen-init (o que permite o arm9loaderhax.bin controlar a luminosidade durante o arranque e faz com que a consola inicie como uma consola sem modificações). Pode escolher qualquer um dos dois (o guia costumava ter só payloads com screen-init).
+
 #### NÃO utilize a versão original do `payload_input.zip` ou `data_input.zip` com o SafeA9LHInstaller v2 ou vai BLOQUEAR a consola PERMANENTEMENTE! (Só com um hardmod é que recupera a consola)
 
 ### O que é necessário
@@ -134,9 +136,7 @@ Durante este processo, também vão ser configurados alguns programas como:
 11. Navegue até `StarUpdater.cia` e pressione A para instalar
 12. Saia com o botão do menu principal
 13. Execute o Homebrew Launcher a partir do ícone do menu principal pelo menos uma vez para descarregar o payload
-14. Saia do Homebrew Launcher através de pressionar o botão Start e inicie o Star Updater
-15. Selecione "Update unstable Luma3DS" para instalar o commit mais recente do CFW 
-16. Reinicie!
+14. Reinicie!
 
 Se tudo correu de acordo com o plano, o Arm9LoaderHax foi instalado na sua consola, a sua RedNAND foi copiada para a sua SysNAND, já não vai precisar da RedNAND, tem um instalador de CIAs e pode executar homebrews através do Homebrew Launcher que esta no seu menu principal. A sua consola agora entra automaticamente no CFW
 
@@ -150,6 +150,8 @@ Pode usar o Star Updater para atualizar o Luma3DS para a versão mais atualizada
 + Pode carregar no Select quando liga a consola para iniciar o EmuNAND9, uma ferramenta completa para gerir a RedNAND e o cartão SD.
 + Pode carregar no Select quando liga a consola para iniciar o Uncart, uma ferramenta para [converter jogos físicos em ficheiros executáveis](https://www.reddit.com/r/3dshacks/comments/4hwuhf/).
 + Pode remover os ficheiros extra da raíz do cartão SD que não estejam nesta imagem.
+
+Pode atualizar a sua instalação do arm9loaderhax no futuro seguindo as seguintes instruões na página para [atualizar o arm9loaderhax](https://github.com/HenryLeonheart/Guide_Portuguese/wiki/Atualizar-o-Arm9LoaderHax)
 
 ![SD Card](https://camo.githubusercontent.com/e6e8e2594d153faa5f1d085d31dbbf988faaf392/687474703a2f2f692e696d6775722e636f6d2f4f786a5843314f2e706e67)
 
