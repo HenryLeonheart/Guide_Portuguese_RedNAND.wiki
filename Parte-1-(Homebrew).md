@@ -51,8 +51,11 @@ Seguindo isto, configura-se o menuhax (um exploit que usa temas personalizados) 
 6. Inicie o navegador web e depois abra as definições do navegador o mais depressa possível
 7. Desça para baixo e carregue em Inicializar Dados (também pode-se chamar Limpar Todos os dados) o mais rápido possível
 8. Navegue para `http://yls8.mtheall.com/3dsbrowserhax_auto.php` na sua 3DS ou scaneie o código QR abaixo (se aparecer um barra de deslocamento, faça zoom até ao máximo e toque no extremo direito do mesmo; tal pode requerer algumas tentativas)
+
 ![browserhax_auto](https://yls8.mtheall.com/3dsbrowserhax_auto_qrcode.png)
-    + Se tiver algum erro, siga [este guia de resolução de problemas](https://github.com/HenryLeonheart/Guide_Portuguese/wiki/Resolu%C3%A7%C3%A3o-de-Problemas#ts_browser)
+
++ Se tiver algum erro, siga [este guia de resolução de problemas](https://github.com/HenryLeonheart/Guide_Portuguese/wiki/Resolu%C3%A7%C3%A3o-de-Problemas#ts_browser)
+
 9. A sua consola deverá abrir o homebrew menu
 10. Abra a aplicação menuhax_manager 
 11. Carregue no botão A para instalar, pode apresentar alguns erros, mas não há problema desde que apresente “Success” no fim
