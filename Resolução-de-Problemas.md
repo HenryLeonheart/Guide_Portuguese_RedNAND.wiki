@@ -4,6 +4,13 @@ Se não consegue ligar a 3DS, por favor veja a secção relevante ao seu problem
 
 **Se mesmo assim não consegue resolver o seu problema e precisa de alguém que o ajude, por favor faça upload de todos os ficheiros .log da raíz do seu cartão SD para [Up1](https://up1.ca/) e peça ajuda com toda a informação detalhada que possuir acerca do seu problema e o que tentou.**
 
+## <a name="ts_browser" />Um exploit baseado no browser não está a funcionar
+Os exploits baseados no browser (como o browserhax ou 2xrsa) são muitas vezes instáveis e causam "crashes" frequentementem mas muitas vezes podem ser resolvidos se seguir os seguintes passos.
+
+1. Abra o browser e depois as definições do browser
+   1. Faça scroll até ao final e carregue no botão para limpara todos os dados
+   2. Tente o exploit de novo
+
 ## <a name="ts_safe_a9lh" />O Sistema inicia diretamente para o SafeA9LHInstaller
 
 Copiou o ficheiro `arm9loaderhax.bin` errado para o seu cartão SD (só era suposto copiar a pasta `3ds` e o ficheiro `SafeA9LHInstaller.dat` do zip do SafeA9LHInstaller).
