@@ -71,19 +71,20 @@ Para uma explicação mais detalhada sobre a segurança da 3DS, veja [esta](http
 9. Se não vir as opções de escolha com botões, desligue a consola no botão de energia e tente outra vez (Poderá ter de repetir várias vezes)
 10. Se vir as opções que podem escolhidas com um botão, prossiga
 11. Pressione o botão Y para fazer downgrade para 9.2.0
-12. Espere; Não toque em nada mesmo que pareça que está bloqueado
-13. Se mesmo depois de 30 segundo ainda estiver bloqueado, pode desligar a consola e tentar de novo
-14. Se tiver um erro antes da instalação, desligue a consola e tente outra vez (Poderá ter de repetir várias vezes)
-15. Se tiver um erro a meio da instalação, siga as instruções no inicio para downgrades parciais
-16. Se bloquear na linha "Rebooting in 10 seconds" por mais de 10 segundos, pode desligar a 3DS em segurança
-17. Se tiver um ecrã preto depois de fazer downgrade, siga este [guia de resolução de problemas](https://github.com/HenryLeonheart/Guide_Portuguese/wiki/Resolu%C3%A7%C3%A3o-de-Problemas#ts_sys_down)
-18. Quando iniciar a consola, mude o tema para qualquer outro tema, depois mude de volta para remover o menuhax
-19. Reinstale o menuhax usando o browserhax e o HomeBrew Launcher (não precisa de reconfigurar nada, basta pressionar para instalar no menuhax_manager)
-20. Verifique a sua versão nas Definições de sistema, deve estar no 9.2.0
-21. Inicie o Homebrew Launcher usando o ponto de entrada da sua escolha (como o menuhax)
-22. Abra o EmuNAND9 **(Isto pode ter de ser repetido algumas vezes)**
-23. Vá a EmuNAND Manager Options, e faça backup da SysNAND para `sysNAND.bin`
-24. Pressione Select no menu principal para ejetar o cartão SD
-25. Coloque o cartão SD no computador e copie `sysNAND.bin` para um local seguro; faça backups em várias localizações; este backup vai salvá-lo de um brick se algo correr mal no futuro **(O seu backup deve ter um tamanho igual ao que aparece [nesta](https://github.com/HenryLeonheart/Guide_Portuguese/wiki/Tamanho-da-NAND) página; se não for igual, apague o backup e faça um de novo!)**
-26. Pode apagar `sysNAND.bin` do cartão SD depois de copiado para o computador
-27. Reinsira o cartão SD na 3DS e pressione Start para reiniciar
+12. Se está preso onde diz "HAX INIT", desligue a consola ao pressionar o botão de energia e tente outra vez (isto pode ter de ser repetido várias vezes)
+13. Espere; Não toque em nada mesmo que pareça que está bloqueado
+14. Se mesmo depois de 30 segundo ainda estiver bloqueado, pode desligar a consola e tentar de novo
+15. Se tiver um erro antes da instalação, desligue a consola e tente outra vez (Poderá ter de repetir várias vezes)
+16. Se tiver um erro a meio da instalação, siga as instruções no inicio para downgrades parciais
+17. Se bloquear na linha "Rebooting in 10 seconds" por mais de 10 segundos, pode desligar a 3DS em segurança
+18. Se tiver um ecrã preto depois de fazer downgrade, siga este [guia de resolução de problemas](https://github.com/HenryLeonheart/Guide_Portuguese/wiki/Resolu%C3%A7%C3%A3o-de-Problemas#ts_sys_down)
+19. Quando iniciar a consola, mude o tema para qualquer outro tema, depois mude de volta para remover o menuhax
+20. Reinstale o menuhax usando o browserhax e o HomeBrew Launcher (não precisa de reconfigurar nada, basta pressionar para instalar no menuhax_manager)
+21. Verifique a sua versão nas Definições de sistema, deve estar no 9.2.0
+22. Inicie o Homebrew Launcher usando o ponto de entrada da sua escolha (como o menuhax)
+23. Abra o EmuNAND9 **(Isto pode ter de ser repetido algumas vezes)**
+24. Vá a EmuNAND Manager Options, e faça backup da SysNAND para `sysNAND.bin`
+25. Pressione Select no menu principal para ejetar o cartão SD
+27. Coloque o cartão SD no computador e copie `sysNAND.bin` para um local seguro; faça backups em várias localizações; este backup vai salvá-lo de um brick se algo correr mal no futuro **(O seu backup deve ter um tamanho igual ao que aparece [nesta](https://github.com/HenryLeonheart/Guide_Portuguese/wiki/Tamanho-da-NAND) página; se não for igual, apague o backup e faça um de novo!)**
+28. Pode apagar `sysNAND.bin` do cartão SD depois de copiado para o computador
+29. Reinsira o cartão SD na 3DS e pressione Start para reiniciar
