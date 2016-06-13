@@ -24,7 +24,7 @@ Apesar de um sistema que foi downgraded poder mostrar no sistema 9.2.0, poderá 
 
 **Se tiver uma consola de embaixador com jogos GBA e/ou DSiWare, formate a consola primeiro para evitar que a consola fique bloqueada parcialmente ou totalmente bloqueada**
 
-**Se tiver uma consola sem dados como saves, ou temas ou algo do género e não se importar de formatar, faça-o porque reduz imenso a probabilidade de ter um soft brick (antes de formatar, retire o cartão SD e desligue a net da consola)**
+**Se tiver uma consola sem dados como saves, ou temas ou algo do género e não se importar de formatar, faça-o porque reduz imenso a probabilidade de ter um bloqueio parcial (antes de formatar, retire o cartão SD e desligue a net da consola)**
 
 #### Visão geral dos passos
 
