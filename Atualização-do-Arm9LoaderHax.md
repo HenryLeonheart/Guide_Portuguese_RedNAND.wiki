@@ -25,7 +25,7 @@ Os payloads com screen-init do arm9loaderhax ligam o ecrã antes de passar o con
 3. Copie a pasta `a9lh` do ficheiro zip `data_input_v2.zip` para a raíz do seu cartão SD
 4. Copie os ficheiros `payload_stage1.bin` e `payload_stage2.bin` do ficheiro zip do arm9loaderhax zip para a pasta `a9lh` no seu cartão SD
 5. Reinsira o cartão SD na sua 3DS
-6. Inicie a consola
+6. Inicie a consola enquanto pressiona o botão para baixo do D-Pad
 7. Pressione Select para atualizar o arm9loaderhax
 8. Desligue a consola e coloque o cartão SD no seu computador
 9. Apague a pasta `a9lh` da raíz do seu cartão SD
