@@ -1,7 +1,5 @@
 [Guia original em inglês](https://github.com/Plailect/Guide/wiki)
 
-[Versão PT-BR (**Não seguir este guia porque está desatualizado e VAI causar bloqueios nas consolas**)](https://github.com/Haagenti/Guide-pt_BR/wiki)
-
 ### Leiam todas as páginas introdutórias antes de procederem.
 
 **Antes de iniciar o guia, deve conhecer os riscos de fazer hacking na 3DS: SEMPRE que modificar o sistema, existe a possibilidade de bloquear a sua 3DS SEM POSSÍVEL RECUPERAÇÃO. São raras as vezes que acontecem mas são uma possibilidade na mesma por isso sigam TODAS as instruções TAL COMO ESTÃO APRESENTADAS.**
