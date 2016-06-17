@@ -65,7 +65,7 @@ Os payloads com screen-init do arm9loaderhax ligam o ecrã antes de passar o con
 8. Copie o `StarUpdater.cia` para a raíz do cartão SD
 9. Copie o `arm9loaderhax.bin` e a pasta `luma` do zip do Luma3DS para a raíz do cartão SD
 10. Copie o `Hourglass9.bin`do ficheiro zip Hourglass9 para a pasta `/luma/payloads/` no seu cartão SD
-11. Dentro da pasta `/luma/payloads`, renomeie o `Decrypt9WIP.bin` para `start_Hg9.bin`
+11. Dentro da pasta `/luma/payloads`, renomeie o `Hourglass9.bin` para `start_Hg9.bin`
 12. Copie e substitua a pasta `3DS` do zip do EmuNAND9 para a raíz do cartão SD
 13. Copie o `EmuNAND9.bin` do zip do EmuNAND9 para a pasta `/luma/payloads/` no cartão SD
 14. Dentro da pasta `/luma/payloads`, renomeie o `EmuNAND9.bin` para `y_EmuNAND9.bin`
