@@ -1,10 +1,10 @@
 Esta é uma secção complementar do guia para mudar de região numa SysNAND com arm9loaderhax. Isto pode ser feito com a instalação de CIAs para injetar o ficheiro SecureInfo_A da região pretendida.
 
-**É NECESSÁRIO ter completado a parte 5 e instalado o Arm9loaderhax ou vai BLOQUEAR A CONSOLA.**
+**É NECESSÁRIO ter completado a parte 5 e instalado o Arm9loaderhax + Luma3DS para fazer isto.**
 
 **É ACONSELHÁVEL ter backups funcionais da NAND (como por exemplo `sysNAND-A9LHAX.bin`) no caso de algo errado acontecer.**
 
-_Para a eShop estAR funcional (Apenas para a Old 3DS/2DS, as New 3DS não conseguem aceder a eShop depois de mudar a região), TEM de apagar a [sua conta da eShop](https://www.nintendo.pt/Assistencia/Nintendo-3DS-e-Nintendo-2DS/Utiliza-ccedil-atilde-o/Nintendo-eShop/Apagar-a-conta-na-Nintendo-eShop/Apagar-a-conta-na-Nintendo-eShop-241407.html) e depois formatar o sistema assim que tiver terminado todos os passos. Vai perder todos os dados como jogos, DLC, temas e saves (a não ser que os guarde com algo como [JK Save Manager](https://gbatemp.net/threads/release-jks-savemanager-homebrew-cia-save-manager.413143/)). Tenha atenção que mudar de região é experimental e pode colocar tornar várias funcionalidades inutilizáveis._
+_Para a eShop estar funcional (Apenas para a Old 3DS/2DS, as New 3DS não conseguem aceder a eShop depois de mudar a região), TEM de apagar a [sua conta da eShop](https://www.nintendo.pt/Assistencia/Nintendo-3DS-e-Nintendo-2DS/Utiliza-ccedil-atilde-o/Nintendo-eShop/Apagar-a-conta-na-Nintendo-eShop/Apagar-a-conta-na-Nintendo-eShop-241407.html) e depois formatar o sistema assim que tiver terminado todos os passos. Vai perder todos os dados como jogos, DLC, temas e saves (a não ser que os guarde com algo como [JK Save Manager](https://gbatemp.net/threads/release-jks-savemanager-homebrew-cia-save-manager.413143/)). Tenha atenção que mudar de região é experimental e pode colocar tornar várias funcionalidades inutilizáveis._
 
 **Mudar de região é quase desnecessário dado que o Luma3DS agora permite instalações sem bloqueio regional e [emulação regional por título](https://github.com/AuroraWright/Luma3DS/wiki/Options-and-usage).**
 
@@ -28,7 +28,7 @@ _Para a eShop estAR funcional (Apenas para a Old 3DS/2DS, as New 3DS não conseg
 
 #### Instruções
 
-Algumas consola têm um ficheiro `SecureInfo_B` em vez de `SecureInfo_A`; Isto não causa qualquer problema e deve usar o `SecureInfo_B` nos passos relevantes
+**Algumas consola têm um ficheiro `SecureInfo_B` em vez de `SecureInfo_A`; Isto não causa qualquer problema e deve usar o `SecureInfo_B` nos passos relevantes.**
 
 1. Copie o `GodMode9.bin` da zip do GodMode9 para a pasta `/luma/payloads` no cartão SD
 2. Renomeie `GodMode9.bin` na pasta `/luma/payloads` para `up_GodMode9.bin`
@@ -46,7 +46,7 @@ Algumas consola têm um ficheiro `SecureInfo_B` em vez de `SecureInfo_A`; Isto n
 **(Tenha MUITO cuidado com esta ferramenta, ela pode bloquear a sua consola se a manusear incorretamente, mesmo com o arm9loaderhax instalado!)**
 14. Navegue para `SYSNAND CTRNAND` -> `rw` -> `sys`
 15. Pressione Y no ficheiro `SecureInfo_A` para copiá-lo
-16. Pressione Y +ara colar uma cópia do `SecureInfo_A`
+16. Pressione Y para colar uma cópia do `SecureInfo_A`
 17. Selecione "Copy path(s)"
 18. Pressione A para desbloquear a escrita na SysNAND e 
 19. Use o D-Pad para renomear o ficheiro  para `SecureInfo_C`, pressionando A quando estiver pronto (substitua qualquer `SecureInfo_A` existente)
