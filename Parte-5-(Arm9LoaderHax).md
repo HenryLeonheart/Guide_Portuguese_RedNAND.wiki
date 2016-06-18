@@ -46,10 +46,6 @@ Os payloads com screen-init do arm9loaderhax ligam o ecrã antes de passar o con
 * Versão mais recente do [EmuNAND9](https://github.com/d0k3/EmuNAND9/releases)
 * Versão mais recente do [Uncart para o arm9loaderhax](https://github.com/AuroraWright/uncart/releases) 
 * Versão mais recente do [Star Updater](https://github.com/astronautlevel2/StarUpdater/releases)
-* *New 3DS*:
-+ [Firmware.bin](https://mega.nz/#!p0tTDJIQ!aikEtlvB8cjq-aJG9jC6GKx4uvlwN6oI9X2m1OY_ylE) ([mirror](https://drive.google.com/file/d/0BzPfvjeuhqoDM016eHZBQV95anc/view?usp=sharing)) zipado para o NTR da New 3DS   
-* *Old 3DS*:
-+ [Firmware.bin](https://mega.nz/#!04lmVQxD!7IMsl4ChzKhkEaPXhCvEPmbEq_PpD9i06EzrIjtVSIQ) ([mirror](https://drive.google.com/file/d/0BzPfvjeuhqoDVFhnaVNzMlR4SVk/view?usp=sharing)) zipado para o NTR da Old 3DS
 
 ###Instruções
 
@@ -72,8 +68,7 @@ Os payloads com screen-init do arm9loaderhax ligam o ecrã antes de passar o con
 15. Copie o `arm9loaderhax.bin` do zip do Uncart para a pasta `/luma/payloads/` no cartão SD
 16. **Dentro da pasta `/luma/payloads`, renomeie o `arm9loaderhax.bin` para `x_Uncart.bin`**
 17. Copie o ficheiro `aeskeydb.bin` para a raíz do cartão SD
-18. Copie o `firmware.bin` from do zip do Firmware NTR da sua consola para a pasta `/luma/` na raíz do cartão SD (opcional) 
-21. Copie o backup `emuNAND_original.bin` e o `emuNAND_original.sha` da Secção I para a raíz do cartão SD
+18. Copie o backup `emuNAND_original.bin` e o `emuNAND_original.sha` da Secção I para a raíz do cartão SD
 
 ####Secção II - Instalar o Arm9LoaderHax
 
@@ -94,10 +89,10 @@ Os payloads com screen-init do arm9loaderhax ligam o ecrã antes de passar o con
       + "Force A9LH detection"
       + "Show current NAND in System Settings" (opcional a não ser que tenha uma RedNAND)
       + "Show GBA boot screen in patched AGB_FIRM" (opcional, pode causar problemas com alguns jogos GBA)
-2. Se tiver uma New 3DS, também *pode* usar a seguinte opção:
+3. Se tiver uma New 3DS, também *pode* usar a seguinte opção:
       1. Mude a opção "New 3DS CPU" para "Clock+L2(x)" para melhorar o desempenho dos jogos
-3. Pressione Start para guardar e reiniciar
-4. A seguir a isto, vai iniciar a consola com um ecrã preto que é normal (O Luma3DS não cosnegue iniciar uma NAND na versão 2.1.0)
+4. Pressione Start para guardar e reiniciar
+5. A seguir a isto, vai iniciar a consola com um ecrã preto que é normal (O Luma3DS não cosnegue iniciar uma NAND na versão 2.1.0)
 
 
 ####Secção IV - Copiar os dados da RedNAND para a SysNAND
