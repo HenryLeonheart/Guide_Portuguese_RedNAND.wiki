@@ -6,35 +6,35 @@ Ocasionalmente, poderá ter um backup com um tamanho diferente do listado. É no
 
 O nome da marca refere-se ao fabricante do chip NAND da sua consola, **não** do seu cartão SD.
 
-**https://github.com/Plailect/Guide/wiki/FAQ#faq_rednand**
+**[Diferença entre a RedNAND e EmuNAND](https://github.com/HenryLeonheart/Guide_Portuguese/wiki/Perguntas-Frequentes#faq_rednand)**
 
 ##2DS:    
 
     + Toshiba NAND:     
-      988.807.168 bytes = 943 MB    
+      988.807.168 bytes = 943 MiB    
 
     + Toshiba NAND:    
-      1.979.711.488 bytes = 1.84GB    
+      1.979.711.488 bytes = 1.84 GiB    
 
     + Samsung NAND:    
-      1.000.341.504 bytes = 954 MB    
+      1.000.341.504 bytes = 954 MiB    
 
     + Samsung NAND:    
-      1.300.234.240 bytes = 1.21GB    
+      1.300.234.240 bytes = 1.21 GiB    
  
-
 ##Old 3DS:    
 
     + Toshiba NAND:     
-      988.807.168 bytes = 943 MB    
+      988.807.168 bytes = 943 MiB    
 
     + Samsung NAND:    
-      1.000.341.504 bytes = 954 MB    
+      1.000.341.504 bytes = 954 MiB    
 
 ##New 3DS:    
 
     + Toshiba NAND:    
-      1.979.711.488 bytes = 1.84GB    
+      1.979.711.488 bytes = 1.84 GiB    
 
     + Samsung NAND:    
-      1.300.234.240 bytes = 1.21GB    
+      1.300.234.240 bytes = 1.21 GiB    
+  
