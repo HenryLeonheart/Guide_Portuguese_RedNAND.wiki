@@ -1,23 +1,22 @@
 O Homebrew Launcher tem vários pontos de entrada diferentes, ou métodos de arranque. O mais comum é o browserhax, que arranca o Homebrew Launcher utilizando apenas o navegador incluído. Este pode então ser usado para instalar o menuhax, que permite carregar num botão enquanto a consola arranca para executar o Homebrew Launcher antes de iniciar o resto do sistema.
 
-Se se encontra entre as versões 9.0.0 e 9.8.0, deve seguir este guia, mas saltar os passos de alterar a data e a hora no início.
+<9.0.0: Pode encontrar informações de como atualizar para 9.2.0-20 [aqui](https://github.com/HenryLeonheart/Guide_Portuguese/wiki/Atualiza%C3%A7%C3%A3o-para-9.2.0). O Browserhax não em suporte nas versões anteriores a 9.0.0.
 
-Se se encontra entre as versões 9.9.0 e 10.5.0, deve seguir este guia tal como se encontra.
 
-Se se encontra entre as versões 10.6.0 e 11.0.0 ou tem uma versão do browser (o último número do firmware como por exemplo 11.0.0**-33**) mais baixo que **-20**, tem de usar as seguintes instruções para pontos de acesso alternativos em vez da parte 1
+9.0.0 e 9.8.0: deve seguir este guia, mas saltar os passos de alterar a data e a hora e inicializar os dados do browser no início.
+
+9.9.0 e 10.5.0: deve seguir este guia tal como se encontra.
+
+10.6.0 e 11.0.0, ou tem uma versão do browser (o último número do firmware como por exemplo 11.0.0**-33**) mais baixo que **-20**: Tem de usar as seguintes instruções para pontos de acesso alternativos em vez da parte 1.
 
 + [ninjhax](http://smealum.github.io/ninjhax2/) (requer o jogo Cubic Ninja)
 + [smashbroshax](https://gbatemp.net/threads/tutorial-using-smashhax-with-linux.397194/) (requer o Super Smash Bros e **só funciona na New 3DS**)
 + [oot3dhax](https://github.com/yellows8/oot3dhax) (requer o jogo Ocarina of Time 3D e ou um Powersaves ou outra 3DS que já tenha o Homebrew Launcher)
 + [supermysterychunkhax](https://smd.salthax.org/) (requer o jogo Pokémon Super Mystery Dungeon e outra 3DS que tenha o Homebrew Launcher)
 + [freakyhax](https://plutooo.github.io/freakyhax/) (requer o jogo Freakyforms Deluxe)
-+ [basehaxx](https://mrnbayoh.github.io/basehaxx/) (requere o Pokémon Omega Ruby/Alpha Sapphire entre a versão 1.0 e 1.4 com acesso às bases secretas e outra 3DS que tenha o Homebrew Launcher)
++ [basehaxx](https://mrnbayoh.github.io/basehaxx/) (requer o Pokémon Omega Ruby/Alpha Sapphire entre a versão 1.0 e 1.4 com acesso às bases secretas e outra 3DS que tenha o Homebrew Launcher)
 
-**Se está na versão 11.0.0, TEM de ter ter feito um downgrade através de um hardmod para poder completar a parte 2 a seguir.**
-
-O browserhax e o menuhax foram corrigidos na versão 10.6.0 e não irão funcionar.
-
-Se se encontra numa versão inferior à 9.0.0, pode encontrar instruções para atualizar para a 9.2.0-20 [aqui](https://github.com/HenryLeonheart/Guia_PT-PT/wiki/Atualiza%C3%A7%C3%A3o-9.2.0). O browserhax não é compatível com versões inferiores à 9.0.0.
+**11.0.0: TEM de ter ter feito um downgrade através de um hardmod para poder completar a parte 2 a seguir.**
 
 Se utiliza um jogo como método de entrada, necessita de entrar no Homebrew Launcher através dele em vez do browserhax ou menuhax enquanto estiver na versão 10.6.0/10.7.0. Após completar o downgrade inicial para a versão 9.2.0, já não necessita do jogo para completar o resto do guia.
 
