@@ -49,7 +49,9 @@ De seguida, atualizaremos a RedNAND para a versão mais recente, mas não a SysN
 13. Abra o Homebrew Launcher através do ponto de entrada que preferir
 14. Abra o Luma3DS **(Isto pode ter de ser repetido algumas vezes)**
 15. Ative a opção "Show current NAND in System Settings"
-16. Pressione Start para entrar na RedNAND (deve primeiro executar o Luma3DS a partir do Hmebrew Launcher sempre que quiser entrar na RedNAND)
+16. Pressione Start para entrar na RedNAND
+ + Deve primeiro executar o Luma3DS a partir do Hmebrew Launcher sempre que quiser entrar na RedNAND
+ + Seja paciente, o arranque depois desta formatação tem sido reportado em como pode demorar 2 minutos para alguns utilizadores!
 17. Se iniciar o menu principal, está na RedNAND
 18. Reinicie a consola para ir para a SysNAND e vá de novo ao Homebrew Launcher através do ponto de entrada que preferir (o menuhax irá sempre abrir o Homebrew Launcher a partir da SysNAND)
 19. Abra o TinyFormat
