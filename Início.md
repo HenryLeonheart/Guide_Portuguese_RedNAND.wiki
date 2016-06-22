@@ -19,7 +19,8 @@ Se a sua versão for anterior a 9.0.0, siga as instruções da página "Atualiza
 Se a sua versão for entre 9.0.0 e 9.1.0, não é preciso mudar nada e pode prosseguir do início. É idêntico ao 9.2.0.
 
 Se a sua versão for entre 9.0.0 e 9.2.0, comece na "Parte 1 - Homebrew" e passe à frente a maioria da "Parte 2 - Fazer Downgrade" (mais informações nessa página.)
+(As versões 9.0.0 e 9.1.0 são virtualmente idênticas à versão 9.2.0)
 
 Se a sua versão estiver entre 9.3.0 e 10.7.0, comece na "Parte 1 - Homebrew" e siga todas as instruções.
 
-**Se seguiu uma versão antiga deste guia que não incluia a SysNAND atualizada e quer mudar para esta + Luma3DS, basta restaurar o backup que fez antes de instalar o Arm9LoaderHax *(como por exemplo `sysNAND_original.bin`)* usando o Decrypt9 e seguindo o guia a partir da parte 5.**
+11.0.0: Precisa de fazer [downgrade do seu firmware com um hardmod](https://github.com/HenryLeonheart/Guide_Portuguese/wiki/Downgrade-via-Hardmod)
