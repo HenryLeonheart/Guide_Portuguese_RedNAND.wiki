@@ -10,10 +10,10 @@ Esta secção do guia faz parte da secção [Atualização para 9.2.0](https://g
 * [Cubic Ninja](http://www.amazon.com//dp/B004SG211I)
 * [code.bin](https://mega.nz/#!90ExEJBa!_w5KYJIEM4NX0C5YwjCNSkt0nR2Bj-wc9C58fB3dFu0) ([mirror](https://drive.google.com/open?id=0BzPfvjeuhqoDdjBMRGV5TW85aVk))
 * [load.bin](https://mega.nz/#!lss0VQwY!eDBMwrbpw3wapA82cNOYCJOAxYQPoHZz0AuW-dMOIqo) ([mirror](https://drive.google.com/open?id=0BzPfvjeuhqoDeF9NbVZOTjdKRlU))
-* QR Code:
-
-![QR Code](https://i.imgur.com/7Q35Tuy.png)
-
+* O código QR do Cubic Ninja para a sua versão:    
+  + [QR da versão 1.0.0](https://i.imgur.com/7Q35Tuy.png)    
+  + [QR da versão 1.1.0](https://i.imgur.com/vq8D7Mz.png)    
+  + [QR da versão 2.1.0](https://i.imgur.com/VP1D8vt.png)    
 
 #### Instruções
 
