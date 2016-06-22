@@ -39,6 +39,7 @@ Os payloads com screen-init do arm9loaderhax ligam o ecrã antes de passar o con
 * [data_input**_v2**.zip](https://mega.nz/#!RwUDVL5T!65gKJHAAVFk3R0jCA7zRFC5q5QTsL5CLoRUoqhET-WI) ([mirror](https://drive.google.com/open?id=0BzPfvjeuhqoDaU53U0MtSHlkTDA))
 * [aeskeydb.bin](https://mega.nz/#!lhMnnDRJ!1ss7wJNU6ep02nCzEBHLytZd6he79UAnvq7G9hzL2uk) ([mirror](https://drive.google.com/open?id=0BzPfvjeuhqoDdGRPbzltTzJTRzg))
 * Versão mais recente do [arm9loaderhax](https://github.com/AuroraWright/arm9loaderhax/releases)
+  + Ver os parágrafos acima sobre a explicação sobre "screeninit" e "noscreeninit"
 * Versão mais recente do [SafeA9LHInstaller](https://github.com/AuroraWright/SafeA9LHInstaller/releases)
 * Versão mais recente do [hblauncher_loader](https://github.com/yellows8/hblauncher_loader/releases)
 * Versão mais recente do [Luma3DS](https://github.com/AuroraWright/Luma3DS/releases)
@@ -60,15 +61,11 @@ Os payloads com screen-init do arm9loaderhax ligam o ecrã antes de passar o con
 7. Copie o `hblauncher_loader.cia` do zip do `hblauncher_loader` para a raíz do cartão SD
 8. Copie o `StarUpdater.cia` para a raíz do cartão SD
 9. Copie o `arm9loaderhax.bin` e a pasta `luma` do zip do Luma3DS para a raíz do cartão SD
-10. Copie o `Hourglass9.bin`do ficheiro zip Hourglass9 para a pasta `/luma/payloads/` no seu cartão SD
-11. Dentro da pasta `/luma/payloads`, renomeie o `Hourglass9.bin` para `start_Hg9.bin`
-12. Copie e substitua a pasta `3DS` do zip do EmuNAND9 para a raíz do cartão SD
-13. Copie o `EmuNAND9.bin` do zip do EmuNAND9 para a pasta `/luma/payloads/` no cartão SD
-14. Dentro da pasta `/luma/payloads`, renomeie o `EmuNAND9.bin` para `y_EmuNAND9.bin`
-15. Copie o `arm9loaderhax.bin` do zip do Uncart para a pasta `/luma/payloads/` no cartão SD
-16. **Dentro da pasta `/luma/payloads`, renomeie o `arm9loaderhax.bin` para `x_Uncart.bin`**
-17. Copie o ficheiro `aeskeydb.bin` para a raíz do cartão SD
-18. Copie o backup `emuNAND_original.bin` e o `emuNAND_original.sha` da Secção I para a raíz do cartão SD
+10. Copie o `Hourglass9.bin`do ficheiro zip Hourglass9 para a pasta `/luma/payloads/` no seu cartão SD e renomeie o ficheiro `Hourglass9.bin` para `start_Hourglass9.bin`
+11. Copie o `EmuNAND9.bin` do zip do EmuNAND9 para a pasta `/luma/payloads/` no cartão SD e renomeie o `EmuNAND9.bin` para `y_EmuNAND9.bin`
+12. Copie o `arm9loaderhax.bin` do zip do Uncart para a pasta `/luma/payloads/` no cartão SD e renomeie o `arm9loaderhax.bin` para `x_Uncart.bin`
+13. Copie o ficheiro `aeskeydb.bin` para a raíz do cartão SD
+14. Copie o backup `emuNAND_original.bin` e o `emuNAND_original.sha` da Secção I para a raíz do cartão SD
 
 ####Secção II - Instalar o Arm9LoaderHax
 
@@ -111,10 +108,9 @@ Os payloads com screen-init do arm9loaderhax ligam o ecrã antes de passar o con
 4. Reinsira o cartão SD na 3DS.
 5. Carregue no botão Y para executar o EmuNAND9
 6. Vá a "SD Format Options", e depois "Format SD..."
-7. Selecione a opção "Format SD Without EmuNAND"
-8. Ignore a mensagem sobre o `starter.bin` e continue
-9. Pressione Select no menu principal para ejetar o cartão SD
-10. Volte a colocar os ficheiros no cartão SD que guardou previamente
+7. Selecione a opção "Format SD (No EmuNAND)"
+8. Pressione Select no menu principal para ejetar o cartão SD
+9. Volte a colocar os ficheiros no cartão SD que guardou previamente
 
 ####Secção VI - Finalizar a configuração
 
@@ -148,5 +144,7 @@ Pode usar o Star Updater para atualizar o Luma3DS para a versão mais atualizada
 
 Pode atualizar a sua instalação do arm9loaderhax no futuro seguindo as seguintes instruões na página para [atualizar o arm9loaderhax](https://github.com/HenryLeonheart/Guide_Portuguese/wiki/Atualizar-o-Arm9LoaderHax)
 
-![SD Card](https://camo.githubusercontent.com/e6e8e2594d153faa5f1d085d31dbbf988faaf392/687474703a2f2f692e696d6775722e636f6d2f4f786a5843314f2e706e67)
+Para utilizar o NTR CFW, descarregue o `ntr.bin` [desta](https://github.com/44670/BootNTR/releases) página e copie o ficheiro para a raíz do cartão SD, depois instale o BootNTR.bin [desta](https://github.com/astronautlevel2/BootNTR/releases/) página.
+
+![SD Card](http://i.imgur.com/TbXejSM.png)
 
