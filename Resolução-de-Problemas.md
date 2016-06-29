@@ -19,6 +19,13 @@ Copiou o ficheiro `arm9loaderhax.bin` errado para o seu cartão SD (só era supo
    1. Copy `arm9loaderhax.bin` from the Luma3DS zip to the root of your SD card
    2. Reboot holding select and continue
 
+## <a name="ts_safe_a9lh_screen" />O SafeA9LHInstaller mostra um ecrã com falhas
+Isto acontece ocasionalmente, mas a razão é desconhecida. Os botões continuam a funcionar, mas o ecrã vai ter um aspeto com falhas.
+
+1. Siga as instruções normalmente
+   1. Pressione select e o arm9loaderhax vai ser instalado
+   2. A consola irá reiniciar
+
 ## <a name="ts_bs_rednand" />Ecrã preto quando inicia a RedNAND
 
 1. Tente fazer reset à configuração do Luma e corrija as opções.
