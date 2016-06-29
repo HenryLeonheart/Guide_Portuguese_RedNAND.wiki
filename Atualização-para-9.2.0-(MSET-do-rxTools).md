@@ -59,15 +59,16 @@ Esta secção do guia faz parte da secção [Atualização para 9.2.0](https://g
 28. Reinsira o seu cartão SD na 3DS e pressione Start para reiniciar a sua 3DS
 29. Coloque o ficheiro `rxinstaller.nds` da pasta `mset`do ficheiro zipado `RxTools-3.0-beta_2.zip` na sua flashcart da DS
 30. Inicie a sua flashcart a partir da 3DS
-31. Selecione a opção correta para a sua versão do sistema
+31. Abra o `rxinstaller.nds` usando a sua flashcart
+32. Selecione a opção correta para a sua versão do sistema
     + 4.X.X -> "4.x rxTools"
     + 6.X.X -> "6.x rxTools"
-32. Vá às Definições da Consola e depois a "Outras Definições", depois "Perfil" e depois "Perfil Nintendo DS", após isso, pressione L enquanto abre o rxTools (pressione L outra vez se tiver algum erro)
-33. Pressione para a direita até chegar a "Advanced Options"
-34. Selecione ou "Devmode" ou "Pasta Mode"
-35. A sua 3DS irá reiniciar para o menu principal
-36. Inicie a aplicação Informações sobre Saúde e Segurança (que agora é o FBI)
-37. Navegue para `sysUpdater.cia` e pressione A para instalar
-38. Pressione o botão do menu principal e abra a aplicação sysUpdater pressionando A para instalar
+33. Vá às Definições da Consola e depois a "Outras Definições", depois "Perfil" e depois "Perfil Nintendo DS", após isso, pressione L enquanto abre o rxTools (pressione L outra vez se tiver algum erro)
+34. Pressione para a direita até chegar a "Advanced Options"
+35. Selecione ou "Devmode" ou "Pasta Mode"
+36. A sua 3DS irá reiniciar para o menu principal
+37. Inicie a aplicação Informações sobre Saúde e Segurança (que agora é o FBI)
+38. Navegue para `sysUpdater.cia` e pressione A para instalar
+39. Pressione o botão do menu principal e abra a aplicação sysUpdater pressionando A para instalar
 
 Agora pode seguir o resto do guia a partir da Parte 3 [aqui](https://github.com/HenryLeonheart/Guide_Portuguese/wiki/Parte-3-%28RedNAND%29).
