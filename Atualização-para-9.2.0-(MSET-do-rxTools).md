@@ -40,34 +40,34 @@ Esta secção do guia faz parte da secção [Atualização para 9.2.0](https://g
 10. Abra a sua flashcard a partir da 3DS
 11. Inicie o `Decrypt9.nds` usando a sua flashcart e permita que seja instalado o exploit do MSET
 12. Reinicie o sistema, vá às Definições da Consola, depois a "Outras Definições" e depois a "Perfil" e por fim "Perfil Nintendo DS" para iniciar o Decrypt9.
-11. Vá a "SysNAND File Options", depois "Miscellaneous..." e selecione "Health & Safety Dump"  para descarregar o ficheiro `hs.app` **(pode usar o botão do D-Pad para Cima e para Baixo / Esquerda e Direita para mudar o nome)**
-12. Pressione Select para ejetar o cartão SD e coloque-o no computador
-13. Extraia o Universal Inject Generator e copie ambos os ficheiros `hs.app` do seu cartão SD e o `FBI.cia` da ficheiro zipado do FBI para a pasta `input`
-14. Faça duplo-clique no ficheiro `go.bat` (ou execute o ficheiro `go.sh` no Terminal do Linux, ou duplo clique no ficheiro `Mac_inject_launcher.app` nos Macs)
-15. Copie o ficheiro `FBI_inject_with_banner.app` para a raíz do cartão SDe reinsira o cartão SD na sua 3DS
-16. Pressione B no Decrypt9 e vá a "SysNAND File Options", depois  "Miscellaneous..." e selecione "Health & Safety Inject"
-17. Pressione o botão para baixo uma vez e selecione `FBI_inject_with_banner.app`, depois pressione A para injetar
-18. Volte a "EmuNAND file options" no Decrypt9 (se tiver uma)
-19. Faça backup da EmuNAND para `emuNAND.bin` (se tiver um)
-20. Vá a "SysNAND file options" no menu principal
-21. Fça backup da SysNAND para sysNAND.bin`
-22. Pressione Select no menu principal para ejetar o seu cartão SD
-23. Coloque o cartão SD no seu computador e renomeie `sysNAND.bin` e `emuNAND.bin` *se tiver uma* para `sysNAND-OLD.bin` e 
+13. Vá a "SysNAND File Options", depois "Miscellaneous..." e selecione "Health & Safety Dump"  para descarregar o ficheiro `hs.app` **(pode usar o botão do D-Pad para Cima e para Baixo / Esquerda e Direita para mudar o nome)**
+14. Pressione Select para ejetar o cartão SD e coloque-o no computador
+15. Extraia o Universal Inject Generator e copie ambos os ficheiros `hs.app` do seu cartão SD e o `FBI.cia` da ficheiro zipado do FBI para a pasta `input`
+16. Faça duplo-clique no ficheiro `go.bat` (ou execute o ficheiro `go.sh` no Terminal do Linux, ou duplo clique no ficheiro `Mac_inject_launcher.app` nos Macs)
+17. Copie o ficheiro `FBI_inject_with_banner.app` para a raíz do cartão SDe reinsira o cartão SD na sua 3DS
+18. Pressione B no Decrypt9 e vá a "SysNAND File Options", depois  "Miscellaneous..." e selecione "Health & Safety Inject"
+19. Pressione o botão para baixo uma vez e selecione `FBI_inject_with_banner.app`, depois pressione A para injetar
+20. Volte a "EmuNAND file options" no Decrypt9 (se tiver uma)
+21. Faça backup da EmuNAND para `emuNAND.bin` (se tiver um)
+22. Vá a "SysNAND file options" no menu principal
+23. Fça backup da SysNAND para sysNAND.bin`
+24. Pressione Select no menu principal para ejetar o seu cartão SD
+25. Coloque o cartão SD no seu computador e renomeie `sysNAND.bin` e `emuNAND.bin` *se tiver uma* para `sysNAND-OLD.bin` e 
 `emuNAND-OLD.bin` (se tiver uma)
-24. Copie `sysNAND-OLD.bin` e `emuNAND-OLD.bin` *se tiver uma* para um local seguro no seu computador no caso de alguma vez querer voltar a esta versão
-25. Apague `sysNAND-OLD.bin` e `emuNAND-OLD.bin` *se tiver uma* do seu cartão SD
-26. Reinsira o seu cartão SD na 3DS e pressione Start para reiniciar a sua 3DS
-27. Coloque o ficheiro `rxinstaller.nds` da pasta `mset`do ficheiro zipado `RxTools-3.0-beta_2.zip` na sua flashcart da DS
-28. Inicie a sua flashcart a partir da 3DS
-29. Selecione a opção correta para a sua versão do sistema
+26. Copie `sysNAND-OLD.bin` e `emuNAND-OLD.bin` *se tiver uma* para um local seguro no seu computador no caso de alguma vez querer voltar a esta versão
+27. Apague `sysNAND-OLD.bin` e `emuNAND-OLD.bin` *se tiver uma* do seu cartão SD
+28. Reinsira o seu cartão SD na 3DS e pressione Start para reiniciar a sua 3DS
+29. Coloque o ficheiro `rxinstaller.nds` da pasta `mset`do ficheiro zipado `RxTools-3.0-beta_2.zip` na sua flashcart da DS
+30. Inicie a sua flashcart a partir da 3DS
+31. Selecione a opção correta para a sua versão do sistema
     + 4.X.X -> "4.x rxTools"
     + 6.X.X -> "6.x rxTools"
-30. Vá às Definições da Consola e depois a "Outras Definições", depois "Perfil" e depois "Perfil Nintendo DS", após isso, pressione L enquanto abre o rxTools (pressione L outra vez se tiver algum erro)
-31. Pressione para a direita até chegar a "Advanced Options"
-32. Selecione ou "Devmode" ou "Pasta Mode"
-33. A sua 3DS irá reiniciar para o menu principal
-34. Inicie a aplicação Informações sobre Saúde e Segurança (que agora é o FBI)
-35. Navegue para `sysUpdater.cia` e pressione A para instalar
-36. Pressione o botão do menu principal e abra a aplicação sysUpdater pressionando A para instalar
+32. Vá às Definições da Consola e depois a "Outras Definições", depois "Perfil" e depois "Perfil Nintendo DS", após isso, pressione L enquanto abre o rxTools (pressione L outra vez se tiver algum erro)
+33. Pressione para a direita até chegar a "Advanced Options"
+34. Selecione ou "Devmode" ou "Pasta Mode"
+35. A sua 3DS irá reiniciar para o menu principal
+36. Inicie a aplicação Informações sobre Saúde e Segurança (que agora é o FBI)
+37. Navegue para `sysUpdater.cia` e pressione A para instalar
+38. Pressione o botão do menu principal e abra a aplicação sysUpdater pressionando A para instalar
 
 Agora pode seguir o resto do guia a partir da Parte 3 [aqui](https://github.com/HenryLeonheart/Guide_Portuguese/wiki/Parte-3-%28RedNAND%29).
