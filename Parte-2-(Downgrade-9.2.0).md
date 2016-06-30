@@ -82,10 +82,10 @@ Para uma explicação mais detalhada sobre a segurança da 3DS, veja [esta](http
 18. Se tiver um ecrã preto depois de fazer downgrade, siga este [guia de resolução de problemas](https://github.com/HenryLeonheart/Guide_Portuguese/wiki/Resolu%C3%A7%C3%A3o-de-Problemas#ts_sys_down)
 19. Quando iniciar a consola, mude o tema para qualquer outro tema, depois mude de volta para remover o menuhax
 20. Reinstale o menuhax usando o browserhax e o HomeBrew Launcher (não precisa de reconfigurar nada, basta pressionar para instalar no menuhax_manager)
-21. Verifique a sua versão nas Definições de sistema, deve estar no 9.2.0
+21. Verifique a sua versão nas Definições da Consola, deve estar no 9.2.0
 22. Inicie o Homebrew Launcher usando o ponto de entrada da sua escolha (como o menuhax)
 23. Abra o EmuNAND9 **(Isto pode ter de ser repetido algumas vezes)**
-24. Vá a EmuNAND Manager Options, e faça backup da SysNAND para `sysNAND.bin`
+24. Vá a "EmuNAND Manager Options", escolha a opção "Backup SysNAND to file" e faça backup da SysNAND para `sysNAND.bin`
 25. Pressione Select no menu principal para ejetar o cartão SD
 27. Coloque o cartão SD no computador e copie `sysNAND.bin` para um local seguro; faça backups em várias localizações; este backup vai salvá-lo de um brick se algo correr mal no futuro **(O seu backup deve ter um tamanho igual ao que aparece [nesta](https://github.com/HenryLeonheart/Guide_Portuguese/wiki/Tamanho-da-NAND) página; se não for igual, apague o backup e faça um de novo!)**
 28. Pode apagar `sysNAND.bin` do cartão SD depois de copiado para o computador
