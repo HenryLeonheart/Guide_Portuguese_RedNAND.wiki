@@ -121,7 +121,7 @@ Os payloads com screen-init do arm9loaderhax ligam o ecrã antes de passar o con
 5. Apague `sysNAND-A9LHAX.bin` e `sysNAND-A9LHAX.sha` do seu cartão SD
 6. Reinsira o cartão SD na 3DS e pressione Start para reiniciar
 7. Atualize a sua SysNAND para a versão mais recente através das definições do sistema
-8. Abra a aplicação Saúde & Segurança (que agora é o FBI)
+8. Abra a aplicação Informações sobre Saúde e Segurança (que agora é o FBI)
 9. Selecione "SD"
 10. Navegue até `hblauncher_loader.cia` e pressione A para instalar
 11. Navegue até `lumaupdate.cia` e pressione A para instalar
