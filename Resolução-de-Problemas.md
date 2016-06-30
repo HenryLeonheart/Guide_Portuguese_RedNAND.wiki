@@ -8,16 +8,16 @@ Se não consegue ligar a 3DS, por favor veja a secção relevante ao seu problem
 Os exploits baseados no browser (como o browserhax ou 2xrsa) são muitas vezes instáveis e causam "crashes" frequentementem mas muitas vezes podem ser resolvidos se seguir os seguintes passos.
 
 1. Abra o browser e depois as definições do browser
-   1. Faça scroll até ao final e carregue no botão para limpara todos os dados
+   1. Faça scroll até ao final e carregue no botão para apagar todos os dados
    2. Tente o exploit de novo
 
 ## <a name="ts_safe_a9lh" />O Sistema inicia diretamente para o SafeA9LHInstaller
 
 Copiou o ficheiro `arm9loaderhax.bin` errado para o seu cartão SD (só era suposto copiar a pasta `3ds` e o ficheiro `SafeA9LHInstaller.dat` do zip do SafeA9LHInstaller).
 
-1. Use the correct `arm9loaderhax.bin`
-   1. Copy `arm9loaderhax.bin` from the Luma3DS zip to the root of your SD card
-   2. Reboot holding select and continue
+1. Use o ficheiro `arm9loaderhax.bin`correto
+   1. Copie o ficheiro `arm9loaderhax.bin` do ficheiro zipado do Luma3DS para a raíz do cartão SD
+   2. Reinicie e pressione Select para continuar
 
 ## <a name="ts_safe_a9lh_screen" />O SafeA9LHInstaller mostra um ecrã com falhas
 Isto acontece ocasionalmente, mas a razão é desconhecida. Os botões continuam a funcionar, mas o ecrã vai ter um aspeto com falhas.
