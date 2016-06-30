@@ -41,7 +41,7 @@ Esta secção do guia faz parte da secção [Atualização para 9.2.0](https://g
     + `http://www.reboot.ms/3ds/load.html?Launcher.dat`
     + `http://dukesrg.github.io/?Decrypt9WIP.dat`
 10. Se o exploit tiver sido bem sucedido, o Decrypt9 deve ter sido aberto com sucesso
-11. Vá a "SysNAND File Options", depois "Miscellaneous..." e selecione "Health & Safety Dump" para descarregar o ficheiro `hs.app`
+11. Vá a "SysNAND Options", depois "Miscellaneous..." e selecione "Health & Safety Dump" para descarregar o ficheiro `hs.app`
 12. Pressione Select para ejetar o cartão SD e coloque-o no computador
 13. Extraia o Universal Inject Generator e copie ambos os ficheiros `hs.app` do seu cartão SD e o `FBI.cia` da ficheiro zipado do FBI para a pasta `input`
 14. Faça duplo-clique no ficheiro `go.bat` (ou execute o ficheiro `go.sh` no Terminal do Linux, ou duplo clique no ficheiro `Mac_inject_launcher.app` nos Macs)
@@ -59,11 +59,11 @@ Esta secção do guia faz parte da secção [Atualização para 9.2.0](https://g
 25. Apague `sysNAND-OLD.bin` e `emuNAND-OLD.bin` *se tiver uma* do seu cartão SD
 26. Reinsira o seu cartão SD na 3DS e pressione Start para reiniciar a sua 3DS
 27. Abra o browser e vá a `http://www.reboot.ms/3ds/load.html?rxTools.dat`
-28. Se o exploit tiver sido bem sucedido, terá iniciado o rxTools e irá pedir-lhe para pressionar o botão R, o que deve fazer
-29. Deixe instalar os ficheiros que precisa
-30. Selecione `Devmode`
+28. Pressione L enquanto inicia o RxTools (pressione L outra vez se tiver um erro)
+29. Carregue no botão para a direita até chegar a "Advanced Options"
+30. Selecione `Pasta Mode`
 31. A sua 3DS irá reiniciar para o menu principal
-32. Inicie a aplicação Saúde e Segurança (que agora é o FBI)
+32. Inicie a aplicação Informações sobre Saúde e Segurança (que agora é o FBI)
 33. Navegue para `sysUpdater.cia` e pressione A para instalar
 34. Pressione o botão do menu principal e abra a aplicação sysUpdater pressionando A para instalar
 
