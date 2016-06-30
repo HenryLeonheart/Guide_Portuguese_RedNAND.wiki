@@ -69,10 +69,10 @@ Ao arrancar a versão 2.1.0, utilizamos um exploit arm9 kernel baseado no browse
 9. Abra o Homebrew Launcher na SysNAND através do ponto de entrada da sua escolha
 10. Abra o Decrypt9 **(Poderá ter de repetir várias vezes)**, vá à opção "EmuNAND Options" e depois "Miscellaneous..." e selecione a opção "Health & Safety Dump" para extrair a aplicação Saúde & Segurança chamada `hs.app` **(Pode usar o botão para Cima / Baixo e Esquerda / Direita para mudar o nome)**
 11. Pressione Select para ejetar o cartão SD e colocá-lo no computador
-12. Extraia o Universal Inject Generater e copie o ficheiro `hs.app` do cartão SD e o `FBI.cia` do zip do FBI para a pasta `input`
+12. Extraia o Universal Inject Generator e copie o ficheiro `hs.app` do cartão SD e o `FBI.cia` do zip do FBI para a pasta `input`
 13. Faça duplo clique no`go.bat` *(ou execute `go.sh` no Terminal com o Linux / Mac)*
 14. Copie o ficheiro `FBI_inject_with_banner.app` para a raíz do cartão SD e reinsira o cartão na 3DS
-15. Pressione B no Decrypt9, vá a "Miscellaneous... (EmuNAND)" e selecione"Health & Safety Inject"
+15. Pressione B no Decrypt9, vá a "Miscellaneous... (EmuNAND)" e selecione "Health & Safety Inject"
 16. Pressione para baixo e selecione `FBI_inject_with_banner.app`, depois pressione A para injetar
 17. Vá ao menu principal e pressione Start para reiniciar
 
@@ -91,7 +91,7 @@ Ao arrancar a versão 2.1.0, utilizamos um exploit arm9 kernel baseado no browse
 ##### Secção III - Preparar a RedNAND
 
 1. Reinsira o cartão SD na 3DS, pressione Start e o botão direito ao mesmo tempo para reiniciar, inicie a 3DS e vá para a RedNAND usando qualquer CFW (se seguiu a parte 3 deste guia, deve fazer issoutlizando o CakesFW a partir do Homebrew Launcher)
-2. Inicie a aplicação de Saúde e Segurança (que agora é o FBI) na RedNAND
+2. Inicie a aplicação Informações sobre Saúde e Segurança (que agora é o FBI) na RedNAND
 3. Navegue até `TinyFormat.cia` e pressione A para instalar
 4. Pressione o botão Home para sair do FBI e depois abra o TinyFormat usando o ícone do menu principal
 5. Pressione Y para formatar a **RedNAND**
