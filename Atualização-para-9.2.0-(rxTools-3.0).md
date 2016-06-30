@@ -46,15 +46,15 @@ Esta secção do guia faz parte da secção [Atualização para 9.2.0](https://g
 13. Extraia o Universal Inject Generator e copie ambos os ficheiros `hs.app` do seu cartão SD e o `FBI.cia` da ficheiro zipado do FBI para a pasta `input`
 14. Faça duplo-clique no ficheiro `go.bat` (ou execute o ficheiro `go.sh` no Terminal do Linux, ou duplo clique no ficheiro `Mac_inject_launcher.app` nos Macs)
 15. Copie o ficheiro `FBI_inject_with_banner.app` para a raíz do cartão SD e reinsira o cartão SD na sua 3DS
-16. Pressione B no Decrypt9 e vá a "SysNAND File Options", depois  "Miscellaneous..." e selecione "Health & Safety Inject"
+16. Pressione B no Decrypt9 e vá a "SysNAND Options", depois  "Miscellaneous..." e selecione "Health & Safety Inject"
 17. Pressione o botão para baixo uma vez e selecione `FBI_inject_with_banner.app`, depois pressione A para injetar
-18. Volte a "EmuNAND file options" no Decrypt9 (se tiver uma)
-19. Faça backup da EmuNAND para `emuNAND.bin` (se tiver um)
-20. Vá a "SysNAND file options" no menu principal
+18. Volte a "EmuNAND Options" no Decrypt9, depois "EmuNAND Backup Restore..." e por fim "NAND Backup"
+19. Faça backup da EmuNAND para `emuNAND.bin`
+20. Vá a "SysNAND Options" no menu principal, depois "SysNAND Backup Restore..." e por fim "NAND Backup"
 21. Faça backup da SysNAND para sysNAND.bin`
 22. Pressione Select no menu principal para ejetar o seu cartão SD
 23. Coloque o cartão SD no seu computador e renomeie `sysNAND.bin` e `emuNAND.bin` *se tiver uma* para `sysNAND-OLD.bin` e 
-`emuNAND-OLD.bin` (se tiver uma)
+`emuNAND-OLD.bin`
 24. Copie `sysNAND-OLD.bin` e `emuNAND-OLD.bin` *se tiver uma* para um local seguro no seu computador no caso de alguma vez querer voltar a esta versão
 25. Apague `sysNAND-OLD.bin` e `emuNAND-OLD.bin` *se tiver uma* do seu cartão SD
 26. Reinsira o seu cartão SD na 3DS e pressione Start para reiniciar a sua 3DS
