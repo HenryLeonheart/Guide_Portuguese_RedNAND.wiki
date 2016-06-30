@@ -44,11 +44,11 @@ Seguindo isto, configura-se o menuhax (um exploit que usa temas personalizados) 
 
 1. Copie os conteúdos da pasta `starter` em `starter.zip` para a raíz do cartão SD.
 2. Abra o menu de temas, altere o tema para um diferente e depois altere para o original. Isto é necessário para inicializar os dados de temas.
-3. Abra a aplicação Definições
+3. Abra a aplicação Definições da Consola, depois vá a "Outras Definições" e carregue em "Data e Hora"
 4. Altere a data para `1 de Janeiro de 2000`
 5. Altere a hora para  `00:00`
 6. Inicie o navegador web e depois abra as definições do navegador o mais depressa possível
-7. Desça para baixo e carregue em Inicializar Dados (também pode-se chamar Limpar Todos os dados) o mais rápido possível
+7. Desça para baixo e carregue em "Apagar os Dados Guardados" o mais rápido possível
 8. Navegue para `http://yls8.mtheall.com/3dsbrowserhax_auto.php` na sua 3DS ou scaneie o código QR abaixo (se aparecer um barra de deslocamento, faça zoom até ao máximo e toque no extremo direito do mesmo; tal pode requerer algumas tentativas)
 
 ![browserhax_auto](https://yls8.mtheall.com/3dsbrowserhax_auto_qrcode.png)
