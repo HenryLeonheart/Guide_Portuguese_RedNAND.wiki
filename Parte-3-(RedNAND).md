@@ -59,7 +59,7 @@ De seguida, atualizaremos a RedNAND para a versão mais recente, mas não a SysN
 21. Faça a configuração inicial sem vincular o seu NNID, ele tem de continuar vinculado à RedNAND para evitar problemas
 22. Reinstale o menuhax na SysNAND dado que a formatação removeu-o
 23. Inicie a RedNAND
-24. Abra as Definições da Consola
+24. Abra as Definições da Consola, depois "Definições da Internet", depois "Definições de Ligação" e escolha a sua atual ligação à Internet, carregue em "Alterar Definições" e carregue no botão para a direita uma vez para ver o botão "DNS". Carregue no botão.
 25. Verifique que tem um "Sim" nas definições do DNS (Obtenção Automática de DNS)
 26. **Se não viu "Emu" na frente do número da versão do firmware, então não está na RedNAND, NÃO ATUALIZE, DESCUBRA O QUE ACONTECEU DE ERRADO**
 27. Atualize a sua **RedNAND** para a versão mais atualizada usando as definições de sistema da 3DS (**Quando sair das Definições do sistema / Gestão de Dados, irá voltar à SysNAND pelo que tenha a certeza de que está na RedNAND antes de atualizar!**)
