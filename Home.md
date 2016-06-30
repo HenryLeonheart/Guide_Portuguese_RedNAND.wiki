@@ -1,6 +1,6 @@
 [Guia original em inglês](https://github.com/Plailect/Guide/wiki)
 
-**Última atualização do guia: 22/06/16**
+**Última atualização do guia: 30/06/16**
 
 ### Leiam todas as páginas introdutórias antes de procederem.
 
