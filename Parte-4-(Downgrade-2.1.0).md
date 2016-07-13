@@ -97,7 +97,7 @@ Ao arrancar a versão 2.1.0, utilizamos um exploit arm9 kernel baseado no browse
 5. Pressione Y para formatar a **RedNAND**
 6. Reinicie e volte à RedNAND e complete a configuração do sistema inicial *sem* vincular um Nintendo Network ID
   + Seja paciente, o arranque depois desta formatação tem sido reportado em como pode demorar 2 minutos para alguns utilizadores!
-7. **Repita os passos 8 até 32, isto não é opcional (por outras palavras, tem de formatar a RedNAND duas vezes com o TinyFormat - se não o fizer, a sua consola pode brickar quando fizer o downgrade)**
+7. **Repita os passos 2 até 6, isto não é opcional (por outras palavras, tem de formatar a RedNAND duas vezes com o TinyFormat - se não o fizer, a sua consola pode brickar quando fizer o downgrade)**
 8. Remova qualquer modificação feitas à TWL ou o PlaiSysUpdater poderá dar erro
 (Se não faz a mínima ideia do qeu isto é, não se preocupe, a maior parte dos utilizadores não precisma de fazer isto)    
     + Para fazer isto, use o [3DNUS](https://github.com/zoltx23/3DNUS/releases) para fazer download do ficheiro stock d TWL_FIRM como um ficheiro CIA  instale-o
