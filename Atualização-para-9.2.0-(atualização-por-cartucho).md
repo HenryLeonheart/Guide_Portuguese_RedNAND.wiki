@@ -25,3 +25,5 @@ Isto **não** vai atualizar o browser do seus sistema ou instalar um browser se 
 
 Pode agora atualizar para 9.2.0 com um dos métodos apropriados na secção correta da tabela de atualização para 9.2.0 
 You can now update to 9.2.0 with one of the methods in the appropriate section of the 9.2.0 Update chart [aqui](https://github.com/HenryLeonheart/Guide_Portuguese/wiki/Atualiza%C3%A7%C3%A3o-para-9.2.0).
+
+Se está acima da versão 9.0.0, pode prosseguir para a [Parte 1 (Homebrew)](https://github.com/HenryLeonheart/Guide_Portuguese/wiki/Parte-1-%28Homebrew%29)
