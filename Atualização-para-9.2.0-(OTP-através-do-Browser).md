@@ -21,6 +21,7 @@ Esta secção do guia faz parte da secção [Atualização para 9.2.0](https://g
 
 Pode fazer agora o seguinte **nesta ordem**:
 + Atualizar para 9.2.0 através de um dos métodos na secção da tabela de atualização para o 9.2.0 relevante [aqui](https://github.com/HenryLeonheart/Guide_Portuguese/wiki/Atualização-para-9.2.0) 
++ Faça a [Parte 1 (Homebrew)](https://github.com/HenryLeonheart/Guide_Portuguese/wiki/Parte-1-%28Homebrew%29)
 + Faça a [Parte 5 Arm9LoaderHax (A9LH)](https://github.com/HenryLeonheart/Guide_Portuguese/wiki/Parte-5-%28Arm9LoaderHax%29) 
     + Copie a pasta do SafeA9LHInstaller em vez dos ficheiros arm9 e arm11
     + Abra o SafeA9LHInstaller a partir do menu de Homebrew em vez do browser
