@@ -1,6 +1,18 @@
-[Guia original em inglês](https://github.com/Plailect/Guide/wiki)
-
 **Última atualização do guia: 17/07/16**
+
+---
+
+### **[Guia original em inglês](https://github.com/Plailect/Guide/wiki)**
+
+**Outras traduções**
+
+[Para visitar este tutorial en Español, pulsa aquí (traducido por Fernando51 e Armastan).](https://github.com/Armastan/Guia/wiki)    
+[Pour visiter ce tutoriel en français, cliquez ici (traduit par Ginkyway).](https://github.com/Ginkyway/Guide/wiki/Accueil)         
+[Für den Deutschen Guide klickt hier (Übersetzt von Konsolenumbau.Expert).](https://github.com/KonsoleHL/Guide/wiki)    
+[如需查看本教程的中文版，请点击这里（由majia67翻译）](
+https://github.com/majia67/3DS-ARM9LoaderHax-Guide/wiki/)
+
+---
 
 ### Leiam todas as páginas introdutórias antes de procederem.
 
