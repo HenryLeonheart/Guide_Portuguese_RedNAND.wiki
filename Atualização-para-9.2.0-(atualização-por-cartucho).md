@@ -10,7 +10,7 @@ Esta secção do guia faz parte da secção [Atualização para 9.2.0](https://g
 
 #### O que é necessário
 
-* Um cartucho de um jogo que contenha a [versão](http://www.3dsdb.com/) especificado na tabela anterior
+* Um cartucho de um jogo que contenha a [versão](http://www.3dsdb.com/) especificada na tabela anterior
 
 #### Instruções
 
