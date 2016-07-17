@@ -9,14 +9,19 @@ O Homebrew Launcher tem vários pontos de entrada diferentes, ou métodos de arr
 
 10.6.0 e 11.0.0, ou tem uma versão do browser (o último número do firmware como por exemplo 11.0.0**-33**) mais baixo que **-20**: Tem de usar as seguintes instruções para pontos de acesso alternativos em vez da parte 1.
 
+Use as seguintes instruções para os vários pontos de acesso alternativos _em vez_ da Parte 1 (dado que o Browserhax e o Menuhax foram corrigidos na versão 10.6.0 e versões com menos do que -20 não podem ser usadas com o Browserhax.)
+
 + [ninjhax](http://smealum.github.io/ninjhax2/) (requer o jogo Cubic Ninja)
 + [smashbroshax](https://gbatemp.net/threads/tutorial-using-smashhax-with-linux.397194/) (requer o Super Smash Bros e **só funciona na New 3DS**)
 + [oot3dhax](https://github.com/yellows8/oot3dhax) (requer o jogo Ocarina of Time 3D e ou um Powersaves ou outra 3DS que já tenha o Homebrew Launcher)
 + [supermysterychunkhax](https://smd.salthax.org/) (requer o jogo Pokémon Super Mystery Dungeon e outra 3DS que tenha o Homebrew Launcher)
 + [freakyhax](https://plutooo.github.io/freakyhax/) (requer o jogo Freakyforms Deluxe)
 + [basehaxx](https://mrnbayoh.github.io/basehaxx/) (requer o Pokémon Omega Ruby/Alpha Sapphire entre a versão 1.0 e 1.4 com acesso às bases secretas e outra 3DS que tenha o Homebrew Launcher)
++ [BASICSploit](https://mrnbayoh.github.io/basicsploit/) (requer o SmileBASIC)
 
 **11.0.0: TEM de ter ter feito um downgrade através de um hardmod para poder completar a parte 2 a seguir.**
+
+<9.0.0: Pode encontrar instruções para atualizar para o firmware 9.2.0-20 [aqui](https://github.com/HenryLeonheart/Guide_Portuguese/wiki/Atualiza%C3%A7%C3%A3o-para-9.2.0). O Browserhax não funciona nas versões anteriores a 9.0.0.
 
 Se utiliza um jogo como método de entrada, necessita de entrar no Homebrew Launcher através dele em vez do browserhax ou menuhax enquanto estiver na versão 10.6.0/10.7.0. Após completar o downgrade inicial para a versão 9.2.0, já não necessita do jogo para completar o resto do guia.
 
@@ -52,8 +57,9 @@ Seguindo isto, configura-se o menuhax (um exploit que usa temas personalizados) 
 8. Navegue para `http://yls8.mtheall.com/3dsbrowserhax_auto.php` na sua 3DS ou scaneie o código QR abaixo (se aparecer um barra de deslocamento, faça zoom até ao máximo e toque no extremo direito do mesmo; tal pode requerer algumas tentativas)
 
 ![browserhax_auto](https://yls8.mtheall.com/3dsbrowserhax_auto_qrcode.png)
-
+    
 + Se tiver algum erro, siga [este guia de resolução de problemas](https://github.com/HenryLeonheart/Guide_Portuguese/wiki/Resolu%C3%A7%C3%A3o-de-Problemas#ts_browser)
+
 
 9. A sua consola deverá abrir o homebrew menu
 10. Abra a aplicação menuhax_manager 
