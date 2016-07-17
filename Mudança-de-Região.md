@@ -24,7 +24,7 @@ _Para a eShop estar funcional (Apenas para a Old 3DS/2DS, as New 3DS não conseg
 ) ([Mirror](https://drive.google.com/file/d/0BzPfvjeuhqoDT0oxaGxPSmJ5Rlk/view?usp=sharing))    
  +    [Old 3DS or 2DS 9.2.0 - JAP](https://mega.nz/#!dxMUgTDL!sWvpVP4yWL_H66sOMG9VCJh3xMGG0_GgaX22gTpRE24
 ) ([Mirror](https://drive.google.com/file/d/0BzPfvjeuhqoDNnNrXzh4UlFPNzQ/view?usp=sharing))    
- +    [Old 3DS or 2DS 9.2.0 - USA](https://mega.nz/#!VsMTFDIR!-TfpWoCcCN   
+ +    [Old 3DS or 2DS 9.2.0 - USA](https://mega.nz/#!VsMTFDIR!-TfpWoCcCNEky-EfWHFDb1Cf6Ob0VJL0oF01J2YD2Cs) ([Mirror](https://drive.google.com/file/d/0BzPfvjeuhqoDRVY4YWVsMjVqTkU/view?usp=sharing))    
 
 #### Instruções
 
@@ -37,7 +37,7 @@ _Para a eShop estar funcional (Apenas para a Old 3DS/2DS, as New 3DS não conseg
 5. Apague qualquer pasta `updates` do seu cartão SD se tiver alguma
 6. Copie a pasta `updates` do zip do firmware 9.2.0 para a raíz do cartão SD
 7. Ejete o cartão SD e coloque-o na 3DS
-8. Use o FBI para instalar o `sysUpdater.cia` e o `FBI.cia` *(tome nota de qual FBI foi instalado como CIA e qual foi injetado na Saúde & Segurança)*
+8. Use o FBI para instalar o `sysUpdater.cia` e o `FBI.cia`
 9. Volte ao menu principal e abra o sysUpdater
 10. Pressione Y para fazer downgrade para a região que pretende mudar
 11. Se tiver algum erro antes da instalação, desligue a consola ao carregar no botão de energia e tente novamente (isto pode levar algumas tentativas até funcionar)
@@ -48,8 +48,8 @@ _Para a eShop estar funcional (Apenas para a Old 3DS/2DS, as New 3DS não conseg
 15. Pressione Y no ficheiro `SecureInfo_A` para copiá-lo
 16. Pressione Y para colar uma cópia do `SecureInfo_A`
 17. Selecione "Copy path(s)"
-18. Pressione A para desbloquear a escrita na SysNAND e 
-19. Use o D-Pad para renomear o ficheiro  para `SecureInfo_C`, pressionando A quando estiver pronto (substitua qualquer `SecureInfo_A` existente)
+18. Pressione A para desbloquear a escrita na SysNAND e depois pressione a combinação de teclas dada
+19. Use o D-Pad para renomear o ficheiro  para `SecureInfo_C`, pressionando A quando estiver pronto (substitua qualquer `SecureInfo_C` existente)
 20. Faça scroll até o `SecureInfo_C` que acabou de colar
 21. Pressione A no `SecureInfo_C` e selecione "Show in Hexeditor"
 22. Pressione A para continuar
@@ -63,7 +63,7 @@ _Para a eShop estar funcional (Apenas para a Old 3DS/2DS, as New 3DS não conseg
 27. Pressione B para sair do modo de edição e pressione B novamente para voltar ao diretório
 28. Deve ver um `SecureInfo_A` e um `SecureInfo_C` se tudo tiver sido feito corretamente (`SecureInfo_C` é usado em vez do `SecureInfo_A` quando usa o Luma3DS se detetar o ficheiro quando a consola inicia)
 29. Pressione Start para reiniciar
-30. Inicie o FBI que foi instalado via CIA
+30. Inicie o FBI
 31. Navegue para o menu "Titles"
 
 Faça scroll passado os títulos verdes até ver os títulos a vermelho. Estes são os títulos do sistema instalados na mem´roia flash do seu dispositivo, não no cartão SD. Para muitos, mas não todos, estes títulos do sistema a vermelho vão ter um "Código" no ecrã superior.
