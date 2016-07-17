@@ -38,7 +38,7 @@ De seguida, atualizaremos a RedNAND para a versão mais recente, mas não a SysN
 2. Copie e substitua a pasta `3ds` do ficheiro zipado EmuNAND9 zip para a raíz do cartão SD
 3. Copie e substitua a pasta `3ds` do ficheiro zipado TinyFormat para a raíz do cartão SD
 4. **Faça Backup de todos os ficheiros no cartão SD para o computador, todos os ficheiros serão eliminados no próximo passo**
-5. Reinsira o cartão SD na 3DS, abra o Homebrew Launcher com o ponto de entrada à sua escolha
+5. Reinsira o cartão SD na 3DS, ligue-a e depois abra o Homebrew Launcher com o ponto de entrada à sua escolha
 6. Abra o EmuNAND9 **(Isto pode ter de ser repetido algumas vezes - se mesmo assim não funcionar, tente refazer o downgrade para verificar que está tudo bem)**
 7. Selecione a opção "Complete RedNAND setup"
 8. Ignore a mensagem sobre o `starter.bin` e pressione A para continuar
@@ -56,7 +56,7 @@ De seguida, atualizaremos a RedNAND para a versão mais recente, mas não a SysN
 18. Reinicie a consola para ir para a SysNAND e vá de novo ao Homebrew Launcher através do ponto de entrada que preferir (o menuhax irá sempre abrir o Homebrew Launcher a partir da SysNAND)
 19. Abra o TinyFormat
 20. Pressione o botão Y para formatar a sua SysNAND (Não se preocupe, está tudo guardado na RedNAND)
-21. Faça a configuração inicial sem vincular o seu NNID, ele tem de continuar vinculado à RedNAND para evitar problemas
+21. Faça a configuração inicial sem vincular o seu Nintendo Network ID (NNID), ele tem de continuar vinculado à RedNAND para evitar problemas
 22. Reinstale o menuhax na SysNAND dado que a formatação removeu-o
 23. Inicie a RedNAND
 24. Abra as Definições da Consola, depois "Definições da Internet", depois "Definições de Ligação" e escolha a sua atual ligação à Internet, carregue em "Alterar Definições" e carregue no botão para a direita uma vez para ver o botão "DNS". Carregue no botão.
