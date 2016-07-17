@@ -7,13 +7,16 @@ Tome nota que os termos EmuNAND e RedNAND referem-se a métodos ligeiramente dif
 Esta secção do guia faz parte da secção [Atualização para 9.2.0](https://github.com/HenryLeonheart/Guide_Portuguese/wiki/Atualiza%C3%A7%C3%A3o-para-9.2.0)
 
 #### O que é necessário
+   
 * [Cubic Ninja](http://www.amazon.com//dp/B004SG211I)
 * [code.bin](https://mega.nz/#!90ExEJBa!_w5KYJIEM4NX0C5YwjCNSkt0nR2Bj-wc9C58fB3dFu0) ([mirror](https://drive.google.com/open?id=0BzPfvjeuhqoDdjBMRGV5TW85aVk))
 * [load.bin](https://mega.nz/#!lss0VQwY!eDBMwrbpw3wapA82cNOYCJOAxYQPoHZz0AuW-dMOIqo) ([mirror](https://drive.google.com/open?id=0BzPfvjeuhqoDeF9NbVZOTjdKRlU))
 * O código QR do Cubic Ninja para a sua versão:    
-  + [QR da versão 1.0.0](https://i.imgur.com/7Q35Tuy.png)    
-  + [QR da versão 1.1.0](https://i.imgur.com/vq8D7Mz.png)    
-  + [QR da versão 2.1.0](https://i.imgur.com/VP1D8vt.png)    
+  + [1.0.0 QR](https://i.imgur.com/7Q35Tuy.png)    
+  + [1.1.0 QR](https://i.imgur.com/vq8D7Mz.png)    
+  + [2.1.0 QR](https://i.imgur.com/VP1D8vt.png)    
+  + [2.2.0 QR](https://i.imgur.com/hGnRAq8.png)    
+
 
 #### Instruções
 
@@ -29,6 +32,7 @@ Esta secção do guia faz parte da secção [Atualização para 9.2.0](https://g
 
 Pode fazer agora o seguinte **nesta ordem**:
 + Atualizar para 9.2.0 através de um dos métodos na secção da tabela de atualização para o 9.2.0 relevante [aqui](https://github.com/HenryLeonheart/Guide_Portuguese/wiki/Atualização-para-9.2.0) 
++ Faça a [Parte 1 (Homebrew)](https://github.com/HenryLeonheart/Guide_Portuguese/wiki/Parte-1-%28Homebrew%29)
 + Faça a [Parte 5 Arm9LoaderHax (A9LH)](https://github.com/HenryLeonheart/Guide_Portuguese/wiki/Parte-5-%28Arm9LoaderHax%29) 
     + Copie a pasta do SafeA9LHInstaller em vez dos ficheiros arm9 e arm11
     + Abra o SafeA9LHInstaller a partir do menu de Homebrew em vez do browser
