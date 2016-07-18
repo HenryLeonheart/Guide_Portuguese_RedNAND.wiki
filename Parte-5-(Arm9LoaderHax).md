@@ -1,4 +1,4 @@
-**Não pode usar o OTP de outra consola ou vai brickar GARANTIDAMENTE.**
+**Não pode usar o OTP de outra consola ou vai bloquear a consola GARANTIDAMENTE.**
 
 O passo final deste guia é instalar o Arm9LoaderHax e configurar o Luma3DS para executar milissegundos após o iniciar da consola. Isto é feito com o SafeA9LHInstaller da [AuroraWright](https://github.com/AuroraWright/).
 
@@ -46,6 +46,7 @@ Os payloads com screen-init do arm9loaderhax ligam o ecrã antes de passar o con
 * Versão mais recente do [Decrypt9WIP](https://github.com/d0k3/Decrypt9WIP/releases)
 * Versão mais recente do [Luma3DS Updater](https://github.com/Hamcha/lumaupdate/releases)
 * Versão mais recente do [DspDump](https://github.com/Cruel/DspDump/releases)
+* Versão mais recente do [FBI](https://github.com/Steveice10/FBI/releases/)
 
 ####Instruções
 
@@ -59,13 +60,14 @@ Os payloads com screen-init do arm9loaderhax ligam o ecrã antes de passar o con
 6. Copie os ficheiros `arm11.bin` e `arm9.bin` do ficheiro zip do SafeA9LHInstaller zip para a raíz do cartão SD
 7. Copie o `hblauncher_loader.cia` do zip do `hblauncher_loader` para a raíz do cartão SD
 8. Copie o `lumaupdate.cia` do zip do Luma3DS Updater para a raíz do cartão SD
-9. Copie o `arm9loaderhax.bin` e a pasta `luma` do zip do Luma3DS para a raíz do cartão SD
-10. Copie o `Hourglass9.bin`do ficheiro zip Hourglass9 para a pasta `/luma/payloads/` no seu cartão SD e renomeie o ficheiro `Hourglass9.bin` para `start_Hourglass9.bin`
-11. Copie o `EmuNAND9.bin` do zip do EmuNAND9 para a pasta `/luma/payloads/` no cartão SD e renomeie o `EmuNAND9.bin` para `y_EmuNAND9.bin`
-12. Copie o Decrypt9WIP.bin` do zip do Decrypt9WIP para a pasta `/luma/payloads/` no cartão SD e renomeie o `Decrypt9WIP.bin` para `x_Decrypt9WIP.bin`
-13. Copie o ficheiro `aeskeydb.bin` para a raíz do cartão SD
-14. Copie o ficheiro `DspDump.3dsx` para a pasta `/3ds/` do seu cartão SD
-15. Copie o backup `emuNAND_original.bin` e o `emuNAND_original.sha` da Secção II da Parte 4 para a raíz do cartão SD
+9. Copie o `FBI.cia` do zip do  FBI para a raíz do cartão SD
+10. Copie o `arm9loaderhax.bin` e a pasta `luma` do zip do Luma3DS para a raíz do cartão SD
+11. Copie o `Hourglass9.bin`do zip do Hourglass9 para a pasta `/luma/payloads/` no seu cartão SD e renomeie o ficheiro `Hourglass9.bin` para `start_Hourglass9.bin`
+12. Copie o `EmuNAND9.bin` do zip do EmuNAND9 para a pasta `/luma/payloads/` no cartão SD e renomeie o `EmuNAND9.bin` para `y_EmuNAND9.bin`
+13. Copie o Decrypt9WIP.bin` do zip do Decrypt9WIP para a pasta `/luma/payloads/` no cartão SD e renomeie o `Decrypt9WIP.bin` para `x_Decrypt9WIP.bin`
+14. Copie o ficheiro `aeskeydb.bin` para a raíz do cartão SD
+15. Copie o ficheiro `DspDump.3dsx` para a pasta `/3ds/` do seu cartão SD
+16. Copie o backup `emuNAND_original.bin` e o `emuNAND_original.sha` da Secção II da Parte 4 para a raíz do cartão SD
 
 ##### Secção II - Instalar o Arm9LoaderHax
 
@@ -121,19 +123,23 @@ Os payloads com screen-init do arm9loaderhax ligam o ecrã antes de passar o con
 1. Reinsira o cartão SD na 3DS
 2. A partir do menu "EmuNAND Manager Options", faça um backup da SysNAND chamado `sysNAND.bin`
 3. Pressione Select no menu principal para ejetar o cartão SD e coloque-o no computador
-4. Renomeie `sysNAND.bin` para `sysNAND-A9LHAX.bin`, `sysNAND.sha` para `sysNAND-A9LHAX.sha` e copie ambos para um local seguro no seu computador; este é um backup que já inclui o Arm9LoaderHax **(O seu backup deve ter o tamanho exato que aparece [nesta](https://github.com/HenryLeonheart/Guide_Portuguese/wiki/Tamanho-da-NAND) página; se não for igual, apague o backup e faça um de novo!)**
+4. Renomeie `sysNAND.bin` para `sysNAND-A9LHAX.bin` e `sysNAND.sha` para `sysNAND-A9LHAX.sha` e copie ambos para um local seguro no seu computador; este é um backup que já inclui o Arm9LoaderHax **(O seu backup deve ter o tamanho exato que aparece [nesta](https://github.com/HenryLeonheart/Guide_Portuguese/wiki/Tamanho-da-NAND) página; se não for igual, apague o backup e faça um de novo!)**
 5. Apague `sysNAND-A9LHAX.bin` e `sysNAND-A9LHAX.sha` do seu cartão SD
 6. Reinsira o cartão SD na 3DS e pressione Start para reiniciar
 7. Atualize a sua SysNAND para a versão mais recente através das definições do sistema
 8. Abra a aplicação Informações sobre Saúde e Segurança (que agora é o FBI)
 9. Selecione "SD"
-10. Navegue até `hblauncher_loader.cia` e pressione A para instalar
-11. Navegue até `lumaupdate.cia` e pressione A para instalar
-12. Saia com o botão do menu principal
-13. Execute o Homebrew Launcher a partir do ícone do menu principal pelo menos uma vez para descarregar o payload
-14. Selecione o "DSP Dump"
-15. Pressione Start quando pedir para sair
-16. Reinicie!
+10. Navegue até `FBI.cia` e pressione A para instalar
+11. Navegue até `hblauncher_loader.cia` e pressione A para instalar
+12. Navegue até `lumaupdate.cia` e pressione A para instalar
+13. Saia com o botão do menu principal
+14. Execute o Homebrew Launcher a partir do ícone do menu principal pelo menos uma vez para descarregar o payload
+15. Selecione o "DSP Dump"
+16. Pressione Start quando pedir para sair
+17. Reinicie e mantenha pressionado o botão Start para iniciar o Hourglass9
+18. Vá a "SysNAND Backup/Restore" e selecione "Health&Safety Inject"
+19. Selecione o ficheiro `hs.app` (o original da Parte 4) e pressione A para confirmar a injeção
+20. Pressione Start no menu principal para reiniciar!
 
 Se tudo correu de acordo com o plano, o Arm9LoaderHax foi instalado na sua consola, a sua RedNAND foi copiada para a sua SysNAND, já não vai precisar da RedNAND, tem um instalador de CIAs e pode executar homebrews através do Homebrew Launcher que esta no seu menu principal. A sua consola agora entra automaticamente no CFW
 
