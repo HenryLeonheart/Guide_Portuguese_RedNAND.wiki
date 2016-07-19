@@ -49,22 +49,23 @@ _Para a eShop estar funcional (Apenas para a Old 3DS/2DS, as New 3DS não conseg
 16. Pressione Y para colar uma cópia do `SecureInfo_A`
 17. Selecione "Copy path(s)"
 18. Pressione A para desbloquear a escrita na SysNAND e depois pressione a combinação de teclas dada
-19. Use o D-Pad para renomear o ficheiro  para `SecureInfo_C`, pressionando A quando estiver pronto (substitua qualquer `SecureInfo_C` existente)
-20. Faça scroll até o `SecureInfo_C` que acabou de colar
-21. Pressione A no `SecureInfo_C` e selecione "Show in Hexeditor"
-22. Pressione A para continuar
-23. Pressione A para entrar no modo de edição
-24. Vá ao início da linha 00000100 e pressione A
-25. Mantenha carregado o botão A enquanto pressiona para Cima ou para Baixo no D-Pad para editar o número
-26. Vá ao inicio da linha 00000100 e mude o primeiro par de números para um dos seguintes pares que correspondem à *região que pretende mudar*:
+19. Selecione "Choose new name"
+20. Use o D-Pad para renomear o ficheiro  para `SecureInfo_C`, pressionando A quando estiver pronto (substitua qualquer `SecureInfo_C` existente)
+21. Faça scroll até o `SecureInfo_C` que acabou de colar
+22. Pressione A no `SecureInfo_C` e selecione "Show in Hexeditor"
+23. Pressione A para continuar
+24. Pressione A para entrar no modo de edição
+25. Vá ao início da linha 00000100 e pressione A
+26. Mantenha carregado o botão A enquanto pressiona para Cima ou para Baixo no D-Pad para editar o número
+27. Vá ao inicio da linha 00000100 e mude o primeiro par de números para um dos seguintes pares que correspondem à *região que pretende mudar*:
     - "00" : JPN
     - "01" : USA
     - "02" : EUR
-27. Pressione B para sair do modo de edição e pressione B novamente para voltar ao diretório
-28. Deve ver um `SecureInfo_A` e um `SecureInfo_C` se tudo tiver sido feito corretamente (`SecureInfo_C` é usado em vez do `SecureInfo_A` quando usa o Luma3DS se detetar o ficheiro quando a consola inicia)
-29. Pressione Start para reiniciar
-30. Inicie o FBI
-31. Navegue para o menu "Titles"
+28. Pressione B para sair do modo de edição e pressione B novamente para voltar ao diretório
+29. Deve ver um `SecureInfo_A` e um `SecureInfo_C` se tudo tiver sido feito corretamente (`SecureInfo_C` é usado em vez do `SecureInfo_A` quando usa o Luma3DS se detetar o ficheiro quando a consola inicia)
+30. Pressione Start para reiniciar
+31. Inicie o FBI
+32. Navegue para o menu "Titles"
 
 Faça scroll passado os títulos verdes até ver os títulos a vermelho. Estes são os títulos do sistema instalados na mem´roia flash do seu dispositivo, não no cartão SD. Para muitos, mas não todos, estes títulos do sistema a vermelho vão ter um "Código" no ecrã superior.
 
@@ -84,4 +85,4 @@ Pode atualizar a sua consola agora para a versão mais recente no seu CFW SysNAN
 
 Se tiver algum erro estranho (especialmente se relacionado com o Super Smash Bros ou Monster Hunter 4 se estiver numa Old 3DS), faça um backup da SysNAND, depois faça backup do cartão SD e tente fazer uma formatação do sistema.
 
-_Para a eShop estAR funcional (Apenas para a Old 3DS/2DS, as New 3DS não conseguem aceder a eShop depois de mudar a região), TEM de apagar a [sua conta da eShop](https://www.nintendo.pt/Assistencia/Nintendo-3DS-e-Nintendo-2DS/Utiliza-ccedil-atilde-o/Nintendo-eShop/Apagar-a-conta-na-Nintendo-eShop/Apagar-a-conta-na-Nintendo-eShop-241407.html) e depois formatar o sistema assim que tiver terminado todos os passos. Vai perder todos os dados como jogos, DLC, temas e saves (a não ser que os guarde com algo como [JK Save Manager](https://gbatemp.net/threads/release-jks-savemanager-homebrew-cia-save-manager.413143/))_
+_Para a eShop estar funcional (Apenas para a Old 3DS/2DS, as New 3DS não conseguem aceder a eShop depois de mudar a região), TEM de apagar a [sua conta da eShop](https://www.nintendo.pt/Assistencia/Nintendo-3DS-e-Nintendo-2DS/Utiliza-ccedil-atilde-o/Nintendo-eShop/Apagar-a-conta-na-Nintendo-eShop/Apagar-a-conta-na-Nintendo-eShop-241407.html) e depois formatar o sistema assim que tiver terminado todos os passos. Vai perder todos os dados como jogos, DLC, temas e saves (a não ser que os guarde com algo como [JK Save Manager](https://gbatemp.net/threads/release-jks-savemanager-homebrew-cia-save-manager.413143/))_
