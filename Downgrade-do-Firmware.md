@@ -12,5 +12,4 @@ Isto vai funcionar tanto na New 3DS como na Old 3DS (no entanto, o método do DS
 
 Use [esta](https://github.com/HenryLeonheart/Guide_Portuguese/wiki/Downgrade-via-Hardmod) hiperligação para seguir as instruções necessárias para fazer downgrade do seu firmware com um [hardmod](https://gbatemp.net/threads/414498/).  
 
-Use  
 Use [esta](https://github.com/HenryLeonheart/Guide_Portuguese/wiki/Downgrade-via-DSiWare) hiperligação para seguir as instruções necessárias para fazer downgrade do seu firmware com DSiWare e uma consola que já tenha CFW instalado.
