@@ -1,135 +1,136 @@
-#### Fieldrunners will only work for the USA region due to missing save files. If *anyone* has fieldrunhax installed on a EUR Region DSi, please extract the save using [this tool](https://gbatemp.net/attachments/dsi_sav_extract-zip.22221/), upload it, and create a github issue with the link
+#### O Fieldrunners funciona apenas com a região EUA devido à falta de saves de outras regões. Se *alguém* tiver o fieldrunhax instalado numa DSi da região EUR, por favor extraia o save usando [esta ferramenta](https://gbatemp.net/attachments/dsi_sav_extract-zip.22221/), faça upload e crie um "Issue" no Github com o link.
 
-The version of autofirm used in this guide was modified from [Raugo](https://gbatemp.net/members/356694/)'s original autofirm by [Reboot.ms](https://www.reboot.ms/forum/threads/2403/), it is being rehosted [with permission](http://archive.is/KOrWp)
+A versão do autofirm usada neste guia do [Raugo](https://gbatemp.net/members/356694/) é uma versã modificada do autofirm do [Reboot.ms](https://www.reboot.ms/forum/threads/2403/), está a ser rehospedada [com permissão](http://archive.is/KOrWp).
 
-If you are on 11.0.0, you must follow this guide to downgrade your NATIVE_FIRM using DSiWare and a second 3DS which has already has a Custom Firmware installed on it in order to dump and restore your NAND.    
+Se está na versão 11.0.0, deve seguir este guia para fazer downgrade do seu NATIVE_FIRM usando DSiWare e uma segunda 3DS que já tenha Custom Firware instalado nela de modo a que posso descarregar e restaurar a sua NAND.
 
-If you are below version 9.0.0 then you should follow [this](https://github.com/Plailect/plailect.github.io/wiki/9.2.0-Update) guide instead to update.    
+Se está numa versão anterior a 9.0.0, deve seguir [esta](https://github.com/HenryLeonheart/Guide_Portuguese/wiki/Atualiza%C3%A7%C3%A3o-para-9.2.0) página para atualizar para 9.2.0.    
 
-If you are between 9.0.0 and 10.7.0 you can just follow the instructions [here](https://github.com/Plailect/plailect.github.io/wiki/Get-Started).    
+Se está numa versão entre 9.0.0 e 10.7.0, pode simplesmente seguir [estas](https://github.com/HenryLeonheart/Guide_Portuguese/wiki/In%C3%ADcio) instruções.  
 
-This is a currently working implementation of the "FIRM partitions known-plaintext" exploit detailed [here](https://www.3dbrew.org/wiki/3DS_System_Flaws).
+Este método, é uma implementação do exploit "FIRM partitions known-plaintext" detalhado [aqui](https://www.3dbrew.org/wiki/3DS_System_Flaws).
 
-This guide will assume the CFW 3DS is running arm9loaderhax and was setup with this guide, but will work (with slight modifications) on systems running an EmuNAND or RedNAND.
+Este guia vai assumir que já tem uma 3DS com CFW com o arm9laoderhax já configurado com este guia, mas irá funcionar (com algumas modificações) em sistemas que tenham uma EmuNAND ou RedNAND.
 
-This exploit requires you to [System Transfer](http://en-americas-support.nintendo.com/app/answers/detail/a_id/13996/) from a CFW 3DS to a stock 3DS as part of the steps. System Transfers will only work in the following directions *only*:
+Este explot requer que faça uma [Transferência de dados](https://www.nintendo.pt/Assistencia/New-Nintendo-3DS-e-New-Nintendo-3DS-XL/Transferencia-de-dados-entre-consolas/Guia-de-transferencia-de-dados-passo-a-passo/Guia-de-transferencia-de-dados-passo-a-passo-956502.html) de uma 3DS com CFW para uma 3DS stock como parte dos passos. Transferências de dados **apenas** podem ser feitas nos seguintes sentidos:
   + New 3DS -> New 3DS
   + Old 3DS -> Old 3DS
   + Old 3DS -> New 3DS
 
-Both systems MUST be from the same region.
+Ambos os sistemas TÊM de ser da mesma região.
 
-System Transfers can only be performed once a week.
+As Transferências de dados podem ser feitas apenas uma vez por semana.
 
-**After following these instructions on version 11.0.0, you must have an alternate entrypoint such as one of the ones detailed in [Get Started](https://github.com/Plailect/Guide/wiki/Get-Started) in order to enter the homebrew launcher and downgrade.**
+**Depois de seguir estas instruções na versão 11.0.0, deve ter um ponto de acesso alternativo como um dos detalhados no 
+[Início](https://github.com/HenryLeonheart/Guide_Portuguese/wiki/In%C3%ADcio) de maneira a que possa entrar no Homebrew Launcher para fazer downgrade.**
 
-#### What you need
+#### O que é necessário
 
-* Two 3DS systems
-  + **3DS #1**: the 3DS running some kind of custom firmware (arm9loaderhax or some form of EmuNAND/RedNAND)
-  + **3DS #2**: the 3DS on stock firmware  
-* A legitimately purchased copy of one of the follwing exploitable DSiWare games on **3DS #1** (a pirated copy of the game will **not** work)
-  + **Fieldrunners**: Works for **USA** (EUR save missing and never released for JPN)
-  + **Legends of Exidia**: Works for **USA + EUR** (JPN title pulled from eShop)
-* The exploited save for your game and region:
-  + Fieldrunners USA Region: [`public.sav`](https://mega.nz/#!I5ljGDiD!wIVzpWxMVmj1u-n4do_5qRleawwCVySyYAx11ydt3UA) ([mirror](https://drive.google.com/open?id=0BzPfvjeuhqoDTk1oOW9od09OVWM))
-  + Fieldrunners EUR Region: `MISSING!`
-  + Legends of Exidia ALL Regions: [`public.sav`](https://mega.nz/#!FxNDBDDJ!mLAhdDyd5HcMFYaqcOI0ydiDDzTQ4VWPh_DE5kmEpXs) ([mirror](https://drive.google.com/open?id=0B32_U2tx5LXfdmNGMU03dkNoWWM))
-* The latest release of [GodMode9](https://github.com/d0k3/GodMode9/releases)
+* Duas 3DS
+  + **3DS #1**: Esta 3DS têm de ter algum Custom Firmware (arm9loaderhax ou EmuNAND/RedNAND)
+  + **3DS #2**: Esta 3DS tem de ser stock (sem modificações)
+* Uma compra legitima de um dos seguintes jogos na **3DS #1** (uma cópia pirateada do jogo **irá** funcionar)
+  + **Fieldrunners**: Funciona na região **USA** (save da região EUR ainda não existe e nunca foi lançada uma versão para a região JPN)
+  + **Legends of Exidia**: Funciona na região **USA** (título da região JPN retirado da eShop)
+* Um save com o exploit para o seu jogo e região:
+  + Fieldrunners Região USA: [`public.sav`](https://mega.nz/#!I5ljGDiD!wIVzpWxMVmj1u-n4do_5qRleawwCVySyYAx11ydt3UA) ([mirror](https://drive.google.com/open?id=0BzPfvjeuhqoDTk1oOW9od09OVWM))
+  + Fieldrunners Região EUR: `MISSING!`
+  + Legends of Exidia TODAS as regiões: [`public.sav`](https://mega.nz/#!FxNDBDDJ!mLAhdDyd5HcMFYaqcOI0ydiDDzTQ4VWPh_DE5kmEpXs) ([mirror](https://drive.google.com/open?id=0B32_U2tx5LXfdmNGMU03dkNoWWM))
+* Versão mais recente do [GodMode9](https://github.com/d0k3/GodMode9/releases)
 * fwTool 1.6.0: [`boot.nds`](https://mega.nz/#!A09F1LqZ!J2Co681BrnDiMe9LCdiemUCU-70pKx4aITYek2XkxII) ([mirror](https://drive.google.com/open?id=0BzPfvjeuhqoDZlNVR2x4VzBoVG8))
 * [Autofirm 11.0 - Reboot edition](https://mega.nz/#!dl8ASTjB!2jsKbAYTAlspHhxYCt9Wzvia74xEvgtzGQxGLe3TJiM) ([mirror](https://drive.google.com/open?id=0BzPfvjeuhqoDRTlwYUQ1NDJoVlk))
-* The 10.4.0 and 11.0.0 decrypted NATIVE_FIRM CIAs for your device:
+* Os CIAs do NATIVE_FIRM da sua consola das versões 10.4.0 e 11.0.0:
     + [Old 3DS 10.4.0 - 0004013800000002 v23341](https://mega.nz/#!I5EmyCZC!pU-bG9Esg30LINlasTP43Sei6aDNnTIzh1ojwECKOrU) ([Mirror](https://drive.google.com/open?id=0BzPfvjeuhqoDUGxYbmkwVThSUHc))    
     + [Old 3DS 11.0.0 - 0004013800000002 v24368](https://mega.nz/#!AgUGAbKD!0iNXI1ioLM7mBzACfBrPLotYk8g-LzcdTgcuTsQCmHQ) ([Mirror](https://drive.google.com/open?id=0BzPfvjeuhqoDaG1jbERyQ1BGcHc))    
     + [New 3DS 10.4.0 - 0004013820000002 v23341](https://mega.nz/#!1xcEAApQ!anu5UenuD-uEm6z14n680rQThEgViAsytWh5ZuTa_hc) ([Mirror](https://drive.google.com/open?id=0BzPfvjeuhqoDRHlOTWJZNGtxVkk))
     + [New 3DS 11.0.0 - 0004013820000002 v24368](https://mega.nz/#!dk8BgZaJ!8EM0Wk4NHl6-_O4hhcatIpAx-vfkjMKZs7uQh__OKRw) ([Mirror](https://drive.google.com/open?id=0BzPfvjeuhqoDeVhnUU1semtNQjQ))
 
-#### Instructions
+#### Instruções
 
-##### Section I - Prep Work
+##### Secção I - Trabalho Preparatório
 
-1. **Use a [save manager](https://github.com/J-D-K/JKSM/releases) to backup any saves you care about on 3DS #2 (it will be formatted!)**
-2. **Backup every file on both 3DS's SD cards to two separate folders on your computer, all files will be deleted!**
-1. Copy `public.sav` to the root of **3DS #1's** SD card
-2. Copy `GodMode9.bin` from the GodMode9 zip to the `/luma/payloads` folder on **3DS #1's** SD card
-2. Rename `GodMode9.bin` in `/luma/payloads` on **3DS #1's** SD card to `up_GodMode9.bin`
-3. Launch your DSiWare game on **3DS #1** and play it enough to create a save file
+1. **Use um [gestor de saves](https://github.com/J-D-K/JKSM/releases) para fazer backup de quaisquer saves que lhe interesse na 3DS #2 (vai ser formatada!)**
+2. **Faça backup de todos os ficheiros em ambos os cartões da 3DS para duas pastas separadas no seu computador, todos os ficheiros vão ser apagados!**
+3. Copie `public.sav` para a raíz do cartão SD da **3DS #1**
+4. Copie o `GodMode9.bin` do ficheiro zip do GodMode9 zip para a pasta `/luma/payloads` no cartão SD da **3DS #1**
+5. Renomeie o ficheiro `GodMode9.bin` na pasta `/luma/payloads` do cartão SD da **3DS #1** SD card para `up_GodMode9.bin`
+6. Inicie o seu jogo DSiWare na **3DS #1** e jogue o suficiente para criar um save
 
-##### Section II - Installing the save
+##### Secção II - Instalar o save
 
-5. Boot into arm9loaderhax GodMode9 by holding Up during boot    
-**(Be VERY careful with this tool, it can brick you if you misuse it, even with arm9loaderhax installed!)**
-5. Navigate to `SD`
-7. Press Y on `public.sav` to copy it
-6. Press B to get back to the main menu
-5. Navigate to the folder for your game and region:
-  + Fieldrunners USA Region: `SYSNAND TWLN` -> `title` -> `00030004` -> `4b464445` -> `data`
-  + ~~Fieldrunners EUR Region: `SYSNAND TWLN` -> `title` -> `00030004` -> `4b464445` -> `data`~~
-  + Legends of Exidia USA Region: `SYSNAND TWLN` -> `title` -> `00030004` -> `4b4c4545` -> `data`
-  + Legends of Exidia EUR Region: `SYSNAND TWLN` -> `title` -> `00030004` -> `4b4c4556` -> `data`
-16. Press Y to paste a copy of `public.sav`
-17. Select "Copy path(s)"
-18. Press A to unlock SysNAND writing, then input the key combo given
-15. Select "Overwrite file(s)"
-18. Press Start to reboot
+2. Inicie o GodMode9, ligando a 3DS com o botão para Cima pressionado
+**(Tenha MUITO cuidado com esta ferramenta, ela pode bloquear a sua consola se a manusear incorretamente, mesmo com o arm9loaderhax instalado!)**
+3. Navegue até `SD`
+4. Pressione Y no ficheiro `public.sav` para copiá-lo
+5. Pressione B para voltar ao menu principal
+6. Navegue até à pasta do seu jogo e região:
+  + Fieldrunners Região USA: `SYSNAND TWLN` -> `title` -> `00030004` -> `4b464445` -> `data`
+  + ~~Fieldrunners Região EUR: `SYSNAND TWLN` -> `title` -> `00030004` -> `4b464445` -> `data`~~
+  + Legends of Exidia Região USA: `SYSNAND TWLN` -> `title` -> `00030004` -> `4b4c4545` -> `data`
+  + Legends of Exidia Região EUR: `SYSNAND TWLN` -> `title` -> `00030004` -> `4b4c4556` -> `data`
+7. Pressione Y para colar a cópia do `public.sav`
+8. Selecione "Copy path(s)"
+9. Pressione A para desbloquear a escrita na SysNAND e depois pressione a combinação de teclas dada
+10. Selecione "Overwrite file(s)"
+11. Pressione Start para reiniciar
 
-##### Section III - System Transfer
+##### Secção III - Transferência de dados
 
-12. Hold Start on boot to launch Hourglass9
-19. If you do not have `sysNAND-A9LHAX.bin` on your computer from Part 5 already, do the following:    
-  + Go to SysNAND Backup/Restore and backup SysNAND to `sysNAND.bin`
-  + Press Select on the main menu to eject your SD card, then put it in your computer
-  + Rename `sysNAND.bin` to `sysNAND-A9LHAX.bin`, `sysNAND.bin.sha` `sysNAND-A9LHAX.bin.sha`, and copy both to a safe location on your computer; this is a SysNAND backup containing arm9loaderhax **(Your backup should match one of the sizes on [this](https://github.com/Plailect/Guide/wiki/NAND-Size) page; if it does not, you should delete it and make a new one!)**
-10. Press Select on the main menu to eject **3DS #1's** SD card, then put it in your computer
-12. Put **3DS #2's** SD card into your computer
-12. **Backup every file on both 3DS's SD cards to two separate folders on your computer (keep track of which is which)!**
-11. Reinsert each SD card back into their corresponding 3DS
-11. Press Start to reboot
-12. If **3DS #2** has a Nintendo Network ID on it, you must format the device using System Settings:
-  + Go to the fifth page of "Other Settings" and select "Format System Memory", then follow all instructions
-12. Go to [this link](http://en-americas-support.nintendo.com/app/answers/detail/a_id/227/) and follow Nintendo's official instructions for System Transferring from one system to another while keeping in mind the following:
-  + Your CFW 3DS = 3DS #1 = "Source System"
-  + Your Stock 3DS = 3DS #2 = "Target System"
-  + When prompted, do not delete the target system's SD card contents
-  + Make sure neither device's battery dies during the transfer
-13. Copy any removed files back onto the corresponding 3DS's SD card
+1. Pressione Start para iniciar o Hourglass9
+2. Se não tem um `sysNAND-A9LHAX.bin` no seu computador feito durante a Parte 5, faça o seguinte:
+  + Vá a "SysNAND Backup/Restore" e faça backup da SysNAND para `sysNAND.bin`
+  + Pressione Select no menu principal para ejetar o seu cartão SD, depois coloque-o no seu computador
+  + Renomeie `sysNAND.bin` para `sysNAND-A9LHAX.bin`, `sysNAND.bin.sha` e `sysNAND-A9LHAX.bin.sha`, depois copie ambos para um local seguro no seu computador; este é o backup da SysNAND que contem o arm9loaderhax **(O seu backup deve ter um dos seguintes tamanhos [nesta](https://github.com/HenryLeonheart/Guide_Portuguese/wiki/Tamanho-da-NAND) página; Se não tiver, deve apagar e fazer um nova!)**
+3. Pressione Select no menu principal para ejetar o cartão SD da **3DS #1** e coloque-o no seu computador
+4. Ponha o cartão SD da **3DS #2** no seu computador
+5. **Faça backup de todos os ficheiros em ambos os cartões SD em duas pastas separadas no seu computador (crie as pastas de modo a que as consiga distinguir)!**
+6. Reinsira cada cartão SD de volta nas consolas correspondentes
+7. Pressione Start para reiniciar
+8. Se a **3DS #2** tiver um Nintendo Network ID associado, deve formatar a consola usando as Definições da Consola:
+  + Vá à quinta página da opção "Outras Definições" e selecione "Formatar Memória", depois siga todas as instruções
+9. Vá a [este link](http://www.nintendo.pt/Assistencia/Nintendo-3DS-e-Nintendo-2DS/Transfer-ecirc-ncia-de-dados-entre-consolas-Nintendo-3DS-e-Nintendo-3DS-XL/Como-efetuar-uma-transferencia-de-dados-com-as-consolas-Nintendo-3DS-e-Nintendo-3DS-XL/Como-efetuar-uma-transferencia-de-dados-com-as-consolas-Nintendo-3DS-e-Nintendo-3DS-XL-592194.html) ou [este vídeo](http://www.nintendo.pt/Assistencia/Nintendo-3DS-e-Nintendo-2DS/Transfer-ecirc-ncia-de-dados-entre-consolas-Nintendo-3DS-e-Nintendo-3DS-XL/Video-demonstrativo-Transferencia-de-dados-entre-as-consolas-Nintendo-3DS-e-Nintendo-3DS-XL/Video-demonstrativo-Transferencia-de-dados-entre-as-consolas-Nintendo-3DS-e-Nintendo-3DS-XL-592201.html) e siga as instruções oficiais da Nintendo para transferir um sistema para outro tendo em conta o seguinte:
+  + A sua 3DS com CFW = 3DS #1 = "Sistema Original"
+  + A sua 3DS Stock = 3DS #2 = "Sistema Alvo"
+  + Quando pedido, não apague os conteúdos do cartão SD da consola alvo
+  + Tenha a certeza que nenhuma das baterias das consolas irá terminar durante a transferência
+10. Copie quaisquer ficheiros removidos de volta ao cartão SD das consolas
 
-##### Section IV - Restoring 3DS #1
+##### Secção IV - Restaurar a 3DS #1
 
-12. If **3DS #1** previously had a Nintendo Network ID on it, you must sign back into that NNID and complete initial setup before restoring its NAND in the next step
-14. Reboot **3DS #1** while holding Start to launch Hourglass9
-16. Go to SysNAND Backup/Restore and restore SysNAND from `sysNAND-A9LHAX.bin`
+1. Se a **3DS #1** tinha préviamente um Nintendo Network ID vinculado, deve fazer login novamente nela e terminar a configuração inicial antes de restaurar a NAND no próximo passo
+2. Reinicie a **3DS #1** enquanto pressione o botão Start para iniciar o Hourglass9
+3. Vá a "SysNAND Backup/Restore" e restaure a SysNAND através do backup `sysNAND-A9LHAX.bin`
 
-##### Section V - Backing up 3DS #2's NAND
-2. Copy `boot.nds` to the root of **3DS #2's** SD card
-2. Launch your DSiWare game on **3DS #2**
-3. Launch fwTool 1.6.0 using your DSiWare game
-  + Fieldrunners: Touch the 'Scores' button at the main menu
-  + Legends of Exidia: After pressing A or Start at the two title screens, select the first save slot and press continue
-4. Use fwTool to backup **3DS #2's** NAND (this takes a *very* long time)
-  + New 3DS: select "N3DS_NAND.bin backup"
-  + Old 3DS: select "O3DS_NAND.bin backup"
-5. Make note of the NAND backup's location
+##### Secção V - Fazer backup da NAND da 3DS #2
+1. Copie `boot.nds` para a raíz do cartão SD da **3DS #2's**
+2. Inicie o jogo DSiWare na **3DS #2**
+3. Inicie o fwTool 1.6.0 usando o jogo DSiWare
+  + Fieldrunners: Toque no botão "Scores" no menu principal
+  + Legends of Exidia: Depois de pressionar A ou Start nos dois menus iniciais, selecione a primeira slot de gravação e pressione "Continue"
+4. Use o fwTool para fazer backup da NAND da **3DS #2** (isto demora *muito* tempo)
+  + New 3DS: selecione "N3DS_NAND.bin backup"
+  + Old 3DS: selecione "O3DS_NAND.bin backup"
+5. Tome nota da localização do backup da sua NAND
 
-##### Section VI - Downgrading Firmware
-1. Extract the `autofirm_Reboot_11.0.zip` file to a folder called `autofirm_Reboot_11.0`
-2. Place a copy of **3DS #2's** NAND backup (named `nand.bin`) in the `autofirm_Reboot_11.0` folder
-4. Place both NATIVE_FIRM CIAs that correspond to your device in the `autofirm_Reboot_11.0` folder
-7. Run "autofirm_ENG.bat" and select which device the NAND backup is for
-8. Wait while the script runs
-8. If everything worked, then your original NAND will have been renamed to `backup_nand.bin` and you will have a modified `nand.bin` containing the 10.4.0 NATIVE_FIRM on version 11.0.0
-3. Rename the modified backup back to the original name it was backed up to
-1. Put the modified NAND backup into the same folder on **3DS #2's** SD card (overwrite the original)
-2. Launch your DSiWare game on **3DS #2**
-3. Launch fwTool 1.6.0 using your DSiWare game
-  + Fieldrunners: Touch the 'Scores' button at the main menu
-  + Legends of Exidia: After pressing A or Start at the two title screens, select the first save slot and press continue
-4. Use fwTool to restore **3DS #2's** NAND (this takes a *very* long time)
-  + New 3DS: select "N3DS_NAND.bin restore"
-  + Old 3DS: select "O3DS_NAND.bin restore"
+##### Secção VI - Fazer Downgrade do Firmware
+1. Extraia o ficheiro `autofirm_Reboot_11.0.zip` para uma pasta chamada `autofirm_Reboot_11.0`
+2. Coloque uma cópia do seu backup da NAND da **3DS #2** (chamado `nand.bin`) na pasta `autofirm_Reboot_11.0`
+3. Coloque ambos os CIAs do NATIVE_FIRM que correspondem à sua consola na pasta `autofirm_Reboot_11.0`
+4. Execute o ficheiro "autofirm_ENG.bat" e selecione para qual consola é que o backup da NAND é destinado
+5. Espere enquanto o script está ser executado
+6. Se tudo tiver funcionado como devido, irá ter um `nand.bin` modificado que contém o NATIVE_FIRM da versão 10.4.0 na versão 11.0.0
+7. Renomeie o backup modificado para o nome original que ele tinha antes de ser modificado
+8. Coloque o backup modificado na mesma pasta onde estava o backup que se encontrava no cartão SD da **3DS #2** (substitua o original)
+9. Inicie o jogo DSiWare na **3DS #2**
+10. Inicie o fwTool 1.6.0 usando o seu jogo DSiWare
+  + Fieldrunners: Toque no botão "Scores" no menu principal
+  + Legends of Exidia: Depois de pressionar A ou Start nos dois menus iniciais, selecione a primeira slot de gravação e pressione "Continue"
+11. Use o fwTool para restaurar o backup da NAND da **3DS #2** (isto demora *muito* tempo)
+  + New 3DS: selecione "N3DS_NAND.bin backup"
+  + Old 3DS: selecione "O3DS_NAND.bin backup"
 
-Format **3DS #2** at the end of the Guide to remove **3DS #1's** NNID
+Formate a **3DS #2** no final deste guia para remover o NNID da **3DS #1**
 
-Your version number will *not* have changed in the settings, but the exploit has worked
+A sua versão de software **não** terá mudado nas Definições da Consola mas o exploit funcionou
 
-**You can now follow the rest of this guide from [here](https://github.com/Plailect/Guide/wiki/Part-1-(Homebrew)). Remember that you will still need an alternate entrypoint such as one of the ones detailed in [Get Started](https://github.com/Plailect/Guide/wiki/Get-Started) in order to enter the homebrew launcher and downgrade.**
+**Pode seguir o resto do guia a partir da [Parte 1 (Homebrew)](https://github.com/HenryLeonheart/Guide_Portuguese/wiki/Parte-1-%28Homebrew%29). Lembre-se que vai precisar de um ponto de entrada alternativo para poder entrar no Homebrew Launcher e fazer downgrade como um dos detalhados na página [Início](https://github.com/HenryLeonheart/Guide_Portuguese/wiki/In%C3%ADcio).**
