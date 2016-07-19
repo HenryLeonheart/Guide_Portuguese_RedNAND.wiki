@@ -1,4 +1,4 @@
-**Última atualização do guia: 18/07/16**
+**Última atualização do guia: 19/07/16**
 
 ---
 
