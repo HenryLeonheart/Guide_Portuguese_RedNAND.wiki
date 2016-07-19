@@ -47,7 +47,7 @@ De seguida, atualizaremos a RedNAND para a versão mais recente, mas não a SysN
 11. Coloque o cartão SD no computador e copie os ficheiros de volta para o cartão SD
 12. Reinsira o cartão SD na 3DS e pressione Start para reiniciar 
 13. Abra o Homebrew Launcher através do ponto de entrada que preferir
-14. Abra o Luma3DS **(Isto pode ter de ser repetido algumas vezes)**
+14. Abra o Luma3DS **(Isto pode fazer com que apareça um ecrã preto algumas vezes, tente outra vez)**
 15. Ative a opção "Show current NAND in System Settings"
 16. Pressione Start para entrar na RedNAND
  + Deve primeiro executar o Luma3DS a partir do Hmebrew Launcher sempre que quiser entrar na RedNAND
