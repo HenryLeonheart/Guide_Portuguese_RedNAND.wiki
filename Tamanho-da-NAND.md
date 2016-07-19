@@ -37,4 +37,7 @@ O nome da marca refere-se ao fabricante do chip NAND da sua consola, **não** do
 
     + Samsung NAND:    
       1.300.234.240 bytes = 1.21 GiB    
+
+    + NAND Desconhecida:
+      1.954.545.664 bytes = 1.82 GiB
   
