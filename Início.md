@@ -23,4 +23,4 @@ Se a sua versão for entre 9.0.0 e 9.2.0, comece na "Parte 1 - Homebrew" e passe
 
 Se a sua versão estiver entre 9.3.0 e 10.7.0, comece na "Parte 1 - Homebrew" e siga todas as instruções.
 
-11.0.0: Precisa de fazer [downgrade do seu firmware com um hardmod](https://github.com/HenryLeonheart/Guide_Portuguese/wiki/Downgrade-via-Hardmod)
+11.0.0: Precisa de fazer [downgrade do seu firmware](https://github.com/HenryLeonheart/Guide_Portuguese/wiki/Downgrade-do-Firmware)
