@@ -1,5 +1,4 @@
 <h4 align="center">Se gostaram deste guia, o Plailect aceita donativos.</h4>
-<p align="center"><sub><i>(estas imagems são links, clique nelas)</i></sub></p>
 
 ---
 
