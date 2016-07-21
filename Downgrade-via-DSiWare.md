@@ -27,16 +27,15 @@ As Transferências de dados podem ser feitas apenas uma vez por semana.
 #### O que é necessário
 
 * Duas 3DS
-  + **3DS #1**: Esta 3DS têm de ter algum Custom Firmware (arm9loaderhax ou EmuNAND/RedNAND)
+  + **3DS #1**: Esta 3DS têm de ter algum Custom Firmware (arm9loaderhax ou EmuNAND/RedNAND) com Hourglass 9 e FBI
   + **3DS #2**: Esta 3DS tem de ser stock (sem modificações)
 * Uma compra legitima de um dos seguintes jogos na **3DS #1** (uma cópia pirateada do jogo **irá** funcionar)
-  + **Fieldrunners**: Funciona na região **USA** (save da região EUR ainda não existe e nunca foi lançada uma versão para a região JPN)
-  + **Legends of Exidia**: Funciona na região **USA** (título da região JPN retirado da eShop)
+  + **Fieldrunners**: Funciona nas regiões **USA + EUR** (nunca saíu na região JPN)
+  + **Legends of Exidia**: Funciona nas regiões **USA + EUR** (título retirado da eShop JPN)
 * Um save com o exploit para o seu jogo e região:
-  + Fieldrunners Região USA: [`public.sav`](https://mega.nz/#!I5ljGDiD!wIVzpWxMVmj1u-n4do_5qRleawwCVySyYAx11ydt3UA) ([mirror](https://drive.google.com/open?id=0BzPfvjeuhqoDTk1oOW9od09OVWM))
-  + Fieldrunners Região EUR: `MISSING!`
-  + Legends of Exidia TODAS as regiões: [`public.sav`](https://mega.nz/#!FxNDBDDJ!mLAhdDyd5HcMFYaqcOI0ydiDDzTQ4VWPh_DE5kmEpXs) ([mirror](https://drive.google.com/open?id=0B32_U2tx5LXfdmNGMU03dkNoWWM))
-* Versão mais recente do [GodMode9](https://github.com/d0k3/GodMode9/releases)
+  + Fieldrunners Região USA: [`public.sav`](https://mega.nz/#!NwkUzKSb!VUauxzpzqm3IKIh8yoaGYednbZdYhUjFWHB2zu_ALZQ) ([mirror](https://drive.google.com/open?id=0BzPfvjeuhqoDR2I3ME5LNW1ST2c))
+  + Fieldrunners Região EUR: [`public.sav`](https://mega.nz/#!ho0yyBhB!Rf0qAZ_jxfdDOWBnFfT10Se0uzPhRIqFQg3ybjEBXa8) ([mirror](https://drive.google.com/open?id=0BzPfvjeuhqoDdnpCZ09NMGZxaVk))
+  + Legends of Exidia TODAS as regiões: [`public.sav`](https://mega.nz/#!JslhRIBK!35_qU_mg5tYOOQSoKBQOKUf_WTN-311RsgJC9slduuQ) ([mirror](https://drive.google.com/open?id=0BzPfvjeuhqoDN3pYbXI4S0pldzQ))
 * fwTool 1.6.0: [`boot.nds`](https://mega.nz/#!A09F1LqZ!J2Co681BrnDiMe9LCdiemUCU-70pKx4aITYek2XkxII) ([mirror](https://drive.google.com/open?id=0BzPfvjeuhqoDZlNVR2x4VzBoVG8))
 * [Autofirm 11.0 - Reboot edition](https://mega.nz/#!dl8ASTjB!2jsKbAYTAlspHhxYCt9Wzvia74xEvgtzGQxGLe3TJiM) ([mirror](https://drive.google.com/open?id=0BzPfvjeuhqoDRTlwYUQ1NDJoVlk))
 * Os CIAs do NATIVE_FIRM da sua consola das versões 10.4.0 e 11.0.0:
@@ -52,27 +51,24 @@ As Transferências de dados podem ser feitas apenas uma vez por semana.
 1. **Use um [gestor de saves](https://github.com/J-D-K/JKSM/releases) para fazer backup de quaisquer saves que lhe interesse na 3DS #2 (vai ser formatada!)**
 2. **Faça backup de todos os ficheiros em ambos os cartões da 3DS para duas pastas separadas no seu computador, todos os ficheiros vão ser apagados!**
 3. Copie `public.sav` para a raíz do cartão SD da **3DS #1**
-4. Copie o `GodMode9.bin` do ficheiro zip do GodMode9 zip para a pasta `/luma/payloads` no cartão SD da **3DS #1**
-5. Renomeie o ficheiro `GodMode9.bin` na pasta `/luma/payloads` do cartão SD da **3DS #1** SD card para `up_GodMode9.bin`
-6. Inicie o seu jogo DSiWare na **3DS #1** e jogue o suficiente para criar um save
 
 ##### Secção II - Instalar o save
 
-2. Inicie o GodMode9, ligando a 3DS com o botão para Cima pressionado
-**(Tenha MUITO cuidado com esta ferramenta, ela pode bloquear a sua consola se a manusear incorretamente, mesmo com o arm9loaderhax instalado!)**
-3. Navegue até `SD`
-4. Pressione Y no ficheiro `public.sav` para copiá-lo
-5. Pressione B para voltar ao menu principal
-6. Navegue até à pasta do seu jogo e região:
-  + Fieldrunners Região USA: `SYSNAND TWLN` -> `title` -> `00030004` -> `4b464445` -> `data`
-  + ~~Fieldrunners Região EUR: `SYSNAND TWLN` -> `title` -> `00030004` -> `4b464445` -> `data`~~
-  + Legends of Exidia Região USA: `SYSNAND TWLN` -> `title` -> `00030004` -> `4b4c4545` -> `data`
-  + Legends of Exidia Região EUR: `SYSNAND TWLN` -> `title` -> `00030004` -> `4b4c4556` -> `data`
-7. Pressione Y para colar a cópia do `public.sav`
-8. Selecione "Copy path(s)"
-9. Pressione A para desbloquear a escrita na SysNAND e depois pressione a combinação de teclas dada
-10. Selecione "Overwrite file(s)"
-11. Pressione Start para reiniciar
+1. Inicie o FBI na **3DS #1**
+2. Navegue até SD
+3. Pressione A no public.sav e copie-o
+4. Pressione B para voltar para o menu principal
+5. Navegue até `TWL NAND` -> `title` -> `00030004`
+6. Navegue até a pasta do seu jogo e região:
+  + Fieldrunners Região USA: `4b464445` -> `data`
+  + Fieldrunners Região EUR: `4b464456` -> `data`
+  + Legends of Exidia Região USA: `4b4c4545` -> `data`
+  + Legends of Exidia Região EUR: `4b4c4556` -> `data`
+7. Pressione A no ficheiro `public.sav` existente  e apague-o
+8. Pressione A no diretório atual e cole o ficheiro `public.sav`
+9. Pressione B para voltar ao menu principal
+10. Pressione Start para sair
+
 
 ##### Secção III - Transferência de dados
 
