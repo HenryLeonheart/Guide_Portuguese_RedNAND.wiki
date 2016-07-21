@@ -76,7 +76,8 @@ As Transferências de dados podem ser feitas apenas uma vez por semana.
 2. Se não tem um `sysNAND-A9LHAX.bin` no seu computador feito durante a Parte 5, faça o seguinte:
   + Vá a "SysNAND Backup/Restore" e faça backup da SysNAND para `sysNAND.bin`
   + Pressione Select no menu principal para ejetar o seu cartão SD, depois coloque-o no seu computador
-  + Renomeie `sysNAND.bin` para `sysNAND-A9LHAX.bin`, `sysNAND.bin.sha` e `sysNAND-A9LHAX.bin.sha`, depois copie ambos para um local seguro no seu computador; este é o backup da SysNAND que contem o arm9loaderhax **(O seu backup deve ter um dos seguintes tamanhos [nesta](https://github.com/HenryLeonheart/Guide_Portuguese/wiki/Tamanho-da-NAND) página; Se não tiver, deve apagar e fazer um nova!)**
+  + Renomeie `sysNAND.bin` para `sysNAND-A9LHAX.bin`, `sysNAND.bin.sha` e `sysNAND-A9LHAX.bin.sha`, 
+  + Copie ambos para um local seguro no seu computador; este é o backup da SysNAND que contem o arm9loaderhax **(O seu backup deve ter um dos seguintes tamanhos [nesta](https://github.com/HenryLeonheart/Guide_Portuguese/wiki/Tamanho-da-NAND) página; Se não tiver, deve apagar e fazer um nova!)**
 3. Pressione Select no menu principal para ejetar o cartão SD da **3DS #1** e coloque-o no seu computador
 4. Ponha o cartão SD da **3DS #2** no seu computador
 5. **Faça backup de todos os ficheiros em ambos os cartões SD em duas pastas separadas no seu computador (crie as pastas de modo a que as consiga distinguir)!**
@@ -91,30 +92,24 @@ As Transferências de dados podem ser feitas apenas uma vez por semana.
   + Tenha a certeza que nenhuma das baterias das consolas irá terminar durante a transferência
 10. Copie quaisquer ficheiros removidos de volta ao cartão SD das consolas
 
-##### Secção IV - Restaurar a 3DS #1
-
-1. Se a **3DS #1** tinha préviamente um Nintendo Network ID vinculado, deve fazer login novamente nela e terminar a configuração inicial antes de restaurar a NAND no próximo passo
-2. Reinicie a **3DS #1** enquanto pressione o botão Start para iniciar o Hourglass9
-3. Vá a "SysNAND Backup/Restore" e restaure a SysNAND através do backup `sysNAND-A9LHAX.bin`
-
-##### Secção V - Fazer backup da NAND da 3DS #2
+##### Secção IV - Fazer backup da NAND da 3DS #2
 1. Copie `boot.nds` para a raíz do cartão SD da **3DS #2's**
 2. Inicie o jogo DSiWare na **3DS #2**
 3. Inicie o fwTool 1.6.0 usando o jogo DSiWare
   + Fieldrunners: Toque no botão "Scores" no menu principal
   + Legends of Exidia: Depois de pressionar A ou Start nos dois menus iniciais, selecione a primeira slot de gravação e pressione "Continue"
 4. Use o fwTool para fazer backup da NAND da **3DS #2** (isto demora *muito* tempo)
-  + New 3DS: selecione "N3DS_NAND.bin backup"
-  + Old 3DS: selecione "O3DS_NAND.bin backup"
-5. Tome nota da localização do backup da sua NAND
+  + New 3DS: selecione "Dump nand_n3ds.bin"
+  + Old 3DS: selecione "Dump nand_o3ds.bin"
+5. Tome nota da localização do backup da sua NAND **(O seu backup deve corresponder a um dos tamanhos desta [desta](https://github.com/HenryLeonheart/Guide_Portuguese/wiki/Tamanho-da-NAND) página; Se não corresponder, deve apagá-lo e fazer um novo!)**
 
-##### Secção VI - Fazer Downgrade do Firmware
+##### Secção V - Fazer Downgrade do Firmware
 1. Extraia o ficheiro `autofirm_Reboot_11.0.zip` para uma pasta chamada `autofirm_Reboot_11.0`
 2. Coloque uma cópia do seu backup da NAND da **3DS #2** (chamado `nand.bin`) na pasta `autofirm_Reboot_11.0`
 3. Coloque ambos os CIAs do NATIVE_FIRM que correspondem à sua consola na pasta `autofirm_Reboot_11.0`
 4. Execute o ficheiro "autofirm_ENG.bat" e selecione para qual consola é que o backup da NAND é destinado
 5. Espere enquanto o script está ser executado
-6. Se tudo tiver funcionado como devido, irá ter um `nand.bin` modificado que contém o NATIVE_FIRM da versão 10.4.0 na versão 11.0.0
+6. Se tudo tiver funcionado devidamente, irá ter um `nand.bin` modificado que contém o NATIVE_FIRM da versão 10.4.0 na versão 11.0.0
 7. Renomeie o backup modificado para o nome original que ele tinha antes de ser modificado
 8. Coloque o backup modificado na mesma pasta onde estava o backup que se encontrava no cartão SD da **3DS #2** (substitua o original)
 9. Inicie o jogo DSiWare na **3DS #2**
@@ -122,11 +117,18 @@ As Transferências de dados podem ser feitas apenas uma vez por semana.
   + Fieldrunners: Toque no botão "Scores" no menu principal
   + Legends of Exidia: Depois de pressionar A ou Start nos dois menus iniciais, selecione a primeira slot de gravação e pressione "Continue"
 11. Use o fwTool para restaurar o backup da NAND da **3DS #2** (isto demora *muito* tempo)
-  + New 3DS: selecione "N3DS_NAND.bin backup"
-  + Old 3DS: selecione "O3DS_NAND.bin backup"
+  + New 3DS: selecione "Restore nand_n3ds.bin"
+  + Old 3DS: selecione "Restore nand_o3ds.bin"
+12. Guarde os backups `backup_nand.bin` e `nand.bin` numa pasta segura no seu computador; faça backups em vários locais; este backup vai ajudá-lo a recuperar de um potencial bloqueio da consola se algo correr mal no futuro **(Os seus backups devem corresponder a um dos tamanhos desta [desta](https://github.com/HenryLeonheart/Guide_Portuguese/wiki/Tamanho-da-NAND) página; Se não corresponder, deve apagá-los e fazer novos!)** 
 
-Formate a **3DS #2** no final deste guia para remover o NNID da **3DS #1**
+##### Secção VI - Restaurar a 3DS #1   
 
-A sua versão de software **não** terá mudado nas Definições da Consola mas o exploit funcionou
+1. Se a **3DS #1** tinha préviamente um Nintendo Network ID (NNID), deve formatar a **3DS #2** usando as Definições da Consola para que se possa usar o NNID na **3DS #1** novamente:
+  + Vá à quinta página das "Outras Definições" e selecione "Formatar Memória" e siga as instruções
+2. Se a **3DS #1** tinha um NNID associado, deve voltar a entrar na conta e completar a configuração inicial antes de restaurar a NAND no próximo passo
+3. Reinicie a **3DS #1** enquanto pressiona Start para iniciar Hourglass9
+4. Vá a "SysNAND Backup/Restore" e restaure a SysNAND a partir do backup `sysNAND-A9LHAX.bin`
 
-**Pode seguir o resto do guia a partir da [Parte 1 (Homebrew)](https://github.com/HenryLeonheart/Guide_Portuguese/wiki/Parte-1-%28Homebrew%29). Lembre-se que vai precisar de um ponto de entrada alternativo para poder entrar no Homebrew Launcher e fazer downgrade como um dos detalhados na página [Início](https://github.com/HenryLeonheart/Guide_Portuguese/wiki/In%C3%ADcio).**
+A versão de software da **3DS #2** *não* terá mudado nas Definições da Consola mas o exploit funcionou
+
+**Pode seguir o resto do guia a partir da [Parte 1 (Homebrew)](https://github.com/HenryLeonheart/Guide_Portuguese/wiki/Parte-1-%28Homebrew%29). na 3DS #2** Lembre-se que vai precisar de um ponto de entrada alternativo para poder entrar no Homebrew Launcher e fazer downgrade como um dos detalhados na página [Início](https://github.com/HenryLeonheart/Guide_Portuguese/wiki/In%C3%ADcio).
