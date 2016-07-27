@@ -2,9 +2,9 @@
 
 ---
 
-Este guia precisa da _sua_ ajuda para semear [estes](https://github.com/Plailect/Guide/archive/gh-pages.zip) torrents!
+**Este guia precisa da _sua_ ajuda para semear [estes](https://github.com/Plailect/Guide/archive/gh-pages.zip) torrents!**
 
-Para usar os ficheiros [torrent](https://pt.wikipedia.org/wiki/Arquivo_de_Torrent) neste guia, irá precisar de um cliente de torrent como [este](https://sourceforge.net/projects/trqtw/).
+**Para usar os ficheiros [torrent](https://pt.wikipedia.org/wiki/Arquivo_de_Torrent) neste guia, irá precisar de um cliente de torrent como [este](https://sourceforge.net/projects/trqtw/).**
 
 ---
 
