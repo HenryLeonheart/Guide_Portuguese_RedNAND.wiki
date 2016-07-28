@@ -36,10 +36,6 @@ Esta preparação primeiro verifica se a consola é uma New 3DS e se encontrar u
 
 Após esta verificação da New 3DS, depois (em todas as consolas) verifica as hashes das aplicações da RedNAND para garantir que o downgrade para a versão 2.1.0 foi completo com sucesso antes de copiarmos a nossa RedNAND para a SysNAND. Finalmente, realiza algumas verificações finais para garantir que tudo foi completado com sucesso, antes de permitir que reinicie.
 
-Ao arrancar a versão 2.1.0, utilizamos um exploit arm9 kernel baseado no browser (["2xrsa"](https://github.com/b1l1s/2xrsa) de [Bilis](https://github.com/b1l1s) para arrancar o OTPHelper e extrair o OTP único da consola antes de restaurar a SysNAND do backup para voltar à versão 9.2.0.
-
-
-
 #### O que é necessário
 
 * Uma RedNAND funcional e um CFW (que deve ter obtido na parte 3)
@@ -50,33 +46,36 @@ Ao arrancar a versão 2.1.0, utilizamos um exploit arm9 kernel baseado no browse
 * Versão mais recente do [FBI](https://github.com/Steveice10/FBI/releases)
 * Versão mais recente do [Universal Inject Generator](https://github.com/d0k3/Universal-Inject-Generator/archive/master.zip)
 * Os ficheiros zipados da versão 2.1.0 para a sua consola e região para a sua consola e região:
- +    [New 3DS / Old 3DS ou 2DS 2.1.0 - EUR](https://mega.nz/#!MhcxXJKA!xcx62RvFiu7oKzCveqxUlDX1icv9UI-7BB1MoiWfn-Q) ([Mirror](https://drive.google.com/file/d/0BzPfvjeuhqoDajdOM1QyQlhjRUk/view?usp=sharing))    
- +    [New 3DS / Old 3DS ou 2DS 2.1.0 - JPN](https://mega.nz/#!Ix9Fnb6Q!33ujhZnFLL48aY6mE_jEXuMFtCB7cugdg1eRH1geK94) ([Mirror](https://drive.google.com/file/d/0BzPfvjeuhqoDYzBIckVEcW5IcW8/view?usp=sharing))   
- +    [New 3DS / Old 3DS ou 2DS 2.1.0 - USA](https://mega.nz/#!EpExwB6K!jfMSznN3_aT14N7LyM_BDBonBQz0mQTs0fx5pURoneU) ([Mirror](https://drive.google.com/file/d/0BzPfvjeuhqoDWWtBODVzQWxpZ3c/view?usp=sharing))    
+ +    <a href="https://plailect.github.io/Guide/2.1.0E(Full).torrent" target="_blank">New 3DS / Old 3DS ou 2DS 2.1.0 - EUR</a> ([mirror](https://mega.nz/#!MhcxXJKA!xcx62RvFiu7oKzCveqxUlDX1icv9UI-7BB1MoiWfn-Q)) ([mirror](https://drive.google.com/file/d/0BzPfvjeuhqoDajdOM1QyQlhjRUk/view?usp=sharing))    
+ +    <a href="https://plailect.github.io/Guide/2.1.0J(Full).torrent" target="_blank">New 3DS / Old 3DS ou 2DS 2.1.0 - JPN</a> ([mirror](https://mega.nz/#!Ix9Fnb6Q!33ujhZnFLL48aY6mE_jEXuMFtCB7cugdg1eRH1geK94)) ([mirror](https://drive.google.com/file/d/0BzPfvjeuhqoDYzBIckVEcW5IcW8/view?usp=sharing))   
+ +    <a href="https://plailect.github.io/Guide/2.1.0U(Full).torrent" target="_blank">New 3DS / Old 3DS ou 2DS 2.1.0 - USA</a> ([mirror](https://mega.nz/#!EpExwB6K!jfMSznN3_aT14N7LyM_BDBonBQz0mQTs0fx5pURoneU)) ([mirror](https://drive.google.com/file/d/0BzPfvjeuhqoDWWtBODVzQWxpZ3c/view?usp=sharing))    
 
 #### Instruções
 
 ##### Secção I - Trabalho Preparatório
 
-1. **Agora é uma boa altura para usar um [gestor de saves](https://github.com/meladroit/svdt/releases) para fazer backup de quaisquer saves importantes (siga os passos 10 - 18 e depois instale o CIA do [hblauncher_loader](https://github.com/yellows8/hblauncher_loader/releases))**
-2. Copie ambas as pastas `OTPHelper` e `Decrypt9WIP` dos ficheiros zip respetivos e coloque na pasta `/3ds/` do cartão SD
-3. Copie o `PlaiSysUpdater.cia` do zip do PlaiSysUpdater, `TinyFormat.cia` do zip do TinyFormat, e ambos o ficheiros bin `arm11.bin` e `arm9.bin` do zip do OTPHelper para a raíz do cartão SD
+1. Copie ambas as pastas `OTPHelper` e `Decrypt9WIP` dos ficheiros zip respetivos e coloque na pasta `/3ds/` do cartão SD
+2. Copie o `PlaiSysUpdater.cia` do zip do PlaiSysUpdater, `TinyFormat.cia` do zip do TinyFormat, e ambos o ficheiros bin `arm11.bin` e `arm9.bin` do zip do OTPHelper para a raíz do cartão SD
+3. Apague a pasta `Decrypt9` da raíz do cartão SD se tiver uma
 4. Reinsira o cartão SD na 3DS, pressione Start e inicie a 3DS na RedNAND usando qualquer CFW (se seguiu a parte 3 deste guia, pode fazer isso através da Luma3DS no Homebrew Launcher)
 5. **CERTIFIQUE-SE QUE SE ENCONTRA NA RedNAND (SE SEGUIU A PARTE 3, VERIFIQUE QUE VÊ UM "EMU" EM FRENTE DA VERSÃO DO FIRMWARE DA CONSOLA)**
 6. Atualize a sua **RedNAND** para a versão mais recente usando as definições do sistema se já não estiver atualizado (**NÃO ENTRE NA GESTÃO DE DADOS OU SAIA DAS DEFINIÇÕES DO SISTEMA PORQUE SE NÃO, IRÁ REINICIAR PARA A SYSNAND**)
 7. Reinicie para a SysNAND
 8. **Tenha a certeza que a Wi-Fi está ligada (que não tenha sido desligada nas definições do menu principal da SysNAND), pode voltar a ligar retirando a bateria que faz com que faça reset para que esteja ligado**
-9. Abra o Homebrew Launcher na SysNAND através do ponto de entrada da sua escolha
-10. Abra o Decrypt9 **(Poderá ter de repetir várias vezes)**, vá à opção "EmuNAND Options" e depois "Miscellaneous..." e selecione a opção "Health & Safety Dump" para extrair a aplicação Saúde & Segurança chamada `hs.app` **(Pode usar o botão para Cima / Baixo e Esquerda / Direita para mudar o nome)**
-11. Pressione Select para ejetar o cartão SD e colocá-lo no computador
-12. Extraia o Universal Inject Generator e copie o ficheiro `hs.app` do cartão SD e o `FBI.cia` do zip do FBI para a pasta `input`
-13. Faça duplo clique no`go.bat` *(ou execute `go.sh` no Terminal com o Linux / Mac)*
-14. Copie o ficheiro `FBI_inject_with_banner.app` para a raíz do cartão SD e reinsira o cartão na 3DS
-15. Pressione B no Decrypt9, vá a "Miscellaneous... (EmuNAND)" e selecione "Health & Safety Inject"
-16. Pressione para baixo e selecione `FBI_inject_with_banner.app`, depois pressione A para injetar
-17. Vá ao menu principal e pressione Start para reiniciar
 
-##### Secção II - Backups da NAND
+Secção II - Injetar o FBI
+
+1. Abra o Homebrew Launcher na SysNAND através do ponto de entrada da sua escolha
+2. Abra o Decrypt9 **(Poderá ter de repetir várias vezes)**, vá à opção "EmuNAND Options" e depois "Miscellaneous..." e selecione a opção "Health & Safety Dump" para extrair a aplicação Saúde & Segurança chamada `hs.app` **(Pode usar o botão para Cima / Baixo e Esquerda / Direita para mudar o nome)**
+3. Pressione Select para ejetar o cartão SD e colocá-lo no computador
+4. Extraia o Universal Inject Generator e copie o ficheiro `hs.app` do cartão SD e o `FBI.cia` do zip do FBI para a pasta `input`
+5. Faça duplo clique no ficheiro `go.bat` *(ou execute o ficheiro `go.sh` com o Terminal no Linux, ou faça duplo cliqueno ficheiro `Mac_inject_launcher.app` no Mac)*
+6. Copie o ficheiro `FBI_inject_with_banner.app` para a raíz do cartão SD e reinsira o cartão na 3DS
+7. Pressione B no Decrypt9, vá a "Miscellaneous... (EmuNAND)" e selecione "Health & Safety Inject"
+8. Pressione para baixo e selecione `FBI_inject_with_banner.app`, depois pressione A para injetar
+9. Vá ao menu principal e pressione Start para reiniciar
+
+##### Secção III - Backups da NAND
 
 1. Entre no Homebrew Launcher na sysNAND através do ponto de entrada da sua escolha
 2. Abra o OTPHelper
@@ -88,7 +87,7 @@ Ao arrancar a versão 2.1.0, utilizamos um exploit arm9 kernel baseado no browse
 8. Apague `emuNAND_original.bin` do seu cartão SD
 9. Se tiver um cartão SD pequeno e estiver com falta de espaço apague `sysNAND_original.bin` também.
 
-##### Secção III - Preparar a RedNAND
+##### Secção IV - Preparar a RedNAND
 
 1. Reinsira o cartão SD na 3DS, pressione Start e o botão direito ao mesmo tempo para reiniciar, inicie a 3DS e vá para a RedNAND usando qualquer CFW (se seguiu a parte 3 deste guia, deve fazer issoutlizando o CakesFW a partir do Homebrew Launcher)
 2. Inicie a aplicação Informações sobre Saúde e Segurança (que agora é o FBI) na RedNAND
@@ -106,7 +105,7 @@ Ao arrancar a versão 2.1.0, utilizamos um exploit arm9 kernel baseado no browse
 9. Inicie a aplicação de Saúde e Segurança (que agora é o FBI)
 10. Navegue até `PlaiSysUpdater.cia` e pressione A para instalar
 
-##### Secção IV - Fazer o Downgrade
+##### Secção V - Fazer o Downgrade
 1. Reinicie a consola para a SysNAND e vá ao Homebrew Launcher através do ponto de entrada da sua escolha
 2. Abra o OTPHelper e vá at "NAND Backup and Restore", selecione a opção "EmuNAND Backup"
 3. Faça backup da sua RedNAND para o ficheiro `emuNAND_formatted.bin`
