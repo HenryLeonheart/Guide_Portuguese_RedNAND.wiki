@@ -1,10 +1,12 @@
-**Última atualização do guia: 21/07/16**
+**Última atualização do guia: 28/07/16**
 
 ---
 
-**Este guia precisa da _sua_ ajuda para semear [estes](https://github.com/Plailect/Guide/archive/gh-pages.zip) torrents!**
+## Este guia precisa da _sua_ ajuda para semear [estes](https://github.com/Plailect/Guide/archive/gh-pages.zip) torrents!
 
-**Para usar os ficheiros [torrent](https://pt.wikipedia.org/wiki/Arquivo_de_Torrent) neste guia, irá precisar de um cliente de torrent como [este](https://sourceforge.net/projects/trqtw/).**
+#### Para usar os ficheiros [torrent](https://pt.wikipedia.org/wiki/Arquivo_de_Torrent) neste guia, irá precisar de um cliente de torrent como [este](https://sourceforge.net/projects/trqtw/).
+
+#### Leia todas as páginas introdutórias antes de proceder.
 
 ---
 
@@ -19,8 +21,6 @@
 https://github.com/majia67/3DS-ARM9LoaderHax-Guide/wiki/)
 
 ---
-
-### Leia todas as páginas introdutórias antes de proceder.
 
 **Antes de iniciar o guia, deve conhecer os riscos de fazer hacking na 3DS: SEMPRE que modificar o sistema, existe a possibilidade de bloquear a sua 3DS SEM POSSÍVEL RECUPERAÇÃO. São raras as vezes que acontecem mas são uma possibilidade na mesma por isso sigam TODAS as instruções TAL COMO ESTÃO APRESENTADAS.**
 
