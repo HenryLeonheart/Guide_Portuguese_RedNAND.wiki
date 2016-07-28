@@ -8,7 +8,7 @@ A New 3DS é uma consola mais complicada de realizar esta instalação dado que 
 
 As Old 3DS e 2DS são extremamente semelhantes internamente. A única grande diferença que interessa neste guia é que apesar de nunca dito neste guia, nunca se deve fazer uma formatação do sistema da 2DS enquanto estiver num firmware anterior a 6.0.0 ou nunca conseguirá terminar a configuração inicial da consola.
 
-Se precisar de formatar um novo cartão SD, pode usar [esta](http://www.ridgecrop.demon.co.uk/index.htm?guiformat.htm) ferramenta e colocar a alocação de memória como 32K.
+**O seu cartão SD deve ser [MBR, not GPT](http://www.howtogeek.com/245610/)**.
 
 *O seguinte aplica-se a todas as consolas:*
 
