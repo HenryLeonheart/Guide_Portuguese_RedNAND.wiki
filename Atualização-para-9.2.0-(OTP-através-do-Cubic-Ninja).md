@@ -9,25 +9,26 @@ Esta secção do guia faz parte da secção [Atualização para 9.2.0](https://g
 #### O que é necessário
    
 * [Cubic Ninja](http://www.amazon.com//dp/B004SG211I)
-* [code.bin](https://mega.nz/#!90ExEJBa!_w5KYJIEM4NX0C5YwjCNSkt0nR2Bj-wc9C58fB3dFu0) ([mirror](https://drive.google.com/open?id=0BzPfvjeuhqoDdjBMRGV5TW85aVk))
-* [load.bin](https://mega.nz/#!lss0VQwY!eDBMwrbpw3wapA82cNOYCJOAxYQPoHZz0AuW-dMOIqo) ([mirror](https://drive.google.com/open?id=0BzPfvjeuhqoDeF9NbVZOTjdKRlU))
+* <a href="https://plailect.github.io/Guide/code.torrent" target="_blank">code.bin</a> ([mirror](https://mega.nz/#!90ExEJBa!_w5KYJIEM4NX0C5YwjCNSkt0nR2Bj-wc9C58fB3dFu0)) ([mirror](https://drive.google.com/open?id=0BzPfvjeuhqoDdjBMRGV5TW85aVk))
+* <a href="https://plailect.github.io/Guide/load.torrent" target="_blank">load.bin</a> ([mirror](https://mega.nz/#!lss0VQwY!eDBMwrbpw3wapA82cNOYCJOAxYQPoHZz0AuW-dMOIqo)) ([mirror](https://drive.google.com/open?id=0BzPfvjeuhqoDeF9NbVZOTjdKRlU))
 * O código QR do Cubic Ninja para a sua versão:    
-  + [1.0.0 QR](https://i.imgur.com/7Q35Tuy.png)    
-  + [1.1.0 QR](https://i.imgur.com/vq8D7Mz.png)    
-  + [2.1.0 QR](https://i.imgur.com/VP1D8vt.png)    
-  + [2.2.0 QR](https://i.imgur.com/hGnRAq8.png)    
+  + [1.0.0 QR](https://i.imgur.com/7Q35Tuy.png) (<a href="https://plailect.github.io/Guide/1.0.0_qr.torrent" target="_blank">mirror</a>)    
+  + [1.1.0 QR](https://i.imgur.com/vq8D7Mz.png) (<a href="https://plailect.github.io/Guide/1.2.0_qr.torrent" target="_blank">mirror</a>)    
+  + [2.1.0 QR](https://i.imgur.com/VP1D8vt.png) (<a href="https://plailect.github.io/Guide/2.1.0_qr.torrent" target="_blank">mirror</a>)    
+  + [2.2.0 QR](https://i.imgur.com/hGnRAq8.png) (<a href="https://plailect.github.io/Guide/2.2.0_qr.torrent" target="_blank">mirror</a>)      
 
 
 #### Instruções
 
-1. Copie o `code.bin` para a raíz do cartão SD
-2. Copie o `load.bin` para a raíz do cartão SD
-3. Abra o Cubic Ninja
-4. Selecione "Create", depois "QR Code" e por fim "Scan QR Code"
-5. Scaneie o código QR da secção "O que é necessário"
-6. Coloque o cartão SD no seu computador e copie o ficheiro `otp.bin` para um local seguro no seu computador
-7. Verifique que o `otp.bin` tem 256 bytes
-8. Faça backup do `otp.bin` para vários locais (como por exemplo, armazenamento na nuvem online)
+1. [**Coloque o windows a mostrar as extensões**](https://support.microsoft.com/en-us/kb/865219) (for windows users)
+2. Copie o `code.bin` para a raíz do cartão SD
+3. Copie o `load.bin` para a raíz do cartão SD
+4. Abra o Cubic Ninja
+5. Selecione "Create", depois "QR Code" e por fim "Scan QR Code"
+6. Scaneie o código QR da secção "O que é necessário"
+7. Coloque o cartão SD no seu computador e copie o ficheiro `otp.bin` para um local seguro no seu computador
+8. Verifique que o `otp.bin` tem 256 bytes
+9. Faça backup do `otp.bin` para vários locais (como por exemplo, armazenamento na nuvem online)
 
 
 Pode fazer agora o seguinte **nesta ordem**:
@@ -36,6 +37,7 @@ Pode fazer agora o seguinte **nesta ordem**:
 + Faça a [Parte 4 (Downgrade 2.1.0)](https://github.com/HenryLeonheart/Guide_Portuguese/wiki/Parte-4-(Downgrade-2.1.0)) (**apenas** a Secção I - Trabalho preparatório)
 + Faça a [Parte 5 Arm9LoaderHax (A9LH)](https://github.com/HenryLeonheart/Guide_Portuguese/wiki/Parte-5-%28Arm9LoaderHax%29) 
     + Copie a pasta do SafeA9LHInstaller em vez dos ficheiros arm9 e arm11
+    + Copie `otp.bin` para a pasta `/a9lh/`
     + Abra o SafeA9LHInstaller a partir do menu de Homebrew em vez do browser
     + Passe à frente os passos relacionados com os ficheiros de emergência
     + Passe à frente os passos relacionados com "RedNAND"
