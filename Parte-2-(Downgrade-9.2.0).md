@@ -1,12 +1,10 @@
-### [Leia isto primeiro](https://github.com/Plailect/PlaiSysUpdater/issues/8#issuecomment-218588857)
+[**Todas** as variações do sysUpdater, _incluindo_ o PlaiSysUpdater, têm uma _pequenissima_ chance de causa um "soft brick" assim que o downgrade estiver completo e a consola reinicie. Isto vai fazer com que o sistema inicie diretamente para o ecrã de erro da Nintendo dizendo aos utilizadores para desligar a consola.](https://github.com/Plailect/PlaiSysUpdater/issues/8#issuecomment-218588857)
 
-**Todas** as variações do sysUpdater, _incluindo_ o PlaiSysUpdater, têm uma pequenissima chance de causa um "soft brick" assim que o downgrade estiver completo e a consola reinicie. Isto vai fazer com que o sistema inicie diretamente para o [ecrã de erro da Nintendo](https://www.3dbrew.org/wiki/ErrDisp) dizendo aos utilizadores para desligar a consola.
+[A razão de isto acontecer é desconhecida mas pode ser evitada ao formatar o sistema antes de fazer downgrade. Acontece com mais frequência a quem tem uma consola de embaixador ou com DSiWare instalado.](https://github.com/Plailect/PlaiSysUpdater/issues/8#issuecomment-218588857)
 
-A razão de isto acontecer é desconhecida mas pode ser evitada ao formatar o sistema antes de fazer downgrade. Acontece com mais frequência a quem tem uma consola de embaixador ou com DSiWare instalado.
+[Assim que este erro acontece, só pode ser resolvido através da inicialização do modo de segurança (A + R + L + Cima no D-Pad) para atualizar para a versão do sistema mais recente.](https://github.com/Plailect/PlaiSysUpdater/issues/8#issuecomment-218588857)
 
-Assim que este erro acontece, só pode ser resolvido através da inicialização do modo de segurança (A + R + L + Cima no D-Pad) para atualizar para a versão do sistema mais recente.
-
-Neste momento, a versão mais recente é a 11.0.0 que bloqueou completamente todos os meios de fazer downgrade por software e se alguém se deparar com este erro, não vão poder fazer downgrade a não ser que façam um [hardmod](https://github.com/HenryLeonheart/Guide_Portuguese/wiki/Downgrade-via-Hardmod).
+[Neste momento, a versão mais recente é a 11.0.0 que bloqueou completamente todos os meios de fazer downgrade por software e se alguém se deparar com este erro, não vão poder fazer downgrade a não ser que façam um downgrade do firmware](https://github.com/Plailect/PlaiSysUpdater/issues/8#issuecomment-218588857)
 
 ***
 
@@ -45,18 +43,13 @@ Para uma explicação mais detalhada sobre a segurança da 3DS, veja [esta](http
 * Versão mais recente do [PlaiSysUpdater](https://github.com/Plailect/PlaiSysUpdater/releases/)
 * Versão mais recente do [EmuNAND9](https://github.com/d0k3/EmuNAND9/releases)
 * Os ficheiros zipados da versão 9.2.0 para a sua consola e região: 
- +    [New 3DS 9.2.0 - EUR](https://mega.nz/#!F4U32b4B!tPhl3G0HEmzg5Pd5zQ29ndf1icQqU_LBoogygSL13EY
-) ([Mirror](https://drive.google.com/open?id=0BzPfvjeuhqoDOWpMTWdybzF3TUU))    
- +    [New 3DS 9.2.0 - JAP](https://mega.nz/#!VxcF3TIK!Bm5LgFxo5V4Nepe9ZlWnx7bichE1V7p7pR_HqwimU5M
-) ([Mirror](https://drive.google.com/file/d/0BzPfvjeuhqoDU2plUWwxa2gtV0E/view?usp=sharing))    
- +    [New 3DS 9.2.0 - USA](https://mega.nz/#!gslWiIoK!SF7uFk9rzWTK6oitCDoeAdvphcCzhKWsnTAMXw7zwOU
-) ([Mirror](https://drive.google.com/file/d/0BzPfvjeuhqoDbEV2aTRjb1oxekE/view?usp=sharing))        
-~    
- +    [Old 3DS ou 2DS 9.2.0 - EUR](https://mega.nz/#!xh0wCRYQ!AaxVlej5jG4YPthojiI403alEtYfrkqq4FfdTy10EcU
-) ([Mirror](https://drive.google.com/file/d/0BzPfvjeuhqoDT0oxaGxPSmJ5Rlk/view?usp=sharing))    
- +    [Old 3DS ou 2DS 9.2.0 - JAP](https://mega.nz/#!dxMUgTDL!sWvpVP4yWL_H66sOMG9VCJh3xMGG0_GgaX22gTpRE24
-) ([Mirror](https://drive.google.com/file/d/0BzPfvjeuhqoDNnNrXzh4UlFPNzQ/view?usp=sharing))    
- +    [Old 3DS ou 2DS 9.2.0 - USA](https://mega.nz/#!VsMTFDIR!-TfpWoCcCNEky-EfWHFDb1Cf6Ob0VJL0oF01J2YD2Cs) ([Mirror](https://drive.google.com/file/d/0BzPfvjeuhqoDRVY4YWVsMjVqTkU/view?usp=sharing))
+ +    <a href="https://plailect.github.io/Guide/9.2.0-20E(Full)_n3DS.torrent" target="_blank">New 3DS 9.2.0 - EUR</a> ([mirror](https://mega.nz/#!F4U32b4B!tPhl3G0HEmzg5Pd5zQ29ndf1icQqU_LBoogygSL13EY)) ([mirror](https://drive.google.com/open?id=0BzPfvjeuhqoDOWpMTWdybzF3TUU))  
+ +    <a href="https://plailect.github.io/Guide/9.2.0-20J(Full)_n3DS.torrent" target="_blank">New 3DS 9.2.0 - JPN</a> ([mirror](https://mega.nz/#!VxcF3TIK!Bm5LgFxo5V4Nepe9ZlWnx7bichE1V7p7pR_HqwimU5M)) ([mirror](https://drive.google.com/file/d/0BzPfvjeuhqoDU2plUWwxa2gtV0E/view?usp=sharing))    
+ +    <a href="https://plailect.github.io/Guide/9.2.0-20U(Full)_n3DS.torrent" target="_blank">New 3DS 9.2.0 - USA</a> ([mirror](https://mega.nz/#!gslWiIoK!SF7uFk9rzWTK6oitCDoeAdvphcCzhKWsnTAMXw7zwOU)) ([mirror](https://drive.google.com/file/d/0BzPfvjeuhqoDbEV2aTRjb1oxekE/view?usp=sharing))    
+~
+ +    <a href="https://plailect.github.io/Guide/9.2.0-20E(Full).torrent" target="_blank">Old 3DS ou 2DS 9.2.0 - EUR</a> ([mirror](https://mega.nz/#!xh0wCRYQ!AaxVlej5jG4YPthojiI403alEtYfrkqq4FfdTy10EcU)) ([mirror](https://drive.google.com/file/d/0BzPfvjeuhqoDT0oxaGxPSmJ5Rlk/view?usp=sharing))    
+ +    <a href="https://plailect.github.io/Guide/9.2.0-20J(Full).torrent" target="_blank">Old 3DS ou 2DS 9.2.0 - JPN</a> ([mirror](https://mega.nz/#!dxMUgTDL!sWvpVP4yWL_H66sOMG9VCJh3xMGG0_GgaX22gTpRE24)) ([mirror](https://drive.google.com/file/d/0BzPfvjeuhqoDNnNrXzh4UlFPNzQ/view?usp=sharing))    
+ +    <a href="https://plailect.github.io/Guide/9.2.0-20U(Full).torrent" target="_blank">Old 3DS ou 2DS 9.2.0 - USA</a> ([mirror](https://mega.nz/#!VsMTFDIR!-TfpWoCcCNEky-EfWHFDb1Cf6Ob0VJL0oF01J2YD2Cs)) ([mirror](https://drive.google.com/file/d/0BzPfvjeuhqoDRVY4YWVsMjVqTkU/view?usp=sharing))
 
 #### Instruções
 **Se já estiver no firmware 9.2.0-20, avance para o passo 18.**
