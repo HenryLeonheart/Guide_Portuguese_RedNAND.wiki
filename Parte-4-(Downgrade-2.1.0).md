@@ -77,26 +77,27 @@ Secção II - Injetar o FBI
 
 ##### Secção III - Backups da NAND
 
-1. Entre no Homebrew Launcher na sysNAND através do ponto de entrada da sua escolha
-2. Abra o OTPHelper
-3. Vá a "NAND Backup & Restore"
-4. Faça backup da EmuNAND para o ficheiro `emuNAND_original.bin` **(Pode usar o botão para Cima / Baixo e Esquerda / Direita para mudar o nome)**
-5. Faça backup da SysNAND para o ficheiro `sysNAND_original.bin`
-6. Pressione Select no menu principal para ejetar o cartão SD
-7. Coloque o cartão SD no computador, copie `sysNAND_original.bin`, `emuNAND_original.bin`, `sysNAND_original.sha` e `emuNAND_original.sha` para um local seguro no seu computador, vai precisar dos ficheiros mais tarde **(Os seus backups devem ter um tamanho idêntico aos [desta](https://github.com/HenryLeonheart/Guide_Portuguese/wiki/Tamanho-da-NAND) página; se não tiver o mesmo tamanho, deve apagá-los e fazer novos backups!)**
-8. Apague `emuNAND_original.bin` do seu cartão SD
-9. Se tiver um cartão SD pequeno e estiver com falta de espaço apague `sysNAND_original.bin` também.
+1. **Agora é uma boa altura para usar um [gestor de saves](https://github.com/meladroit/svdt/releases) para fazer backup de quaisquer saves importantes (no caso de algo acontecer de errado inesperadamente)**
+2. Entre no Homebrew Launcher na sysNAND através do ponto de entrada da sua escolha
+3. Abra o OTPHelper
+4. Vá a "NAND Backup & Restore"
+5. Faça backup da EmuNAND para o ficheiro `emuNAND_original.bin` **(Pode usar o botão para Cima / Baixo e Esquerda / Direita para mudar o nome)**
+6. Faça backup da SysNAND para o ficheiro `sysNAND_original.bin`
+7. Pressione Select no menu principal para ejetar o cartão SD
+8. Coloque o cartão SD no computador, copie `sysNAND_original.bin`, `emuNAND_original.bin`, `sysNAND_original.sha` e `emuNAND_original.sha` para um local seguro no seu computador, vai precisar dos ficheiros mais tarde **(Os seus backups devem ter um tamanho idêntico aos [desta](https://github.com/HenryLeonheart/Guide_Portuguese/wiki/Tamanho-da-NAND) página; se não tiver o mesmo tamanho, deve apagá-los e fazer novos backups!)**
+9. Apague `emuNAND_original.bin` do seu cartão SD
+10. Se tiver um cartão SD pequeno e estiver com falta de espaço apague `sysNAND_original.bin` também.
 
 ##### Secção IV - Preparar a RedNAND
 
-1. Reinsira o cartão SD na 3DS, pressione Start e o botão direito ao mesmo tempo para reiniciar, inicie a 3DS e vá para a RedNAND usando qualquer CFW (se seguiu a parte 3 deste guia, deve fazer issoutlizando o CakesFW a partir do Homebrew Launcher)
+1. Reinsira o cartão SD na 3DS, pressione Start e o botão direito ao mesmo tempo para reiniciar, inicie a 3DS e vá para a RedNAND usando qualquer CFW (se seguiu a parte 3 deste guia, deve fazer isso iniciando o Luma3DS a partir do Homebrew Launcher)
 2. Inicie a aplicação Informações sobre Saúde e Segurança (que agora é o FBI) na RedNAND
 3. Navegue até `TinyFormat.cia` e pressione A para instalar
 4. Pressione o botão Home para sair do FBI e depois abra o TinyFormat usando o ícone do menu principal
 5. Pressione Y para formatar a **RedNAND**
 6. Reinicie e volte à RedNAND e complete a configuração do sistema inicial *sem* vincular um Nintendo Network ID
   + Seja paciente, o arranque depois desta formatação tem sido reportado em como pode demorar 2 minutos para alguns utilizadores!
-7. **Repita os passos 2 até 6, isto não é opcional (por outras palavras, tem de formatar a RedNAND duas vezes com o TinyFormat - se não o fizer, a sua consola pode brickar quando fizer o downgrade)**
+7. **Repita os passos 1 até 6, isto não é opcional (por outras palavras, tem de formatar a RedNAND duas vezes com o TinyFormat - se não o fizer, a sua consola pode brickar quando fizer o downgrade)**
 8. Remova qualquer modificação feitas à TWL ou o PlaiSysUpdater poderá dar erro
 (Se não faz a mínima ideia do qeu isto é, não se preocupe, a maior parte dos utilizadores não precisma de fazer isto)    
     + Para fazer isto, use o [3DNUS](https://github.com/zoltx23/3DNUS/releases) para fazer download do ficheiro stock d TWL_FIRM como um ficheiro CIA  instale-o
