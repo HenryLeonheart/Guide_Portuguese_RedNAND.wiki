@@ -3,13 +3,11 @@ O Homebrew Launcher tem vários pontos de entrada diferentes, ou métodos de arr
 <9.0.0: Pode encontrar informações de como atualizar para 9.2.0-20 [aqui](https://github.com/HenryLeonheart/Guide_Portuguese/wiki/Atualiza%C3%A7%C3%A3o-para-9.2.0). O Browserhax não em suporte nas versões anteriores a 9.0.0.
 
 
-9.0.0 e 9.8.0: deve seguir este guia, mas saltar os passos de alterar a data e a hora e inicializar os dados do browser no início.
+<9.0.0: Pode encontrar instruções para atualizar para o firmware 9.2.0-20 [aqui](https://github.com/HenryLeonheart/Guide_Portuguese/wiki/Atualiza%C3%A7%C3%A3o-para-9.2.0). O Browserhax não funciona nas versões anteriores a 9.0.0.
 
-9.9.0 e 10.5.0: deve seguir este guia tal como se encontra.
+9.9.0 e 11.0.0: deve seguir este guia tal como se encontra.
 
-10.6.0 e 11.0.0, ou tem uma versão do browser (o último número do firmware como por exemplo 11.0.0**-33**) mais baixo que **-20**: Tem de usar as seguintes instruções para pontos de acesso alternativos em vez da parte 1.
-
-Use as seguintes instruções para os vários pontos de acesso alternativos _em vez_ da Parte 1 (dado que o Browserhax e o Menuhax foram corrigidos na versão 10.6.0 e versões com menos do que -20 não podem ser usadas com o Browserhax.)
+Use as seguintes instruções para os vários pontos de acesso alternativos _em vez_ da Parte 1 caso tenha um dos seguintes jogos.
 
 + [ninjhax](http://smealum.github.io/ninjhax2/) (requer o jogo Cubic Ninja)
 + [smashbroshax](https://gbatemp.net/threads/tutorial-using-smashhax-with-linux.397194/) (requer o Super Smash Bros e **só funciona na New 3DS**)
@@ -18,12 +16,11 @@ Use as seguintes instruções para os vários pontos de acesso alternativos _em 
 + [freakyhax](https://plutooo.github.io/freakyhax/) (requer o jogo Freakyforms Deluxe)
 + [basehaxx](https://mrnbayoh.github.io/basehaxx/) (requer o Pokémon Omega Ruby/Alpha Sapphire entre a versão 1.0 e 1.4 com acesso às bases secretas e outra 3DS que tenha o Homebrew Launcher)
 + [BASICSploit](https://mrnbayoh.github.io/basicsploit/) (requer o SmileBASIC)
++ [smilehax](https://plutooo.github.io/smilehax/) (requer o SmileBASIC)
 
-**11.0.0: TEM de ter ter feito um downgrade através de um hardmod para poder completar a parte 2 a seguir.**
+**11.0.0: TEM de ter ter feito um [downgrade do firmware](https://github.com/HenryLeonheart/Guide_Portuguese/wiki/Downgrade-do-Firmware) para poder completar a parte 2 a seguir.**
 
-<9.0.0: Pode encontrar instruções para atualizar para o firmware 9.2.0-20 [aqui](https://github.com/HenryLeonheart/Guide_Portuguese/wiki/Atualiza%C3%A7%C3%A3o-para-9.2.0). O Browserhax não funciona nas versões anteriores a 9.0.0.
-
-Se utiliza um jogo como método de entrada, necessita de entrar no Homebrew Launcher através dele em vez do browserhax ou menuhax enquanto estiver na versão 10.6.0/10.7.0. Após completar o downgrade inicial para a versão 9.2.0, já não necessita do jogo para completar o resto do guia.
+Após completar o downgrade inicial para a versão 9.2.0, já não necessita do jogo (caso utilize) para completar o resto do guia.
 
 #### Visão geral dos passos
 
