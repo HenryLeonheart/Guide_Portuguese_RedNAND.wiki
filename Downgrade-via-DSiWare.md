@@ -74,7 +74,7 @@ A razão pela qual compra-se o jogo num NNID descartável é que o NNID transfer
 2. Vá a "SysNAND Backup/Restore", e depois selecione a opção "Health & Safety Dump" para descarregar a aplicação de Saúde & Segurança para o ficheiro `hs.app` **(Pode usar o botão para Cima / Baixo e Esquerda / Direita para mudar o nome)**
 3. Pressione Select para ejetar o cartão SD e colocá-lo no computador
 4. Extraia o Universal Inject Generator e copie o ficheiro 'hs.app' do cartão SD e o 'FBI.cia' do zip do FBI para a pasta input
-5. Faça duplo clique no 'go.bat' (ou execute 'go.sh' no _Terminal com o Linux_ ou duplo clique no ficheiro 'Mac_inject_launcher.app' num _Mac_)
+5. Faça duplo clique no ficheiro `go.bat` *(ou execute o ficheiro `go.sh` com o Terminal no Linux, ou faça duplo cliqueno ficheiro `Mac_inject_launcher.app` no Mac)*
 6. Copie o ficheiro 'FBI_inject_with_banner.app' para a raíz do cartão SD e reinsira o cartão na 3DS
 7. Pressione B no Hourglass9, vá a SysNAND Backup/Restore" e selecione "Health & Safety Inject"
 8. Pressione para baixo e selecione 'FBI_inject_with_banner.app', depois pressione A para injetar
