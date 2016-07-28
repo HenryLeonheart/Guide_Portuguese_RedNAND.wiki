@@ -41,26 +41,25 @@ De seguida, atualizaremos a RedNAND para a versão mais recente, mas não a SysN
 5. Reinsira o cartão SD na 3DS, ligue-a e depois abra o Homebrew Launcher com o ponto de entrada à sua escolha
 6. Abra o EmuNAND9 **(Isto pode ter de ser repetido algumas vezes - se mesmo assim não funcionar, tente refazer o downgrade para verificar que está tudo bem)**
 7. Selecione a opção "Complete RedNAND setup"
-8. Ignore a mensagem sobre o `starter.bin` e pressione A para continuar
-9. Confirme e aguarde pelo fim do processo
-10. Pressione Select no menu principal para ejetar o cartão SD
-11. Coloque o cartão SD no computador e copie os ficheiros de volta para o cartão SD
-12. Reinsira o cartão SD na 3DS e pressione Start para reiniciar 
-13. Abra o Homebrew Launcher através do ponto de entrada que preferir
-14. Abra o Luma3DS **(Isto pode fazer com que apareça um ecrã preto algumas vezes, tente outra vez)**
-15. Ative a opção "Show current NAND in System Settings"
-16. Pressione Start para entrar na RedNAND
+8. Confirme e aguarde pelo fim do processo
+9. Pressione Select no menu principal para ejetar o cartão SD
+10. Coloque o cartão SD no computador e copie os ficheiros de volta para o cartão SD
+11. Reinsira o cartão SD na 3DS e pressione Start para reiniciar 
+12. Abra o Homebrew Launcher através do ponto de entrada que preferir
+13. Abra o Luma3DS **(Isto pode fazer com que apareça um ecrã preto algumas vezes, tente outra vez)**
+14. Ative a opção "Show current NAND in System Settings"
+15. Pressione Start para entrar na RedNAND
  + Deve primeiro executar o Luma3DS a partir do Hmebrew Launcher sempre que quiser entrar na RedNAND
  + Seja paciente, o arranque depois desta formatação tem sido reportado em como pode demorar 2 minutos para alguns utilizadores!
-17. Se iniciar o menu principal, está na RedNAND
-18. Reinicie a consola para ir para a SysNAND e vá de novo ao Homebrew Launcher através do ponto de entrada que preferir (o menuhax irá sempre abrir o Homebrew Launcher a partir da SysNAND)
-19. Abra o TinyFormat
-20. Pressione o botão Y para formatar a sua SysNAND (Não se preocupe, está tudo guardado na RedNAND)
-21. Faça a configuração inicial sem vincular o seu Nintendo Network ID (NNID), ele tem de continuar vinculado à RedNAND para evitar problemas
-22. Reinstale o menuhax na SysNAND dado que a formatação removeu-o
-23. Inicie a RedNAND
-24. Abra as Definições da Consola, depois "Definições da Internet", depois "Definições de Ligação" e escolha a sua atual ligação à Internet, carregue em "Alterar Definições" e carregue no botão para a direita uma vez para ver o botão "DNS". Carregue no botão.
-25. Verifique que tem um "Sim" nas definições do DNS (Obtenção Automática de DNS)
-26. **Se não viu "Emu" na frente do número da versão do firmware, então não está na RedNAND, NÃO ATUALIZE, DESCUBRA O QUE ACONTECEU DE ERRADO**
-27. Atualize a sua **RedNAND** para a versão mais atualizada usando as definições de sistema da 3DS (**Quando sair das Definições do sistema / Gestão de Dados, irá voltar à SysNAND pelo que tenha a certeza de que está na RedNAND antes de atualizar!**)
-28. A 3DS neste momento está configurada, deve abrir o Luma3DS a partir do Homebrew Launcher sempre que quiser entrar na RedNAND; No final deste guia, irá iniciar a consola na SysNAND através de CFW por defeito em vez da SysNAND normal
+16. Se iniciar o menu principal, está na RedNAND
+17. Reinicie a consola para ir para a SysNAND e vá de novo ao Homebrew Launcher através do ponto de entrada que preferir (o menuhax irá sempre abrir o Homebrew Launcher a partir da SysNAND)
+18. Abra o TinyFormat
+19. Pressione o botão Y para formatar a sua SysNAND (Não se preocupe, está tudo guardado na RedNAND)
+20. Faça a configuração inicial sem vincular o seu Nintendo Network ID (NNID), ele tem de continuar vinculado à RedNAND para evitar problemas
+21. Reinstale o menuhax na SysNAND dado que a formatação removeu-o
+22. Inicie a RedNAND
+23. Abra as Definições da Consola, depois "Definições da Internet", depois "Definições de Ligação" e escolha a sua atual ligação à Internet, carregue em "Alterar Definições" e carregue no botão para a direita uma vez para ver o botão "DNS". Carregue no botão.
+24. Verifique que tem um "Sim" nas definições do DNS (Obtenção Automática de DNS)
+25. **Se não viu "Emu" na frente do número da versão do firmware, então não está na RedNAND, NÃO ATUALIZE, DESCUBRA O QUE ACONTECEU DE ERRADO**
+26. Atualize a sua **RedNAND** para a versão mais atualizada usando as definições de sistema da 3DS (**Quando sair das Definições do sistema / Gestão de Dados, irá voltar à SysNAND pelo que tenha a certeza de que está na RedNAND antes de atualizar!**)
+27. A 3DS neste momento está configurada, deve abrir o Luma3DS a partir do Homebrew Launcher sempre que quiser entrar na RedNAND; No final deste guia, irá iniciar a consola na SysNAND através de CFW por defeito em vez da SysNAND normal
