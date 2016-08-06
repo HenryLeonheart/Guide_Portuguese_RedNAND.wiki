@@ -12,7 +12,7 @@ Esta secção do guia faz parte da secção [Atualização para 9.2.0](https://g
 
 #### Instruções
 1. Copiar o `arm11.bin` e `arm9.bin` do ficheiro zip do OTPHelper para a raíz do cartão SD
-1. Abrir a URL `http://dukesrg.github.io/2xrsa.html?arm11.bin` na sua 3DS
+1. Abrir a URL http://dukesrg.github.io/2xrsa.html?arm11.bin na sua 3DS
 2. O OTPHelper vai iniciar , depois selecione a opção "Dump otp.bin (0x100)"
 3. Pressione Select no menu principal para ejetar o cartão SD
 4. Coloque o cartão SD no seu computador e copie o `otp.bin` para um local seguro no seu computador
