@@ -15,20 +15,24 @@ Esta secção do guia faz parte da secção [Atualização para 9.2.0](https://g
   + [1.0.0 QR](https://i.imgur.com/7Q35Tuy.png) (<a href="https://plailect.github.io/Guide/1.0.0_qr.torrent" target="_blank">mirror</a>)    
   + [1.1.0 QR](https://i.imgur.com/vq8D7Mz.png) (<a href="https://plailect.github.io/Guide/1.2.0_qr.torrent" target="_blank">mirror</a>)    
   + [2.1.0 QR](https://i.imgur.com/VP1D8vt.png) (<a href="https://plailect.github.io/Guide/2.1.0_qr.torrent" target="_blank">mirror</a>)    
-  + [2.2.0 QR](https://i.imgur.com/hGnRAq8.png) (<a href="https://plailect.github.io/Guide/2.2.0_qr.torrent" target="_blank">mirror</a>)      
+  + [2.2.0 QR](https://i.imgur.com/hGnRAq8.png) (<a href="https://plailect.github.io/Guide/2.2.0_qr.torrent" target="_blank">mirror</a>)    
+  
 
 
 #### Instruções
 
-1. [**Coloque o windows a mostrar as extensões**](https://support.microsoft.com/en-us/kb/865219) (for windows users)
-2. Copie o `code.bin` para a raíz do cartão SD
-3. Copie o `load.bin` para a raíz do cartão SD
-4. Abra o Cubic Ninja
-5. Selecione "Create", depois "QR Code" e por fim "Scan QR Code"
-6. Scaneie o código QR da secção "O que é necessário"
-7. Coloque o cartão SD no seu computador e copie o ficheiro `otp.bin` para um local seguro no seu computador
-8. Verifique que o `otp.bin` tem 256 bytes
-9. Faça backup do `otp.bin` para vários locais (como por exemplo, armazenamento na nuvem online)
+1. [**Coloque o windows a mostrar as extensões**](https://support.microsoft.com/en-us/kb/865219) (para utilizadores do Windows)
+2. Crie um ficheiro de texto em branco chamado `otp.txt` na raíz do cartão SD
+3. Renomeie `otp.txt` para `otp.bin` na raíz do cartão SD (tenha a certeza que o está a fazer através de `clique com o botão direito -> Propriedades` e que **NÃO** se chama `otp.txt.bin`)
+4. Copie o `code.bin` para a raíz do cartão SD
+5. Copie o `load.bin` para a raíz do cartão SD
+6. Abra o Cubic Ninja
+7. Selecione "Create", depois "QR Code" e por fim "Scan QR Code"
+8. Scaneie o código QR da secção "O que é necessário" que se refere à sua versão da consola
+9. Coloque o cartão SD no seu computador
+10. Verifique que o `otp.bin` tem 256 bytes (fazendo `clique com o botão direito -> Propriedades` e que **NÃO** se chama `otp.txt.bin`)
+11. Copie `otp.bin` para um local seguro no seu computador
+12. Faça backup do `otp.bin` para vários locais (como por exemplo, armazenamento na nuvem online)
 
 
 Pode fazer agora o seguinte **nesta ordem**:
