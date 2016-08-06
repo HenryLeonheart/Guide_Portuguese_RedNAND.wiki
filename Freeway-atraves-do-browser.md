@@ -1,21 +1,21 @@
-Most 3DS CFW applications and software are designed for use with a SysNAND version between 9.0.0 and 9.2.0. If you are below version 9.0.0, you will need to use this guide to update your 3DS without going all the way to the latest version.    
+A Maioria das aplicações CFW e software foram feitos para usar uma versão da SysNAND entre 9.0.0 e 9.2.0. Se está numa versão anterior a 9.0.0, vai precisar de usar este guia para atualizar a sua 3DS sem ir para a versão mais recente.
 
-If you are on versions 9.0.0 through 10.7.0 you can just follow the instructions [here](https://github.com/Plailect/Guide/wiki/Get-Started).
+Se está numa versão entre 9.0.0 e 10.7.0, pode simplesmente seguir [estas](https://github.com/HenryLeonheart/Guide_Portuguese/wiki/In%C3%ADcio) instruções.     
 
-If you already have a RedNAND setup, this guide deals exclusively with SysNAND and you should follow all instructions from within or applying to SysNAND.
+Se já tem uma RedNAND, este guia lida exclusivamente com a SysNAND e deve seguir todas as instruções através da mesma ou da SysNAND.
 
-Note that the terms EmuNAND and RedNAND refer to slightly different implementations of [the same concept](http://3dbrew.org/wiki/NAND_Redirection).
+Tome nota que os termos EmuNAND e RedNAND referem-se a métodos ligeiramente diferentes do [mesmo conceito](http://3dbrew.org/wiki/NAND_Redirection).
 
-This section of the guide is just a part of the larger [9.2.0 Update](https://github.com/Plailect/Guide/wiki/9.2.0-Update) section.
+Esta secção do guia faz parte da secção [Atualização para 9.2.0](https://github.com/HenryLeonheart/Guide_Portuguese/wiki/Atualiza%C3%A7%C3%A3o-para-9.2.0)
 
-#### What you need
+#### O que é necessário
 
-* The latest release of [Decrypt9WIP](https://github.com/d0k3/Decrypt9WIP/releases/)
-* The latest release of [Freeway](https://github.com/Wolfvak/freeway/releases/)
-* The latest release of [sysUpdater](https://github.com/profi200/sysUpdater/releases/)
-* The latest release of [FBI](https://github.com/Steveice10/FBI/releases/)
-* The latest version of [Universal Inject Generator](https://github.com/d0k3/Universal-Inject-Generator/archive/master.zip)
-* The 9.2.0 firmware pack zip file for your device and region:
+* Versão mais recente do [Decrypt9WIP](https://github.com/d0k3/Decrypt9WIP/releases/)
+* Versão mais recente do [Freeway](https://github.com/Wolfvak/freeway/releases/)
+* Versão mais recente do [sysUpdater](https://github.com/profi200/sysUpdater/releases/)
+* Versão mais recente do [FBI](https://github.com/Steveice10/FBI/releases/)
+* Versão mais recente do [Universal Inject Generator](https://github.com/d0k3/Universal-Inject-Generator/archive/master.zip)
+* Os ficheiros zipados da versão 9.2.0 para a sua consola e região:
  +    <a href="https://plailect.github.io/Guide/9.2.0-20E(Full)_n3DS.torrent" target="_blank">New 3DS 9.2.0 - EUR</a> ([mirror](https://mega.nz/#!F4U32b4B!tPhl3G0HEmzg5Pd5zQ29ndf1icQqU_LBoogygSL13EY)) ([mirror](https://drive.google.com/open?id=0BzPfvjeuhqoDOWpMTWdybzF3TUU))  
  +    <a href="https://plailect.github.io/Guide/9.2.0-20J(Full)_n3DS.torrent" target="_blank">New 3DS 9.2.0 - JPN</a> ([mirror](https://mega.nz/#!VxcF3TIK!Bm5LgFxo5V4Nepe9ZlWnx7bichE1V7p7pR_HqwimU5M)) ([mirror](https://drive.google.com/file/d/0BzPfvjeuhqoDU2plUWwxa2gtV0E/view?usp=sharing))    
  +    <a href="https://plailect.github.io/Guide/9.2.0-20U(Full)_n3DS.torrent" target="_blank">New 3DS 9.2.0 - USA</a> ([mirror](https://mega.nz/#!gslWiIoK!SF7uFk9rzWTK6oitCDoeAdvphcCzhKWsnTAMXw7zwOU)) ([mirror](https://drive.google.com/file/d/0BzPfvjeuhqoDbEV2aTRjb1oxekE/view?usp=sharing))    
@@ -24,39 +24,39 @@ This section of the guide is just a part of the larger [9.2.0 Update](https://gi
  +    <a href="https://plailect.github.io/Guide/9.2.0-20J(Full).torrent" target="_blank">Old 3DS or 2DS 9.2.0 - JPN</a> ([mirror](https://mega.nz/#!dxMUgTDL!sWvpVP4yWL_H66sOMG9VCJh3xMGG0_GgaX22gTpRE24)) ([mirror](https://drive.google.com/file/d/0BzPfvjeuhqoDNnNrXzh4UlFPNzQ/view?usp=sharing))    
  +    <a href="https://plailect.github.io/Guide/9.2.0-20U(Full).torrent" target="_blank">Old 3DS or 2DS 9.2.0 - USA</a> ([mirror](https://mega.nz/#!VsMTFDIR!-TfpWoCcCNEky-EfWHFDb1Cf6Ob0VJL0oF01J2YD2Cs)) ([mirror](https://drive.google.com/file/d/0BzPfvjeuhqoDRVY4YWVsMjVqTkU/view?usp=sharing))
 
-#### Instructions
+#### Instruções
 
-2. Copy `Freeway.dat` to the root of your SD card
-3. Copy `Decrypt9WIP.dat` from the Decrypt9WIP zip to the root of your SD card
-5. Delete any existing `updates` folder from your SD card if there is one
-6. Copy the `updates` folder from the 9.2.0 firmware zip to the root of your SD card
-7. Copy sysUpdater.cia from the sysUpdater zip to the root of your SD card
-8. Eject your SD card and put it back in your 3DS
-9. Open the browser and go to the following URL on your 3DS
+1. Copie o ficheiro `Freeway.dat` para a raíz do cartão SD
+2. Copie o ficheiro `Decrypt9WIP.dat` do ficheiro zipado Decrypt9WIP para a raíz do cartão SD
+3. Apague qualquer pasta `updates` que tenha no cartão SD se existe alguma
+4. Copie a pasta `updates` do ficheiro zipado do firmware 9.2.0 para a raíz do cartão SD
+5. Copie o sysUpdater.cia do ficheiro zip do sysUpdater para a raíz do cartão SD
+6. Ejete o cartão SD e coloque-o na sua 3DS
+7. Abra o browser e vá ao seguinte link na sua 3DS
     + `https://dukesrg.github.io/?Decrypt9WIP.dat`
-10. If the exploit was successful, you will have booted into Decrypt9
-10. Go to "SysNAND Options", then "Miscellaneous...", then select the "Health & Safety Dump" option to dump Health & Safety to `hs.app` **(you can use Up and Down / Left and Right to change the name)**
-12. Press Select to eject your SD card, then put it in your computer
-13. Extract Universal Inject Generater, then copy both `hs.app` from your SD card and `FBI.cia` from the FBI zip to the `input` folder
-14. Double click `go.bat` *(or  execute `go.sh` with Terminal on Linux, or double click `Mac_inject_launcher.app` on Mac)*
-15. Copy `FBI_inject_with_banner.app` to the root of your SD card and reinsert your SD card into your 3DS
-16. Press B on Decrypt9, then go to "SysNAND Options", then "Miscellaneous...", and select the "Health & Safety Inject" option
-17. Press down once to select `FBI_inject_with_banner.app`, then press A to inject
-18. Go back to the EmuNAND file options menu in Decrypt9 *(If you have one)*
-19. Backup EmuNAND to `emuNAND.bin` *(If you have one)*
-19. Go to the SysNAND file options menu on the main menu
-29. Backup SysNAND to `sysNAND.bin`
-7. Press Select on the main menu to eject your SD card
-8. Put your SD card in your computer, then rename `sysNAND.bin` and `emuNAND.bin` *(If you have one)* to `sysNAND-OLD.bin` and `emuNAND-OLD.bin` *(If you have one)*
-9. Copy over `sysNAND-OLD.bin` and `emuNAND-OLD.bin` *(If you have one)* to a safe folder on your computer in case you ever want to revert to this version
-10. Delete `sysNAND-OLD.bin` and `emuNAND-OLD.bin` *(If you have one)* from your SD card
-18. Reinsert your SD card into your 3DS, then press Start to restart your 3DS
-9. Open the browser and go to the following URL on your 3DS
+8. Se o exploit tiver sido bem sucedido, o Decrypt9 deve ter sido aberto com sucesso
+9. Vá a "SysNAND File Options", depois "Miscellaneous..." e selecione "Health & Safety Dump" para descarregar o ficheiro `hs.app` **(pode usar o botão para Cima e para Baixo / Esquerda e Direita para mudar o nome)**
+10. Pressione Select para ejetar o cartão SD e coloque-o no computador
+11. Extraia o Universal Inject Generator e copie ambos os ficheiros `hs.app` do seu cartão SD e o `FBI.cia` da ficheiro zipado do FBI para a pasta `input`
+12. Faça duplo clique no ficheiro `go.bat` *(ou execute o ficheiro `go.sh` com o Terminal no Linux, ou faça duplo cliqueno ficheiro `Mac_inject_launcher.app` no Mac)*
+13. Copie o ficheiro `FBI_inject_with_banner.app` para a raíz do cartão SD e reinsira o cartão SD na sua 3DS
+14. Pressione B no Decrypt9 e vá a "SysNAND Options", depois  "Miscellaneous..." e selecione "Health & Safety Inject"
+15. Pressione o botão para baixo uma vez e selecione `FBI_inject_with_banner.app`, depois pressione A para injetar
+16.  Volte a "EmuNAND Options" no Decrypt9, depois "EmuNAND Backup Restore..." e por fim "NAND Backup"
+17. Faça backup da EmuNAND para `emuNAND.bin`
+18. Vá a "SysNAND Options" no menu principal, depois "SysNAND Backup Restore..." e por fim "NAND Backup"
+19. Faça backup da SysNAND para sysNAND.bin`
+20. Pressione Select no menu principal para ejetar o seu cartão SD
+21. Coloque o cartão SD no seu computador e renomeie `sysNAND.bin` e `emuNAND.bin` *se tiver uma* para `sysNAND-OLD.bin` e `emuNAND-OLD.bin`
+22. Copie `sysNAND-OLD.bin` e `emuNAND-OLD.bin` *se tiver uma* para um local seguro no seu computador no caso de alguma vez querer voltar a esta versão
+23. Apague `sysNAND-OLD.bin` e `emuNAND-OLD.bin` *se tiver uma* do seu cartão SD
+24. Reinsira o seu cartão SD na 3DS e pressione Start para reiniciar a sua 3DS
+25. Abra o browser e vá ao seguinte link na sua 3DS
     + `https://dukesrg.github.io/?Freeway.dat`
-    + If you get an error, [follow this troubleshooting guide](https://github.com/Plailect/Guide/wiki/Troubleshooting#ts_browser)
-24. Your 3DS will reboot back into the home menu
-25. Launch the Health and Safety Application (which is now FBI)
-26. Navigate to `sysUpdater.cia` and press A to install
-28. Press the home button to go to the home menu, then open the sysUpdater application and press the A button to install
+    + Se tiver um erro, siga o [guia de resolução de problemas](https://github.com/HenryLeonheart/Guide_Portuguese/wiki/Resolu%C3%A7%C3%A3o-de-Problemas/#ts_browser)
+26. A sua 3DS irá reiniciar para o menu principal
+27. Inicie a aplicação Informações sobre Saúde e Segurança (que agora é o FBI)
+28. Navegue para `sysUpdater.cia` e pressione A para instalar
+29. Pressione o botão do menu principal e abra a aplicação sysUpdater pressionando A para instalar
 
-You can now follow the rest of this guide from [here](https://github.com/Plailect/Guide/wiki/Get-Started).
+Agora pode seguir o resto do guia a partir [daqui](https://github.com/HenryLeonheart/Guide_Portuguese/wiki/In%C3%ADcio).
