@@ -42,7 +42,7 @@ Uma grande parte deste guia é demorosa devido a extrações da NAND e downgrade
 
 As regiões C,K e T podem temporariamente mudar para U, E ou J mas isso é fora do âmbito deste guia e portanto não irá ser explicado. 
 
-Este guia foi escrito pelo Plailect onde o processo foi refinado e o software desenvolvido pela gente fantástica do [#Cakey no Freenode](https://webchat.freenode.net/?channels=%23Cakey). Veja a página de créditos para os créditos completos, este guia não existiria sem eles. 
+Este guia foi escrito pelo Plailect onde o processo foi refinado e o software desenvolvido pelo pessoal fantástico do #Cakey no Freenode. Veja a página de créditos para os créditos completos, este guia não existiria sem eles. 
 
 Sha256Sum | Zip File
 :---: | :---:
