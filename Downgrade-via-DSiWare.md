@@ -13,19 +13,18 @@ Este explot requer que faça uma [Transferência de dados](https://www.nintendo.
   + Old 3DS -> Old 3DS
   + Old 3DS -> New 3DS
 
+**O NNID da 3DS #1 vai ficar preso na 3DS #2 a não ser que faça uma nova transferência ou ligue para a Nintendo (detalhes nas instruções)**
+
 Ambos os sistemas TÊM de ser da mesma região.
 
 As Transferências de dados podem ser feitas apenas uma vez por semana.
-
-A razão pela qual compra-se o jogo num NNID descartável é que o NNID transferido não pode voltar para a consola inicial (exceto por outra transferência, o que nem sempre é possível dado que de uma O3DS para uma N3DS, o processo é irreversível)
-
 
 #### O que é necessário
 
 * Duas 3DS
   + **3DS #1**: Esta 3DS têm de ter algum Custom Firmware (arm9loaderhax ou EmuNAND/RedNAND)
   + **3DS #2**: Esta 3DS tem de ser stock (sem modificações)
-* (**NÃO COMPRE O JOGO AINDA**) Vai comprar um dos seguintes jogos DSiWare com vulnerabilidades (uma cópia pirateada do jogo **irá** funcionar) **como parte das instruções**.
+* Compre um dos seguintes jogos com vulnerabilidades (uma cópia pirata do jogo **NÃO** vai funcionar)
   + **Fieldrunners**: Funciona nas regiões **USA + EUR** (nunca saíu na região JPN)  
   + **Guitar Rock Tour**: Funciona região **EUR apenas** (o jogo foi retirado de todas as regiões, portanto já o deve ter instalado)
   + **Legends of Exidia**: Funciona nas regiões **USA + EUR** (título retirado da eShop JPN)
@@ -59,14 +58,7 @@ A razão pela qual compra-se o jogo num NNID descartável é que o NNID transfer
 8. Reinsira cada cartão SD de volta nas consolas correspondentes
 9. Pressione Start para reiniciar
 
-##### Secção II - Formatar a 3DS #1
-
-1. Na **3DS #1**, vá à quinta página da opção "Outras Definições" e selecione "Formatar Memória", depois siga todas as instruções
-2. Copie todos os ficheiros do seu backup de volta para a sua consola **exceto** a pasta `Nintendo 3DS` (só torna o processo mais lento e não é precisa)
-3. Inicie a consola e termine a configuração inicial
-4. Vá às Definições da Consola na **3DS #1** e crie um **novo** Nintendo Network ID (NNID)**(se usar um NNID já existente, vai ficar vinculado à 3DS #2!)**
-
-##### Secção III - Injetar o FBI
+##### Secção II - Injetar o FBI
 
 **Se o FBI ainda está injetado na aplicação Informações sobre Saúde e Segurança (verifique agora), pode passar esta parte á frente!**
 
@@ -80,7 +72,7 @@ A razão pela qual compra-se o jogo num NNID descartável é que o NNID transfer
 8. Pressione para baixo e selecione 'FBI_inject_with_banner.app', depois pressione A para injetar
 9. Volte ao menu principal e pressione Start para reiniciar
 
-##### Secção IV - Instalar o save
+##### Secção III - Instalar o save
 
 1. Compre um dos seguintes jogos DSiWare com vulnerabilidades (uma cópia pirata do jogo **não** vai funcionar)
   + **Fieldrunners**: Funciona nas regiões **USA + EUR**
@@ -102,7 +94,7 @@ A razão pela qual compra-se o jogo num NNID descartável é que o NNID transfer
 10. Pressione o botão B para voltar ao menu principal
 11. Pressione o botão Start para sair
 
-##### Secção V - Transferência de dados
+##### Secção IV - Transferência de dados
 
 1. Pressione Start para iniciar o Hourglass9
 2. Se não tem um `sysNAND-A9LHAX.bin` no seu computador feito durante a Parte 5, faça o seguinte:
@@ -126,14 +118,16 @@ A razão pela qual compra-se o jogo num NNID descartável é que o NNID transfer
 10. Vá a [este link](http://www.nintendo.pt/Assistencia/Nintendo-3DS-e-Nintendo-2DS/Transfer-ecirc-ncia-de-dados-entre-consolas-Nintendo-3DS-e-Nintendo-3DS-XL/Como-efetuar-uma-transferencia-de-dados-com-as-consolas-Nintendo-3DS-e-Nintendo-3DS-XL/Como-efetuar-uma-transferencia-de-dados-com-as-consolas-Nintendo-3DS-e-Nintendo-3DS-XL-592194.html) ou [este vídeo](http://www.nintendo.pt/Assistencia/Nintendo-3DS-e-Nintendo-2DS/Transfer-ecirc-ncia-de-dados-entre-consolas-Nintendo-3DS-e-Nintendo-3DS-XL/Video-demonstrativo-Transferencia-de-dados-entre-as-consolas-Nintendo-3DS-e-Nintendo-3DS-XL/Video-demonstrativo-Transferencia-de-dados-entre-as-consolas-Nintendo-3DS-e-Nintendo-3DS-XL-592201.html) e siga as instruções oficiais da Nintendo para transferir um sistema para outro tendo em conta o que leu acima.
 
 
-##### Secção VI - Restaurar a 3DS #1   
+##### Secção V - Restaurar a 3DS #1   
 
 1. Complete a configuração inicial da **3DS #1**
-2. Vá às Definições da Consola e loguese novamente com o seu NNID inicial antes de restaurar a NAND no próximo passo
+2. Siga uma das seguintes opções*(ou nenhuma se não se importar que o NNID da **3DS #1** não fique funcional)*
++    + Siga o resto das secções e depois o guia completo na **3DS #2**, espere uma semana e depois faça novamente Transferência de dados da **3DS #2** para a  **3DS #1** *(lembre-se que não pode transferir de uma New 3DS para uma Old 3DS)*
++    + Vá às Definições da Consola e tente se conectar com o seu NNID inicial, depois ligue para a Nintendo e fale-lhes sobre o erro que teve
 3. Reinicie a **3DS #1** enquanto pressiona Start para iniciar Hourglass9
 4. Vá a "SysNAND Backup/Restore" e restaure a SysNAND a partir do backup `sysNAND-A9LHAX.bin`
 
-##### Secção VII - Backup do firmware da 3DS #2
+##### Secção VI - Backup do firmware da 3DS #2
 
 1. Copie `boot.nds` para a raíz do cartão SD da **3DS #2**
 2. Copie a pasta 'dgTool' para a raíz do cartão SD da **3DS #2**
@@ -150,7 +144,7 @@ A razão pela qual compra-se o jogo num NNID descartável é que o NNID transfer
 8. Coloque o cartão SD no seu computador, depois copie 'F0F1_N3DS.bin' ou 'F0F1_O3DS.bin' (dependendo da sua consola) para um local seguro; faça backups em vários locais; este backup vai salvá-lo de um bloqueio da consola se algo correr mal.
 
 
-##### Secção VIII - Fazer flash do firmware da 3DS #2
+##### Secção VII - Fazer flash do firmware da 3DS #2
 
 1. Inicie o jogo DSiWare na **3DS #2**
 2. Inicie o dgTool usando o jogo DSiWare
@@ -161,5 +155,5 @@ A razão pela qual compra-se o jogo num NNID descartável é que o NNID transfer
 4. Saia do dgTool
 5. Reinicie
 
-A versão de software da **3DS #2** *não* terá mudado nas Definições da Consola mas o exploit funcionou
+A versão de software da **3DS #2** *NÃO* terá mudado nas Definições da Consola mas o exploit funcionou
 
