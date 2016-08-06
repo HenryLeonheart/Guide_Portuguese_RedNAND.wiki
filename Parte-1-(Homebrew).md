@@ -5,7 +5,14 @@ O Homebrew Launcher tem vários pontos de entrada diferentes, ou métodos de arr
 
 <9.0.0: Pode encontrar instruções para atualizar para o firmware 9.2.0-20 [aqui](https://github.com/HenryLeonheart/Guide_Portuguese/wiki/Atualiza%C3%A7%C3%A3o-para-9.2.0). O Browserhax não funciona nas versões anteriores a 9.0.0.
 
-9.9.0 e 11.0.0: deve seguir este guia tal como se encontra.
+9.9.0 a 10.6.0: deve seguir este guia tal como se encontra.
+
+\>=10.7.0:   
+Coloque o seu DNS primário como `107.211.140.065` para não ativar o verificador da versão do browser.
+  + Se está nesta versão do browser, se recebeu uma mensagem para atualizar o browser, vai precisar de um ponto de acesso alternativo descrito abaixo dado o seu browser ter detetado que não está na versão mais recente do firmware
+  + Assim que esta mensagem aparece pela primeira vez, é impossível removê-la por isso precisa de um ponto de acesso alternativo
+
+\>=9.0.0 mas com uma versão do browser (último número na versão do firmware, como por exemplo 11.0.0**-33**) que seja inferior a **-20**:   
 
 Use as seguintes instruções para os vários pontos de acesso alternativos _em vez_ da Parte 1 caso tenha um dos seguintes jogos.
 
@@ -16,11 +23,12 @@ Use as seguintes instruções para os vários pontos de acesso alternativos _em 
 + [freakyhax](https://plutooo.github.io/freakyhax/) (requer o jogo Freakyforms Deluxe)
 + [basehaxx](https://mrnbayoh.github.io/basehaxx/) (requer o Pokémon Omega Ruby/Alpha Sapphire entre a versão 1.0 e 1.4 com acesso às bases secretas e outra 3DS que tenha o Homebrew Launcher)
 + [BASICSploit](https://mrnbayoh.github.io/basicsploit/) (requer o SmileBASIC)
-+ [smilehax](https://plutooo.github.io/smilehax/) (requer o SmileBASIC)
+[smilehax](https://plutooo.github.io/smilehax/) (requer o SmileBASIC)
++ [stickerhax](https://github.com/yellows8/stickerhax) (requer o Paper Mario: Sticker Star e outra 3DS que tenha o Homebrew Launcher)
 
 **11.0.0: TEM de ter ter feito um [downgrade do firmware](https://github.com/HenryLeonheart/Guide_Portuguese/wiki/Downgrade-do-Firmware) para poder completar a parte 2 a seguir.**
 
-Após completar o downgrade inicial para a versão 9.2.0, já não necessita do jogo (caso utilize) para completar o resto do guia.
+Se está a usar um jogo para hax porque a sua versão do browser é incompatível, vai precisar de entrar no Homebrew Launcher usando-o e instalar o menuhax. Depois de instalar o menuhax, já não necessita do jogo para completar o resto do guia.
 
 #### Visão geral dos passos
 
@@ -28,7 +36,7 @@ Esta secção irá guiá-lo desde o descarregamento do Starter Pack do Homebrew 
 
 Todos os pontos de acesso *hax (sendo os mais usados o Ninjhax, oot3dhax, menuhax e browserhax) após iniciarem o código exploit, iniciam um ficheiro chamado boot.3dsx que neste caso é o Homebrew Laucher. O ficheiro em questão pode ser qualquer homebrew `.3dsx` válido mas o Homebrew Launcher é preferível porque permite executar outros programas homebrew quando iniciado.
 
-Este guia usa o browserhax que inicia o Homebrew Launcher através de um site, para instalar o menuhax que usa os temas da 3DS como exploit e é executado quando a consola inicia, sendo que se tiver a consola numa versão acima de 10.6.0, vai precisar de um dos pontos de acesso alternativos descritos acima.
+Este guia usa o browserhax que inicia o Homebrew Launcher através de um site, para instalar o menuhax que usa os temas da 3DS como exploit e é executado quando a consola inicia. O Browserhax não funciona em algumas versões do browser e como resultado, se está numa dessas versões, vai precisar de um ponto de acesso alternativo descrito acima.
 
 Todas as versões acima de 9.9.0 incluem uma versão do browser que não permite aceder a qualquer site sem atualizar a consola primeiro, o que significa que normalmente seria necessário atualizar para executar o browserhax mas isso significaria corrigir o exploit.
 
