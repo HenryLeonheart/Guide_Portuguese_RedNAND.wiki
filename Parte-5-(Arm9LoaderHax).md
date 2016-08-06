@@ -56,22 +56,22 @@ Os payloads com screen-init do arm9loaderhax ligam o ecrã antes de passar o con
 1. **Copie os ficheiros `emergency_SecureInfo_A`, `emergency_movable.sed`, `emergency_title.db`, `emergency_ticket.db`, `NCSD_header_[o/n]3ds.bin` e `firm0firm1.xorpad` da raíz do cartão SD para um local seguro no seu computador e faça backup deles em vários locais (como por exemplo em sites de armazenamento na nuvem); eles não substituem os backups da NAND mas no caso de perda de backups, eles podem salvá-lo de uma perda total de dados (depois de que a investigação neste campo esteja terminada)**
 2. Apague os ficheiros `emergency_SecureInfo_A`, `emergency_movable.sed`, `emergency_title.db`, `emergency_ticket.db`, `NCSD_header_[o/n]3ds.bin` e `firm0firm1.xorpad` do seu cartão SD
 3. Apague a pasta `EmuNAND9` da raíz do cartão SD se tiver uma
-4. Apague a pasta '3ds' da raíz do cartão SD
-5. Copie os conteúdos da pasta 'starter' do zip do 'starter.zip' para a raíz do cartão SD
+4. Apague a pasta `3ds` da raíz do cartão SD
+5. Copie os conteúdos da pasta `starter` do zip do `starter.zip` para a raíz do cartão SD
    + *(isto vai fazer reset às aplicações do Homebrew Launcher para as existentes por defeito dado não precisar das anteriores)*
-4. Copie a pasta `a9lh` do `data_input_v2.zip` para a raíz do cartão SD
-5. Copie os ficheiros `payload_stage1.bin` e `payload_stage2.bin` do ficheiro zip do arm9loaderhax para a pasta `a9lh` na raíz do cartão SD
-6. Copie os ficheiros `arm11.bin` e `arm9.bin` do ficheiro zip do SafeA9LHInstaller zip para a raíz do cartão SD
-7. Copie o `hblauncher_loader.cia` do zip do `hblauncher_loader` para a raíz do cartão SD
-8. Copie o `lumaupdater.cia` do zip do Luma3DS Updater para a raíz do cartão SD
-9. Copie o `FBI.cia` do zip do  FBI para a raíz do cartão SD
-10. Copie o `arm9loaderhax.bin` e a pasta `luma` do zip do Luma3DS para a raíz do cartão SD
-11. Copie o `Hourglass9.bin`do zip do Hourglass9 para a pasta `/luma/payloads/` no seu cartão SD e renomeie o ficheiro `Hourglass9.bin` para `start_Hourglass9.bin`
-12. Copie o `EmuNAND9.bin` do zip do EmuNAND9 para a pasta `/luma/payloads/` no cartão SD e renomeie o `EmuNAND9.bin` para `y_EmuNAND9.bin`
-13. Copie o Decrypt9WIP.bin` do zip do Decrypt9WIP para a pasta `/luma/payloads/` no cartão SD e renomeie o `Decrypt9WIP.bin` para `x_Decrypt9WIP.bin`
-14. Copie o ficheiro `aeskeydb.bin` para a raíz do cartão SD
-15. Copie o ficheiro `DspDump.3dsx` para a pasta `/3ds/` do seu cartão SD
-16. Copie o backup `emuNAND_original.bin` e o `emuNAND_original.sha` da Secção II da Parte 4 para a raíz do cartão SD
+6. Copie a pasta `a9lh` do `data_input_v2.zip` para a raíz do cartão SD
+7. Copie os ficheiros `payload_stage1.bin` e `payload_stage2.bin` do ficheiro zip do arm9loaderhax para a pasta `a9lh` na raíz do cartão SD
+8. Copie os ficheiros `arm11.bin` e `arm9.bin` do ficheiro zip do SafeA9LHInstaller zip para a raíz do cartão SD
+9. Copie o `hblauncher_loader.cia` do zip do `hblauncher_loader` para a raíz do cartão SD
+10. Copie o `lumaupdater.cia` do zip do Luma3DS Updater para a raíz do cartão SD
+11. Copie o `FBI.cia` do zip do  FBI para a raíz do cartão SD
+12. Copie o `arm9loaderhax.bin` e a pasta `luma` do zip do Luma3DS para a raíz do cartão SD
+13. Copie o `Hourglass9.bin`do zip do Hourglass9 para a pasta `/luma/payloads/` no seu cartão SD e renomeie o ficheiro `Hourglass9.bin` para `start_Hourglass9.bin`
+14. Copie o `EmuNAND9.bin` do zip do EmuNAND9 para a pasta `/luma/payloads/` no cartão SD e renomeie o `EmuNAND9.bin` para `y_EmuNAND9.bin`
+15. Copie o Decrypt9WIP.bin` do zip do Decrypt9WIP para a pasta `/luma/payloads/` no cartão SD e renomeie o `Decrypt9WIP.bin` para `x_Decrypt9WIP.bin`
+16. Copie o ficheiro `aeskeydb.bin` para a raíz do cartão SD
+17. Copie o ficheiro `DspDump.3dsx` para a pasta `/3ds/` do seu cartão SD
+18. Copie o backup `emuNAND_original.bin` e o `emuNAND_original.sha` da Secção II da Parte 4 para a raíz do cartão SD
 
 ##### Secção II - Instalar o Arm9LoaderHax
 
