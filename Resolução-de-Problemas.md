@@ -92,7 +92,7 @@ Pode flashar a SysNAND por sua conta e risco, ou tentar desfragmentar a NAND usa
    3. Ligue a 3DS.
    4. Se entrar no modo seguro, atualize a 3DS *apenas se tiver um ponto de entrada para a versão mais recente do firmware e que seja possível downgrade nessa versão* e tente fazer downgrade novamente.
 
-4. A sua 3DS pode estar brickada. Para suporte em tempo real, contacte o Plailect ou outro operador do canal  [#3dshacks no Rizon IRC](https://qchat.rizon.net/?channels=3dshacks&uio=d4).
+4. A sua 3DS pode estar brickada. Para suporte, peça ajuda no [#3dshacks no IRC Rizon](https://gate.omicron.pw/)
 
 ## <a name="ts_sys_a9lh" />Ecrã preto na SysNAND quando inicia após instalar o Arm9LoaderHax
 
@@ -114,7 +114,7 @@ Pode flashar a SysNAND por sua conta e risco, ou tentar desfragmentar a NAND usa
    3. Insira o cartão SD na 3DS e ligue-a.
    4. Pressione A. A sua 3DS deve desligar; Isto significa que o Arm9LoaderHax está a funcionar e outra coisa é que não está funcional; A sua consola **não** está bloqueada.
 
-3. A sua 3DS poderá estar bloqueada. Para suporte em tempo real, contacte o Plailect ou outro operador do canal  [#3dshacks no Rizon IRC](https://qchat.rizon.net/?channels=3dshacks&uio=d4).
+3. A sua 3DS pode estar brickada. Para suporte, peça ajuda no [#3dshacks no IRC Rizon](https://gate.omicron.pw/)
 
 ## <a name="ts_sys_blue" />Ecrã azul quando a 3DS liga (erro de bootrom)
 
