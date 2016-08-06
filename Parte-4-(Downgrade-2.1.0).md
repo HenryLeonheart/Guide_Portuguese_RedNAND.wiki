@@ -46,22 +46,23 @@ Após esta verificação da New 3DS, depois (em todas as consolas) verifica as h
 * Versão mais recente do [FBI](https://github.com/Steveice10/FBI/releases)
 * Versão mais recente do [Universal Inject Generator](https://github.com/d0k3/Universal-Inject-Generator/archive/master.zip)
 * Os ficheiros zipados da versão 2.1.0 para a sua consola e região para a sua consola e região:
- +    <a href="https://plailect.github.io/Guide/2.1.0E(Full).torrent" target="_blank">New 3DS / Old 3DS ou 2DS 2.1.0 - EUR</a> ([mirror](https://mega.nz/#!MhcxXJKA!xcx62RvFiu7oKzCveqxUlDX1icv9UI-7BB1MoiWfn-Q)) ([mirror](https://drive.google.com/file/d/0BzPfvjeuhqoDajdOM1QyQlhjRUk/view?usp=sharing))    
- +    <a href="https://plailect.github.io/Guide/2.1.0J(Full).torrent" target="_blank">New 3DS / Old 3DS ou 2DS 2.1.0 - JPN</a> ([mirror](https://mega.nz/#!Ix9Fnb6Q!33ujhZnFLL48aY6mE_jEXuMFtCB7cugdg1eRH1geK94)) ([mirror](https://drive.google.com/file/d/0BzPfvjeuhqoDYzBIckVEcW5IcW8/view?usp=sharing))   
- +    <a href="https://plailect.github.io/Guide/2.1.0U(Full).torrent" target="_blank">New 3DS / Old 3DS ou 2DS 2.1.0 - USA</a> ([mirror](https://mega.nz/#!EpExwB6K!jfMSznN3_aT14N7LyM_BDBonBQz0mQTs0fx5pURoneU)) ([mirror](https://drive.google.com/file/d/0BzPfvjeuhqoDWWtBODVzQWxpZ3c/view?usp=sharing))    
+ +    <a href="https://plailect.github.io/Guide/2.1.0E(Full).torrent" target="_blank">New 3DS / Old 3DS or 2DS 2.1.0 - EUR</a> ([mirror](https://mega.nz/#!MhcxXJKA!xcx62RvFiu7oKzCveqxUlDX1icv9UI-7BB1MoiWfn-Q)) ([mirror](https://drive.google.com/file/d/0BzPfvjeuhqoDajdOM1QyQlhjRUk/view?usp=sharing))    
+ +    <a href="https://plailect.github.io/Guide/2.1.0J(Full).torrent" target="_blank">New 3DS / Old 3DS or 2DS 2.1.0 - JPN</a> ([mirror](https://mega.nz/#!Ix9Fnb6Q!33ujhZnFLL48aY6mE_jEXuMFtCB7cugdg1eRH1geK94)) ([mirror](https://drive.google.com/file/d/0BzPfvjeuhqoDYzBIckVEcW5IcW8/view?usp=sharing))   
+ +    <a href="https://plailect.github.io/Guide/2.1.0U(Full).torrent" target="_blank">New 3DS / Old 3DS or 2DS 2.1.0 - USA</a> ([mirror](https://mega.nz/#!EpExwB6K!jfMSznN3_aT14N7LyM_BDBonBQz0mQTs0fx5pURoneU)) ([mirror](https://drive.google.com/file/d/0BzPfvjeuhqoDWWtBODVzQWxpZ3c/view?usp=sharing))    
 
 #### Instruções
 
 ##### Secção I - Trabalho Preparatório
 
-1. Copie ambas as pastas `OTPHelper` e `Decrypt9WIP` dos ficheiros zip respetivos e coloque na pasta `/3ds/` do cartão SD
-2. Copie o `PlaiSysUpdater.cia` do zip do PlaiSysUpdater, `TinyFormat.cia` do zip do TinyFormat, e ambos o ficheiros bin `arm11.bin` e `arm9.bin` do zip do OTPHelper para a raíz do cartão SD
-3. Apague a pasta `Decrypt9` da raíz do cartão SD se tiver uma
-4. Reinsira o cartão SD na 3DS, pressione Start e inicie a 3DS na RedNAND usando qualquer CFW (se seguiu a parte 3 deste guia, pode fazer isso através da Luma3DS no Homebrew Launcher)
-5. **CERTIFIQUE-SE QUE SE ENCONTRA NA RedNAND (SE SEGUIU A PARTE 3, VERIFIQUE QUE VÊ UM "EMU" EM FRENTE DA VERSÃO DO FIRMWARE DA CONSOLA)**
-6. Atualize a sua **RedNAND** para a versão mais recente usando as definições do sistema se já não estiver atualizado (**NÃO ENTRE NA GESTÃO DE DADOS OU SAIA DAS DEFINIÇÕES DO SISTEMA PORQUE SE NÃO, IRÁ REINICIAR PARA A SYSNAND**)
-7. Reinicie para a SysNAND
-8. **Tenha a certeza que a Wi-Fi está ligada (que não tenha sido desligada nas definições do menu principal da SysNAND), pode voltar a ligar retirando a bateria que faz com que faça reset para que esteja ligado**
+1. Apague a pasta `PlaiSysUpdater` da pasta `3ds` no seu cartão SD
+2. Copie ambas as pastas `OTPHelper` e `Decrypt9WIP` dos ficheiros zip respetivos e coloque na pasta `/3ds/` do cartão SD
+3. Copie o `PlaiSysUpdater.cia` do zip do PlaiSysUpdater, `TinyFormat.cia` do zip do TinyFormat, e ambos o ficheiros bin `arm11.bin` e `arm9.bin` do zip do OTPHelper para a raíz do cartão SD
+4. Apague a pasta `Decrypt9` da raíz do cartão SD se tiver uma
+5. Reinsira o cartão SD na 3DS, pressione Start e inicie a 3DS na RedNAND usando qualquer CFW (se seguiu a parte 3 deste guia, pode fazer isso através da Luma3DS no Homebrew Launcher)
+6. **CERTIFIQUE-SE QUE SE ENCONTRA NA RedNAND (SE SEGUIU A PARTE 3, VERIFIQUE QUE VÊ UM "EMU" EM FRENTE DA VERSÃO DO FIRMWARE DA CONSOLA)**
+7. Atualize a sua **RedNAND** para a versão mais recente usando as definições do sistema se já não estiver atualizado (**NÃO ENTRE NA GESTÃO DE DADOS OU SAIA DAS DEFINIÇÕES DO SISTEMA PORQUE SE NÃO, IRÁ REINICIAR PARA A SYSNAND**)
+8. Reinicie para a SysNAND
+9. **Tenha a certeza que a Wi-Fi está ligada (que não tenha sido desligada nas definições do menu principal da SysNAND), pode voltar a ligar retirando a bateria que faz com que faça reset para que esteja ligado**
 
 Secção II - Injetar o FBI
 
