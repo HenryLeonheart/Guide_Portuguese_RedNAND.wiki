@@ -16,11 +16,10 @@
 [Parte 5 - arm9loaderhax](https://github.com/HenryLeonheart/Guide_Portuguese/wiki/Parte-5-%28Arm9LoaderHax%29)     
 
 [Atualização para 9.2.0](https://github.com/HenryLeonheart/Guia_PT-PT/wiki/Atualização-para-9.2.0)         
-[Atualização do Arm9LoaderHax](https://github.com/HenryLeonheart/Guide_Portuguese/wiki/Atualiza%C3%A7%C3%A3o-do-Arm9LoaderHax)
-[Mudança de Região](https://github.com/HenryLeonheart/Guia_PT-PT/wiki/Mudan%C3%A7a-de-Regi%C3%A3o)        
-[Custom Firmwares (CFW)](https://github.com/HenryLeonheart/Guide_Portuguese/wiki/Custom-Firmwares-%28CFW%29)        
+[Mudança de Região](https://github.com/HenryLeonheart/Guia_PT-PT/wiki/Mudan%C3%A7a-de-Regi%C3%A3o)    
 [Downgrade do Firmware](https://github.com/HenryLeonheart/Guide_Portuguese/wiki/Downgrade-do-Firmware)  
-     
-               
+[Atualização do arm9loaderhax](https://github.com/HenryLeonheart/Guide_Portuguese/wiki/Atualiza%C3%A7%C3%A3o-do-Arm9LoaderHax)    
+[Custom Firmwares (CFW)](https://github.com/HenryLeonheart/Guide_Portuguese/wiki/Custom-Firmwares-%28CFW%29)        
+             
 [Donativos](https://github.com/HenryLeonheart/Guia_PT-PT/wiki/Donativos)                
 [Créditos](https://github.com/HenryLeonheart/Guide/wiki/Cr%C3%A9ditos)              
