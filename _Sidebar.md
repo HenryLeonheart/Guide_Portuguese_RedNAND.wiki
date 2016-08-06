@@ -13,7 +13,7 @@
 [Parte 2 - Downgrade 9.2.0](https://github.com/HenryLeonheart/Guide_Portuguese/wiki/Parte-2-(Downgrade-9.2.0))    
 [Parte 3 - RedNAND](https://github.com/HenryLeonheart/Guide_Portuguese/wiki/Parte-3-%28RedNAND%29)    
 [Parte 4 - Downgrade 2.1.0](https://github.com/HenryLeonheart/Guide_Portuguese/wiki/Parte-4-(Downgrade-2.1.0))    
-[Parte 5 - Arm9LoaderHax (A9LH)](https://github.com/HenryLeonheart/Guide_Portuguese/wiki/Parte-5-%28Arm9LoaderHax%29)     
+[Parte 5 - arm9loaderhax](https://github.com/HenryLeonheart/Guide_Portuguese/wiki/Parte-5-%28Arm9LoaderHax%29)     
 
 [Atualização para 9.2.0](https://github.com/HenryLeonheart/Guia_PT-PT/wiki/Atualização-para-9.2.0)         
 [Atualização do Arm9LoaderHax](https://github.com/HenryLeonheart/Guide_Portuguese/wiki/Atualiza%C3%A7%C3%A3o-do-Arm9LoaderHax)
