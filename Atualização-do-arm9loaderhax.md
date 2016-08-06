@@ -8,13 +8,13 @@ A nova versão do arm9loaderhax (às vezes apelidada "v2" porque é instalada us
 
 As vantagens de atualizar neste momento são diminutas e só asseguram compatibilidade com futuros ficheiros `arm9loaderhax.bin`, portanto é completamente opcional.
 
-Os utilizadores do CtrBootManager9 têm de usar [esta](https://github.com/OperationNT414C/CtrBootManager/releases/tag/V7) versão do CtrBootManager que é compatível com a nova versão.
+Os utilizadores do CtrBootManager9 têm de usar [esta](https://github.com/OperationNT414C/CtrBootManager/releases/) versão do CtrBootManager que é compatível com a nova versão.
 
 Os payloads com screen-init do arm9loaderhax ligam o ecrã antes de passar o controlo para o arm9loaderhax.bin (o que faz com que funcione com todos os ficheiros arm9loaderhax.bin), enquanto que os payloads que não têm screen-init (o que permite o arm9loaderhax.bin controlar a luminosidade durante o arranque e faz com que a consola inicie como uma consola sem modificações). Pode escolher qualquer um dos dois (o guia costumava ter só payloads com screen-init).
 
 #### O que é necessário
 
-* [data_input**_v2**.zip](https://mega.nz/#!RwUDVL5T!65gKJHAAVFk3R0jCA7zRFC5q5QTsL5CLoRUoqhET-WI) ([mirror](https://drive.google.com/open?id=0BzPfvjeuhqoDaU53U0MtSHlkTDA))
+* <a href="https://plailect.github.io/Guide/data_input_v2.torrent" target="_blank">data_input_v2.zip</a> ([mirror](https://mega.nz/#!RwUDVL5T!65gKJHAAVFk3R0jCA7zRFC5q5QTsL5CLoRUoqhET-WI)) ([mirror](https://drive.google.com/open?id=0BzPfvjeuhqoDaU53U0MtSHlkTDA))
 * Versão mais recente do [arm9loaderhax](https://github.com/AuroraWright/arm9loaderhax/releases)
 * Versão mais recente do [SafeA9LHInstaller](https://github.com/AuroraWright/SafeA9LHInstaller/releases)
 
