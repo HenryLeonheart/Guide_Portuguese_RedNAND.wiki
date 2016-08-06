@@ -34,8 +34,8 @@ Os payloads com screen-init do arm9loaderhax ligam o ecrã antes de passar o con
 
 #### O que é necessário
 
-* [data_input**_v2**.zip](https://mega.nz/#!RwUDVL5T!65gKJHAAVFk3R0jCA7zRFC5q5QTsL5CLoRUoqhET-WI) ([mirror](https://drive.google.com/open?id=0BzPfvjeuhqoDaU53U0MtSHlkTDA))
-* [aeskeydb.bin](https://mega.nz/#!lhMnnDRJ!1ss7wJNU6ep02nCzEBHLytZd6he79UAnvq7G9hzL2uk) ([mirror](https://drive.google.com/open?id=0BzPfvjeuhqoDdGRPbzltTzJTRzg))
+* <a href="https://plailect.github.io/Guide/data_input_v2.torrent" target="_blank">data_input_v2.zip</a> ([mirror](https://mega.nz/#!RwUDVL5T!65gKJHAAVFk3R0jCA7zRFC5q5QTsL5CLoRUoqhET-WI)) ([mirror](https://drive.google.com/open?id=0BzPfvjeuhqoDaU53U0MtSHlkTDA))
+* <a href="https://plailect.github.io/Guide/aeskeydb.torrent" target="_blank">aeskeydb.bin</a> ([mirror](https://mega.nz/#!lhMnnDRJ!1ss7wJNU6ep02nCzEBHLytZd6he79UAnvq7G9hzL2uk)) ([mirror](https://drive.google.com/open?id=0BzPfvjeuhqoDdGRPbzltTzJTRzg))
 * Versão mais recente do [arm9loaderhax](https://github.com/AuroraWright/arm9loaderhax/releases)
   + Ver os parágrafos acima sobre a explicação sobre "screeninit" e "noscreeninit"
 * Versão mais recente do [SafeA9LHInstaller](https://github.com/AuroraWright/SafeA9LHInstaller/releases)
@@ -47,6 +47,7 @@ Os payloads com screen-init do arm9loaderhax ligam o ecrã antes de passar o con
 * Versão mais recente do [Luma3DS Updater](https://github.com/Hamcha/lumaupdate/releases)
 * Versão mais recente do [DspDump](https://github.com/Cruel/DspDump/releases)
 * Versão mais recente do [FBI](https://github.com/Steveice10/FBI/releases/)
+* Versão mais recente do [Starter Kit](http://smealum.github.io/ninjhax2/starter.zip) de Homebrew
 
 ####Instruções
 
@@ -55,11 +56,14 @@ Os payloads com screen-init do arm9loaderhax ligam o ecrã antes de passar o con
 1. **Copie os ficheiros `emergency_SecureInfo_A`, `emergency_movable.sed`, `emergency_title.db`, `emergency_ticket.db`, `NCSD_header_[o/n]3ds.bin` e `firm0firm1.xorpad` da raíz do cartão SD para um local seguro no seu computador e faça backup deles em vários locais (como por exemplo em sites de armazenamento na nuvem); eles não substituem os backups da NAND mas no caso de perda de backups, eles podem salvá-lo de uma perda total de dados (depois de que a investigação neste campo esteja terminada)**
 2. Apague os ficheiros `emergency_SecureInfo_A`, `emergency_movable.sed`, `emergency_title.db`, `emergency_ticket.db`, `NCSD_header_[o/n]3ds.bin` e `firm0firm1.xorpad` do seu cartão SD
 3. Apague a pasta `EmuNAND9` da raíz do cartão SD se tiver uma
+4. Apague a pasta '3ds' da raíz do cartão SD
+5. Copie os conteúdos da pasta 'starter' do zip do 'starter.zip' para a raíz do cartão SD
+   + *(isto vai fazer reset às aplicações do Homebrew Launcher para as existentes por defeito dado não precisar das anteriores)*
 4. Copie a pasta `a9lh` do `data_input_v2.zip` para a raíz do cartão SD
 5. Copie os ficheiros `payload_stage1.bin` e `payload_stage2.bin` do ficheiro zip do arm9loaderhax para a pasta `a9lh` na raíz do cartão SD
 6. Copie os ficheiros `arm11.bin` e `arm9.bin` do ficheiro zip do SafeA9LHInstaller zip para a raíz do cartão SD
 7. Copie o `hblauncher_loader.cia` do zip do `hblauncher_loader` para a raíz do cartão SD
-8. Copie o `lumaupdate.cia` do zip do Luma3DS Updater para a raíz do cartão SD
+8. Copie o `lumaupdater.cia` do zip do Luma3DS Updater para a raíz do cartão SD
 9. Copie o `FBI.cia` do zip do  FBI para a raíz do cartão SD
 10. Copie o `arm9loaderhax.bin` e a pasta `luma` do zip do Luma3DS para a raíz do cartão SD
 11. Copie o `Hourglass9.bin`do zip do Hourglass9 para a pasta `/luma/payloads/` no seu cartão SD e renomeie o ficheiro `Hourglass9.bin` para `start_Hourglass9.bin`
@@ -131,7 +135,7 @@ Os payloads com screen-init do arm9loaderhax ligam o ecrã antes de passar o con
 9. Selecione "SD"
 10. Navegue até `FBI.cia` e pressione A para instalar
 11. Navegue até `hblauncher_loader.cia` e pressione A para instalar
-12. Navegue até `lumaupdate.cia` e pressione A para instalar
+12. Navegue até `lumaupdater.cia` e pressione A para instalar
 13. Saia com o botão do menu principal
 14. Execute o Homebrew Launcher a partir do ícone do menu principal pelo menos uma vez para descarregar o payload
 15. Selecione o "DSP Dump"
