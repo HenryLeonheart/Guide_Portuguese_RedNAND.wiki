@@ -67,9 +67,9 @@ Seguindo isto, configura-se o menuhax (um exploit que usa temas personalizados) 
 
 
 9. A sua consola deverá abrir o homebrew menu
-10. Abra a aplicação menuhax_manager 
-11. Carregue no botão A para instalar, pode apresentar alguns erros, mas não há problema desde que apresente “Success” no fim
-12. Volte ao menu menuhax_manager e selecione "Configure/check haxx trigger..."
+10. Abra a aplicação menuhax_manager v3.0
+11. Carregue no botão A para selecionar a opção "Install", depois pressione B e enquanto instala, tenha atenção que pode apresentar alguns erros, mas não há problema desde que apresente “Install finished successfully.” no fim
+12. Volte ao menu menuhax_manager e selecione "Configure"
 13. Carregue no botão A para continuar e selecione "Type1"
 14. Carregue no botão inferior do D-Pad e depois toque no ecrã tátil; este é o botão recomendado para iniciar o menuhax neste guia porque não interfere com quaisquer outras funções de ferramentas que vamos utilizar
 15. Regresse ao menu principal do menuhax_manager, pressione B seguido de Start para voltar ao Homebrew Launcher
