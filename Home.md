@@ -1,6 +1,6 @@
-**Última atualização do guia: 06/08/16**
+#Se veio foi encaminhado para este guia, siga este novo guia no seguinte [link](https://github.com/HenryLeonheart/Guia/wiki)
 
-Este guia já não vai mais ser atualizado, pois um novo está a ser feito que torna todo o processo mais simples e rápido.
+**Última atualização do guia: 06/08/16**
 
 ---
 
