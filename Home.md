@@ -1,5 +1,7 @@
 **Última atualização do guia: 06/08/16**
 
+Este guia já não vai mais ser atualizado, pois um novo está a ser feito que torna todo o processo mais simples e rápido.
+
 ---
 
 ## Este guia precisa da _sua_ ajuda para semear [estes](https://github.com/Plailect/Guide/archive/gh-pages.zip) torrents!
